@@ -1,0 +1,419 @@
+{
+  "center_labels": {
+    "L0": [
+      "otodarag",
+      "oparairdly",
+      "olkeedal",
+      "otardaly"
+    ],
+    "Ro": [
+      "arkaldy",
+      "araarar",
+      "okeely",
+      "ocfhor",
+      "okear"
+    ]
+  },
+  "center_vs_rings_overlap": {
+    "Ring_1": {
+      "exact_matches": [],
+      "trigram_hits_count": 21,
+      "sample_tri_hits": [
+        {
+          "ring_word": "okees",
+          "center_label": "olkeedal",
+          "shared_trigrams": [
+            "kee"
+          ]
+        },
+        {
+          "ring_word": "okees",
+          "center_label": "okeely",
+          "shared_trigrams": [
+            "kee",
+            "oke"
+          ]
+        },
+        {
+          "ring_word": "okees",
+          "center_label": "okear",
+          "shared_trigrams": [
+            "oke"
+          ]
+        },
+        {
+          "ring_word": "okey",
+          "center_label": "okeely",
+          "shared_trigrams": [
+            "oke"
+          ]
+        },
+        {
+          "ring_word": "okey",
+          "center_label": "okear",
+          "shared_trigrams": [
+            "oke"
+          ]
+        },
+        {
+          "ring_word": "rkedam",
+          "center_label": "olkeedal",
+          "shared_trigrams": [
+            "eda"
+          ]
+        },
+        {
+          "ring_word": "ddal",
+          "center_label": "olkeedal",
+          "shared_trigrams": [
+            "dal"
+          ]
+        },
+        {
+          "ring_word": "ddal",
+          "center_label": "otardaly",
+          "shared_trigrams": [
+            "dal"
+          ]
+        },
+        {
+          "ring_word": "dkals",
+          "center_label": "arkaldy",
+          "shared_trigrams": [
+            "kal"
+          ]
+        },
+        {
+          "ring_word": "opaiin",
+          "center_label": "oparairdly",
+          "shared_trigrams": [
+            "opa"
+          ]
+        }
+      ]
+    },
+    "Ring_2": {
+      "exact_matches": [],
+      "trigram_hits_count": 0,
+      "sample_tri_hits": []
+    },
+    "Ring_3": {
+      "exact_matches": [],
+      "trigram_hits_count": 18,
+      "sample_tri_hits": [
+        {
+          "ring_word": "okeeod",
+          "center_label": "olkeedal",
+          "shared_trigrams": [
+            "kee"
+          ]
+        },
+        {
+          "ring_word": "okeeod",
+          "center_label": "okeely",
+          "shared_trigrams": [
+            "kee",
+            "oke"
+          ]
+        },
+        {
+          "ring_word": "okeeod",
+          "center_label": "okear",
+          "shared_trigrams": [
+            "oke"
+          ]
+        },
+        {
+          "ring_word": "lkeeol",
+          "center_label": "olkeedal",
+          "shared_trigrams": [
+            "kee",
+            "lke"
+          ]
+        },
+        {
+          "ring_word": "lkeeol",
+          "center_label": "okeely",
+          "shared_trigrams": [
+            "kee"
+          ]
+        },
+        {
+          "ring_word": "dkedar",
+          "center_label": "otodarag",
+          "shared_trigrams": [
+            "dar"
+          ]
+        },
+        {
+          "ring_word": "dkedar",
+          "center_label": "olkeedal",
+          "shared_trigrams": [
+            "eda"
+          ]
+        },
+        {
+          "ring_word": "chedaiin",
+          "center_label": "olkeedal",
+          "shared_trigrams": [
+            "eda"
+          ]
+        },
+        {
+          "ring_word": "deeodal",
+          "center_label": "otodarag",
+          "shared_trigrams": [
+            "oda"
+          ]
+        },
+        {
+          "ring_word": "deeodal",
+          "center_label": "olkeedal",
+          "shared_trigrams": [
+            "dal"
+          ]
+        }
+      ]
+    },
+    "Ring_4": {
+      "exact_matches": [],
+      "trigram_hits_count": 5,
+      "sample_tri_hits": [
+        {
+          "ring_word": "dar",
+          "center_label": "otodarag",
+          "shared_trigrams": [
+            "dar"
+          ]
+        },
+        {
+          "ring_word": "teodar",
+          "center_label": "otodarag",
+          "shared_trigrams": [
+            "dar",
+            "oda"
+          ]
+        },
+        {
+          "ring_word": "otodal",
+          "center_label": "otodarag",
+          "shared_trigrams": [
+            "oda",
+            "oto",
+            "tod"
+          ]
+        },
+        {
+          "ring_word": "otodal",
+          "center_label": "olkeedal",
+          "shared_trigrams": [
+            "dal"
+          ]
+        },
+        {
+          "ring_word": "otodal",
+          "center_label": "otardaly",
+          "shared_trigrams": [
+            "dal"
+          ]
+        }
+      ]
+    }
+  },
+  "halves_Q12_vs_Q34": {
+    "Ring_1": {
+      "H1_Q1_Q2": {
+        "n_tokens": 27,
+        "n_words": 17,
+        "single_char_share": 0.3704,
+        "init_o_share": 0.2353,
+        "init_d_share": 0.1765,
+        "init_s_share": 0.3529,
+        "end_y_share": 0.1765,
+        "end_l_r_m_share": 0.4118,
+        "end_n_share": 0.0
+      },
+      "H2_Q3_Q4": {
+        "n_tokens": 27,
+        "n_words": 17,
+        "single_char_share": 0.3704,
+        "init_o_share": 0.2941,
+        "init_d_share": 0.3529,
+        "init_s_share": 0.1176,
+        "end_y_share": 0.3529,
+        "end_l_r_m_share": 0.4118,
+        "end_n_share": 0.1176
+      }
+    },
+    "Ring_3": {
+      "H1_Q1_Q2": {
+        "n_tokens": 15,
+        "n_words": 9,
+        "single_char_share": 0.4,
+        "init_o_share": 0.3333,
+        "init_d_share": 0.2222,
+        "init_s_share": 0.1111,
+        "end_y_share": 0.2222,
+        "end_l_r_m_share": 0.2222,
+        "end_n_share": 0.1111
+      },
+      "H2_Q3_Q4": {
+        "n_tokens": 16,
+        "n_words": 12,
+        "single_char_share": 0.25,
+        "init_o_share": 0.0833,
+        "init_d_share": 0.3333,
+        "init_s_share": 0.0,
+        "end_y_share": 0.0833,
+        "end_l_r_m_share": 0.4167,
+        "end_n_share": 0.25
+      }
+    },
+    "Ring_4": {
+      "H1_Q1_Q2": {
+        "n_tokens": 17,
+        "n_words": 1,
+        "single_char_share": 0.9412,
+        "init_o_share": 0.0,
+        "init_d_share": 0.0,
+        "init_s_share": 0.0,
+        "end_y_share": 0.0,
+        "end_l_r_m_share": 0.0,
+        "end_n_share": 1.0
+      },
+      "H2_Q3_Q4": {
+        "n_tokens": 18,
+        "n_words": 6,
+        "single_char_share": 0.6667,
+        "init_o_share": 0.3333,
+        "init_d_share": 0.1667,
+        "init_s_share": 0.1667,
+        "end_y_share": 0.3333,
+        "end_l_r_m_share": 0.6667,
+        "end_n_share": 0.0
+      }
+    }
+  },
+  "special_sign_fractions": {
+    "Ring_2": [
+      {
+        "token": "@169;v",
+        "pos_1idx": 10,
+        "total": 68,
+        "frac_turn": 0.147
+      },
+      {
+        "token": "@170;",
+        "pos_1idx": 13,
+        "total": 68,
+        "frac_turn": 0.191
+      },
+      {
+        "token": "@171;",
+        "pos_1idx": 14,
+        "total": 68,
+        "frac_turn": 0.206
+      },
+      {
+        "token": "@172;",
+        "pos_1idx": 17,
+        "total": 68,
+        "frac_turn": 0.25
+      },
+      {
+        "token": "@169;v",
+        "pos_1idx": 27,
+        "total": 68,
+        "frac_turn": 0.397
+      },
+      {
+        "token": "@170;",
+        "pos_1idx": 30,
+        "total": 68,
+        "frac_turn": 0.441
+      },
+      {
+        "token": "@171;",
+        "pos_1idx": 31,
+        "total": 68,
+        "frac_turn": 0.456
+      },
+      {
+        "token": "@172;",
+        "pos_1idx": 34,
+        "total": 68,
+        "frac_turn": 0.5
+      },
+      {
+        "token": "@169;v",
+        "pos_1idx": 44,
+        "total": 68,
+        "frac_turn": 0.647
+      },
+      {
+        "token": "@170;",
+        "pos_1idx": 47,
+        "total": 68,
+        "frac_turn": 0.691
+      },
+      {
+        "token": "@171;",
+        "pos_1idx": 48,
+        "total": 68,
+        "frac_turn": 0.706
+      },
+      {
+        "token": "@172;",
+        "pos_1idx": 51,
+        "total": 68,
+        "frac_turn": 0.75
+      },
+      {
+        "token": "@169;v",
+        "pos_1idx": 61,
+        "total": 68,
+        "frac_turn": 0.897
+      },
+      {
+        "token": "@170;",
+        "pos_1idx": 64,
+        "total": 68,
+        "frac_turn": 0.941
+      },
+      {
+        "token": "@171;",
+        "pos_1idx": 65,
+        "total": 68,
+        "frac_turn": 0.956
+      },
+      {
+        "token": "@172;",
+        "pos_1idx": 68,
+        "total": 68,
+        "frac_turn": 1.0
+      }
+    ],
+    "Ring_3": [
+      {
+        "token": "@172;",
+        "pos_1idx": 26,
+        "total": 31,
+        "frac_turn": 0.839
+      }
+    ],
+    "Ring_4": [
+      {
+        "token": "@170;",
+        "pos_1idx": 8,
+        "total": 35,
+        "frac_turn": 0.229
+      },
+      {
+        "token": "@171;",
+        "pos_1idx": 18,
+        "total": 35,
+        "frac_turn": 0.514
+      }
+    ]
+  }
+}

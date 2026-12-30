@@ -1,0 +1,211 @@
+{
+  "folios": {
+    "f49v": {
+      "meta": {
+        "Q": "G",
+        "P": "B",
+        "F": "a",
+        "B": "1",
+        "I": "H",
+        "L": "A",
+        "H": "1",
+        "C": "1",
+        "X": "S"
+      },
+      "n_margin_chars": 26,
+      "v_unique_chars": 12,
+      "ttr": 0.4615,
+      "h_norm": 0.7126,
+      "max_linear_autocorr": 0.3684,
+      "best_lag": 7,
+      "sequence": [
+        "f",
+        "o",
+        "r",
+        "y",
+        "e",
+        "@140;",
+        "k",
+        "s",
+        "p",
+        "o",
+        "@192;",
+        "y",
+        "e",
+        "@140;",
+        "@164;",
+        "p",
+        "o",
+        "@192;",
+        "y",
+        "e",
+        "@140;",
+        "d",
+        "y",
+        "e",
+        "k",
+        "y"
+      ],
+      "n_margin_words": 0,
+      "n_body_lines": 26,
+      "acrostic_matches": "1/26"
+    },
+    "f66r": {
+      "meta": {
+        "Q": "H",
+        "P": "G",
+        "F": "z",
+        "B": "1",
+        "I": "T",
+        "L": "B",
+        "H": "5",
+        "X": "O"
+      },
+      "n_margin_chars": 34,
+      "v_unique_chars": 16,
+      "ttr": 0.4706,
+      "h_norm": 0.732,
+      "max_linear_autocorr": 0.1905,
+      "best_lag": 13,
+      "sequence": [
+        "y",
+        "o",
+        "s",
+        "sh",
+        "y",
+        "d",
+        "o",
+        "f",
+        "@169;",
+        "x",
+        "air",
+        "d",
+        "sh",
+        "y",
+        "f",
+        "f",
+        "y",
+        "o",
+        "d",
+        "s",
+        "f",
+        "c",
+        "@172;",
+        "x",
+        "t",
+        "o",
+        "@195;",
+        "l",
+        "r",
+        "t",
+        "o",
+        "x",
+        "p",
+        "d"
+      ],
+      "n_margin_words": 15,
+      "n_body_lines": 32,
+      "acrostic_matches": "1/32"
+    },
+    "f76r": {
+      "meta": {
+        "Q": "M",
+        "P": "C",
+        "F": "b",
+        "B": "2",
+        "I": "T",
+        "L": "B",
+        "H": "2",
+        "C": "2",
+        "X": "S"
+      },
+      "n_margin_chars": 9,
+      "v_unique_chars": 7,
+      "ttr": 0.7778,
+      "h_norm": 0.8333,
+      "max_linear_autocorr": 0.1667,
+      "best_lag": 3,
+      "sequence": [
+        "s",
+        "d",
+        "q",
+        "s",
+        "o",
+        "l",
+        "k",
+        "r",
+        "s"
+      ],
+      "n_margin_words": 0,
+      "n_body_lines": 47,
+      "acrostic_matches": "1/9"
+    }
+  },
+  "pairwise_overlaps": {
+    "f49v_vs_f66r": {
+      "shared": [
+        "d",
+        "f",
+        "o",
+        "p",
+        "r",
+        "s",
+        "y"
+      ],
+      "n_shared": 7,
+      "jaccard": 0.3333
+    },
+    "f49v_vs_f76r": {
+      "shared": [
+        "d",
+        "k",
+        "o",
+        "r",
+        "s"
+      ],
+      "n_shared": 5,
+      "jaccard": 0.3571
+    },
+    "f66r_vs_f76r": {
+      "shared": [
+        "d",
+        "l",
+        "o",
+        "r",
+        "s"
+      ],
+      "n_shared": 5,
+      "jaccard": 0.2778
+    }
+  },
+  "special_signs_in_ms": {
+    "@140;": [
+      "f18v.2(+P0)",
+      "f49v.11(*L0)",
+      "f49v.27(*L0)",
+      "f49v.41(*L0)"
+    ],
+    "@164;": [
+      "f49v.29(*L0)",
+      "f67r2.3(&L0)"
+    ],
+    "@169;": [
+      "f57v.3(+Cc)",
+      "f66r.24(+L0)"
+    ],
+    "@172;": [
+      "f57v.3(+Cc)",
+      "f57v.4(+Cc)",
+      "f66r.38(+L0)"
+    ],
+    "@192;": [
+      "f1r.19(+P0)",
+      "f49v.21(*L0)",
+      "f49v.35(*L0)",
+      "f72r3.6(&Lz)"
+    ],
+    "@195;": [
+      "f66r.42(+L0)"
+    ]
+  }
+}

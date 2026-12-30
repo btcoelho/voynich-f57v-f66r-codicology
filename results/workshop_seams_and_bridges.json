@@ -1,0 +1,889 @@
+{
+  "part1_shared_bifolia": {
+    "total_bifolia_with_2plus_hands": 3,
+    "hand_pair_counts": {
+      "('1', '5')": 1,
+      "('2', '4')": 1,
+      "('3', '@')": 1
+    },
+    "bifolia": [
+      {
+        "quire": "H",
+        "bifolium": "1",
+        "hands": [
+          "1",
+          "5"
+        ],
+        "pages": [
+          {
+            "folio": "f57r",
+            "P": "A",
+            "H": "5",
+            "I": "H",
+            "L": "B"
+          },
+          {
+            "folio": "f57v",
+            "P": "B",
+            "H": "1",
+            "I": "C",
+            "L": "?"
+          },
+          {
+            "folio": "f66r",
+            "P": "G",
+            "H": "5",
+            "I": "T",
+            "L": "B"
+          },
+          {
+            "folio": "f66v",
+            "P": "H",
+            "H": "5",
+            "I": "H",
+            "L": "B"
+          }
+        ]
+      },
+      {
+        "quire": "N",
+        "bifolium": "1",
+        "hands": [
+          "2",
+          "4"
+        ],
+        "pages": [
+          {
+            "folio": "f85r1",
+            "P": "B",
+            "H": "2",
+            "I": "T",
+            "L": "B"
+          },
+          {
+            "folio": "f85r2",
+            "P": "C",
+            "H": "2",
+            "I": "C",
+            "L": "B"
+          },
+          {
+            "folio": "fRos",
+            "P": "D",
+            "H": "4",
+            "I": "C",
+            "L": "B"
+          },
+          {
+            "folio": "f86v4",
+            "P": "N",
+            "H": "2",
+            "I": "C",
+            "L": "B"
+          },
+          {
+            "folio": "f86v6",
+            "P": "O",
+            "H": "2",
+            "I": "T",
+            "L": "B"
+          },
+          {
+            "folio": "f86v5",
+            "P": "P",
+            "H": "2",
+            "I": "T",
+            "L": "B"
+          },
+          {
+            "folio": "f86v3",
+            "P": "Q",
+            "H": "2",
+            "I": "C",
+            "L": "B"
+          }
+        ]
+      },
+      {
+        "quire": "T",
+        "bifolium": "2",
+        "hands": [
+          "3",
+          "@"
+        ],
+        "pages": [
+          {
+            "folio": "f104r",
+            "P": "C",
+            "H": "3",
+            "I": "S",
+            "L": "B"
+          },
+          {
+            "folio": "f104v",
+            "P": "D",
+            "H": "3",
+            "I": "S",
+            "L": "B"
+          },
+          {
+            "folio": "f115r",
+            "P": "U",
+            "H": "@",
+            "I": "S",
+            "L": "B"
+          },
+          {
+            "folio": "f115v",
+            "P": "V",
+            "H": "3",
+            "I": "S",
+            "L": "B"
+          }
+        ]
+      }
+    ]
+  },
+  "part2_specialist_bridges": {
+    "h1_label_to_h3_count": 43,
+    "h1_label_to_h3_top15": [
+      {
+        "word": "okeody",
+        "total": 35,
+        "h1_labels": 2,
+        "h1_total": 8,
+        "h2_total": 4,
+        "h3_total": 7,
+        "h4_total": 11,
+        "label_locs": []
+      },
+      {
+        "word": "otaly",
+        "total": 21,
+        "h1_labels": 2,
+        "h1_total": 2,
+        "h2_total": 4,
+        "h3_total": 6,
+        "h4_total": 9,
+        "label_locs": []
+      },
+      {
+        "word": "otaldy",
+        "total": 8,
+        "h1_labels": 2,
+        "h1_total": 2,
+        "h2_total": 2,
+        "h3_total": 2,
+        "h4_total": 2,
+        "label_locs": [
+          "f88r.12(@Lc,H=1,I=P)",
+          "f101v.2(@Lf,H=1,I=P)"
+        ]
+      },
+      {
+        "word": "chedaiin",
+        "total": 38,
+        "h1_labels": 1,
+        "h1_total": 1,
+        "h2_total": 9,
+        "h3_total": 23,
+        "h4_total": 4,
+        "label_locs": [
+          "f57v.4(+Cc,H=1,I=C)"
+        ]
+      },
+      {
+        "word": "otair",
+        "total": 26,
+        "h1_labels": 1,
+        "h1_total": 1,
+        "h2_total": 3,
+        "h3_total": 19,
+        "h4_total": 3,
+        "label_locs": [
+          "f89v2.12(@Lf,H=1,I=P)"
+        ]
+      },
+      {
+        "word": "okam",
+        "total": 33,
+        "h1_labels": 1,
+        "h1_total": 4,
+        "h2_total": 12,
+        "h3_total": 12,
+        "h4_total": 3,
+        "label_locs": [
+          "f89v2.2(@Lf,H=1,I=P)"
+        ]
+      },
+      {
+        "word": "chos",
+        "total": 37,
+        "h1_labels": 1,
+        "h1_total": 19,
+        "h2_total": 1,
+        "h3_total": 12,
+        "h4_total": 3,
+        "label_locs": [
+          "f100v.13(@Lf,H=1,I=P)"
+        ]
+      },
+      {
+        "word": "oteol",
+        "total": 36,
+        "h1_labels": 1,
+        "h1_total": 13,
+        "h2_total": 7,
+        "h3_total": 9,
+        "h4_total": 6,
+        "label_locs": []
+      },
+      {
+        "word": "otor",
+        "total": 35,
+        "h1_labels": 1,
+        "h1_total": 12,
+        "h2_total": 9,
+        "h3_total": 9,
+        "h4_total": 5,
+        "label_locs": []
+      },
+      {
+        "word": "sheky",
+        "total": 33,
+        "h1_labels": 1,
+        "h1_total": 5,
+        "h2_total": 17,
+        "h3_total": 8,
+        "h4_total": 2,
+        "label_locs": [
+          "f57v.5(+Cc,H=1,I=C)"
+        ]
+      },
+      {
+        "word": "choky",
+        "total": 40,
+        "h1_labels": 1,
+        "h1_total": 25,
+        "h2_total": 3,
+        "h3_total": 8,
+        "h4_total": 4,
+        "label_locs": [
+          "f99r.23(@Lf,H=1,I=P)"
+        ]
+      },
+      {
+        "word": "arody",
+        "total": 11,
+        "h1_labels": 1,
+        "h1_total": 1,
+        "h2_total": 3,
+        "h3_total": 7,
+        "h4_total": 0,
+        "label_locs": [
+          "f88v.4(@Lf,H=1,I=P)"
+        ]
+      },
+      {
+        "word": "opchy",
+        "total": 13,
+        "h1_labels": 1,
+        "h1_total": 7,
+        "h2_total": 0,
+        "h3_total": 6,
+        "h4_total": 0,
+        "label_locs": [
+          "f102v2.13(@Lf,H=1,I=P)"
+        ]
+      },
+      {
+        "word": "opaiin",
+        "total": 15,
+        "h1_labels": 1,
+        "h1_total": 2,
+        "h2_total": 3,
+        "h3_total": 6,
+        "h4_total": 4,
+        "label_locs": [
+          "f57v.2(@Cc,H=1,I=C)"
+        ]
+      },
+      {
+        "word": "sh",
+        "total": 22,
+        "h1_labels": 1,
+        "h1_total": 11,
+        "h2_total": 3,
+        "h3_total": 4,
+        "h4_total": 1,
+        "label_locs": [
+          "f57v.2(@Cc,H=1,I=C)"
+        ]
+      }
+    ],
+    "h4_label_to_h3_count": 248,
+    "h4_label_to_h3_top15": [
+      {
+        "word": "oteo",
+        "total": 16,
+        "h4_labels": 11,
+        "h4_total": 11,
+        "h1_total": 1,
+        "h2_total": 0,
+        "h3_total": 4,
+        "label_locs": [
+          "f67r1.7(+Cc,H=4,I=A)",
+          "f67r1.7(+Cc,H=4,I=A)",
+          "f68r3.1(@Cc,H=4,I=A)",
+          "f70r2.19(@Cc,H=4,I=C)",
+          "f70v1.1(@Cc,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "oteeos",
+        "total": 14,
+        "h4_labels": 10,
+        "h4_total": 10,
+        "h1_total": 1,
+        "h2_total": 0,
+        "h3_total": 3,
+        "label_locs": [
+          "f67r1.7(+Cc,H=4,I=A)",
+          "f68v2.13(@Ro,H=4,I=A)",
+          "f68v1.2(@Cc,H=4,I=A)",
+          "f70r2.17(+Cc,H=4,I=C)",
+          "f70r2.18(+Cc,H=4,I=C)"
+        ]
+      },
+      {
+        "word": "okeody",
+        "total": 35,
+        "h4_labels": 9,
+        "h4_total": 11,
+        "h1_total": 8,
+        "h2_total": 4,
+        "h3_total": 7,
+        "label_locs": [
+          "f68v3.7(@Ri,H=4,I=C)",
+          "f68v1.1(@Cc,H=4,I=A)",
+          "f69v.29(@Ri,H=4,I=C)",
+          "f70r1.15(@Ri,H=4,I=C)",
+          "f72r3.1(@Cc,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "otaly",
+        "total": 21,
+        "h4_labels": 9,
+        "h4_total": 9,
+        "h1_total": 2,
+        "h2_total": 4,
+        "h3_total": 6,
+        "label_locs": [
+          "f68v1.7(@Ro,H=4,I=A)",
+          "f70v2.15(&Lz,H=4,I=Z)",
+          "f70v1.6(&Lz,H=4,I=Z)",
+          "f71v.12(@Cc,H=4,I=Z)",
+          "f72r2.22(@Cc,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "aly",
+        "total": 26,
+        "h4_labels": 7,
+        "h4_total": 7,
+        "h1_total": 0,
+        "h2_total": 9,
+        "h3_total": 8,
+        "label_locs": [
+          "f68v1.2(@Cc,H=4,I=A)",
+          "f70r1.3(+Cc,H=4,I=C)",
+          "f70r1.5(@Ri,H=4,I=C)",
+          "f71v.9(&Lz,H=4,I=Z)",
+          "f71v.12(@Cc,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "daiir",
+        "total": 25,
+        "h4_labels": 7,
+        "h4_total": 8,
+        "h1_total": 9,
+        "h2_total": 2,
+        "h3_total": 4,
+        "label_locs": [
+          "f67r1.14(@Ri,H=4,I=A)",
+          "f68r3.4(@Ri,H=4,I=A)",
+          "f68r3.9(@Ri,H=4,I=A)",
+          "f68v2.6(@Cc,H=4,I=A)"
+        ]
+      },
+      {
+        "word": "oteol",
+        "total": 36,
+        "h4_labels": 6,
+        "h4_total": 6,
+        "h1_total": 13,
+        "h2_total": 7,
+        "h3_total": 9,
+        "label_locs": [
+          "f68v3.5(@Cc,H=4,I=C)",
+          "f68v1.2(@Cc,H=4,I=A)",
+          "f69v.16(@Ri,H=4,I=C)",
+          "f70r2.19(@Cc,H=4,I=C)",
+          "f72r3.14(@Cc,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "okaly",
+        "total": 21,
+        "h4_labels": 6,
+        "h4_total": 6,
+        "h1_total": 0,
+        "h2_total": 6,
+        "h3_total": 9,
+        "label_locs": [
+          "f72r2.10(&Lz,H=4,I=Z)",
+          "f72r2.18(&Lz,H=4,I=Z)",
+          "f72r2.22(@Cc,H=4,I=Z)",
+          "f72v3.9(&Lz,H=4,I=Z)",
+          "f72v3.17(&Lz,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "ary",
+        "total": 23,
+        "h4_labels": 6,
+        "h4_total": 7,
+        "h1_total": 1,
+        "h2_total": 7,
+        "h3_total": 6,
+        "label_locs": [
+          "f67r1.6(+Cc,H=4,I=A)",
+          "f67r1.11(@Ri,H=4,I=A)",
+          "f67v1.3(&L0,H=4,I=A)",
+          "f72r1.4(&Lz,H=4,I=Z)",
+          "f72r1.16(&Lz,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "okchy",
+        "total": 25,
+        "h4_labels": 6,
+        "h4_total": 6,
+        "h1_total": 11,
+        "h2_total": 6,
+        "h3_total": 2,
+        "label_locs": [
+          "f67r2.5(&L0,H=4,I=A)",
+          "f68v3.5(@Cc,H=4,I=C)",
+          "f68v3.14(@Cc,H=4,I=C)",
+          "f68v2.6(@Cc,H=4,I=A)",
+          "f68v1.2(@Cc,H=4,I=A)"
+        ]
+      },
+      {
+        "word": "aiir",
+        "total": 28,
+        "h4_labels": 5,
+        "h4_total": 7,
+        "h1_total": 0,
+        "h2_total": 7,
+        "h3_total": 13,
+        "label_locs": [
+          "f68v1.1(@Cc,H=4,I=A)",
+          "f69r.34(@Ro,H=4,I=C)",
+          "f70r2.16(+Cc,H=4,I=C)",
+          "f70r2.17(+Cc,H=4,I=C)",
+          "f70r2.18(+Cc,H=4,I=C)"
+        ]
+      },
+      {
+        "word": "okeeody",
+        "total": 15,
+        "h4_labels": 5,
+        "h4_total": 7,
+        "h1_total": 1,
+        "h2_total": 0,
+        "h3_total": 6,
+        "label_locs": [
+          "f68v1.2(@Cc,H=4,I=A)",
+          "f69v.1(@Cc,H=4,I=C)",
+          "f71r.18(@Cc,H=4,I=Z)",
+          "f72r3.34(@Cc,H=4,I=Z)",
+          "f73r.24(&Lz,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "oteeody",
+        "total": 12,
+        "h4_labels": 5,
+        "h4_total": 5,
+        "h1_total": 2,
+        "h2_total": 1,
+        "h3_total": 4,
+        "label_locs": [
+          "f68r3.1(@Cc,H=4,I=A)",
+          "f68r3.1(@Cc,H=4,I=A)",
+          "f70v2.1(@Cc,H=4,I=Z)",
+          "f70v1.1(@Cc,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "okees",
+        "total": 15,
+        "h4_labels": 5,
+        "h4_total": 5,
+        "h1_total": 1,
+        "h2_total": 5,
+        "h3_total": 3,
+        "label_locs": [
+          "f67r1.5(@Cc,H=4,I=A)",
+          "f70r2.15(@Cc,H=4,I=C)",
+          "f70v2.20(&Lz,H=4,I=Z)",
+          "f72r1.18(@Cc,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "yteody",
+        "total": 13,
+        "h4_labels": 5,
+        "h4_total": 6,
+        "h1_total": 1,
+        "h2_total": 4,
+        "h3_total": 2,
+        "label_locs": [
+          "f68v2.6(@Cc,H=4,I=A)",
+          "f68v2.12(@Ro,H=4,I=A)",
+          "f70r1.11(@Ri,H=4,I=C)",
+          "f70r2.17(+Cc,H=4,I=C)",
+          "f72v2.14(&Lz,H=4,I=Z)"
+        ]
+      }
+    ],
+    "triple_bridges_count": 154,
+    "triple_bridges_top15": [
+      {
+        "word": "okeody",
+        "total": 35,
+        "by_hand": {
+          "1": 8,
+          "2": 4,
+          "5": 5,
+          "3": 7,
+          "4": 11
+        },
+        "labels_by_hand": {
+          "4": 9,
+          "1": 2
+        },
+        "sample_labels": [
+          "f68v3.7(@Ri,H=4,I=C)",
+          "f68v1.1(@Cc,H=4,I=A)",
+          "f69v.29(@Ri,H=4,I=C)",
+          "f70r1.15(@Ri,H=4,I=C)",
+          "f72r3.1(@Cc,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "otaly",
+        "total": 21,
+        "by_hand": {
+          "3": 6,
+          "4": 9,
+          "2": 4,
+          "1": 2
+        },
+        "labels_by_hand": {
+          "4": 9,
+          "2": 1,
+          "1": 2
+        },
+        "sample_labels": [
+          "f68v1.7(@Ro,H=4,I=A)",
+          "f70v2.15(&Lz,H=4,I=Z)",
+          "f70v1.6(&Lz,H=4,I=Z)",
+          "f71v.12(@Cc,H=4,I=Z)",
+          "f72r2.22(@Cc,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "daiir",
+        "total": 25,
+        "by_hand": {
+          "1": 9,
+          "2": 2,
+          "5": 2,
+          "3": 4,
+          "4": 8
+        },
+        "labels_by_hand": {
+          "1": 1,
+          "4": 7
+        },
+        "sample_labels": [
+          "f57v.2(@Cc,H=1,I=C)",
+          "f67r1.14(@Ri,H=4,I=A)",
+          "f68r3.4(@Ri,H=4,I=A)",
+          "f68r3.9(@Ri,H=4,I=A)",
+          "f68v2.6(@Cc,H=4,I=A)"
+        ]
+      },
+      {
+        "word": "oteol",
+        "total": 36,
+        "by_hand": {
+          "1": 13,
+          "2": 7,
+          "5": 1,
+          "4": 6,
+          "3": 9
+        },
+        "labels_by_hand": {
+          "4": 6,
+          "1": 1
+        },
+        "sample_labels": [
+          "f68v3.5(@Cc,H=4,I=C)",
+          "f68v1.2(@Cc,H=4,I=A)",
+          "f69v.16(@Ri,H=4,I=C)",
+          "f70r2.19(@Cc,H=4,I=C)",
+          "f72r3.14(@Cc,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "aly",
+        "total": 26,
+        "by_hand": {
+          "2": 9,
+          "3": 8,
+          "5": 2,
+          "4": 7
+        },
+        "labels_by_hand": {
+          "4": 7
+        },
+        "sample_labels": [
+          "f68v1.2(@Cc,H=4,I=A)",
+          "f70r1.3(+Cc,H=4,I=C)",
+          "f70r1.5(@Ri,H=4,I=C)",
+          "f71v.9(&Lz,H=4,I=Z)",
+          "f71v.12(@Cc,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "okchy",
+        "total": 25,
+        "by_hand": {
+          "1": 11,
+          "2": 6,
+          "4": 6,
+          "3": 2
+        },
+        "labels_by_hand": {
+          "4": 6
+        },
+        "sample_labels": [
+          "f67r2.5(&L0,H=4,I=A)",
+          "f68v3.5(@Cc,H=4,I=C)",
+          "f68v3.14(@Cc,H=4,I=C)",
+          "f68v2.6(@Cc,H=4,I=A)",
+          "f68v1.2(@Cc,H=4,I=A)"
+        ]
+      },
+      {
+        "word": "okees",
+        "total": 15,
+        "by_hand": {
+          "2": 5,
+          "1": 1,
+          "5": 1,
+          "4": 5,
+          "3": 3
+        },
+        "labels_by_hand": {
+          "1": 1,
+          "4": 5,
+          "2": 1
+        },
+        "sample_labels": [
+          "f57v.2(@Cc,H=1,I=C)",
+          "f67r1.5(@Cc,H=4,I=A)",
+          "f70r2.15(@Cc,H=4,I=C)",
+          "f70v2.20(&Lz,H=4,I=Z)",
+          "f72r1.18(@Cc,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "ary",
+        "total": 23,
+        "by_hand": {
+          "2": 7,
+          "5": 1,
+          "3": 6,
+          "4": 7,
+          "1": 1,
+          "@": 1
+        },
+        "labels_by_hand": {
+          "4": 6
+        },
+        "sample_labels": [
+          "f67r1.6(+Cc,H=4,I=A)",
+          "f67r1.11(@Ri,H=4,I=A)",
+          "f67v1.3(&L0,H=4,I=A)",
+          "f72r1.4(&Lz,H=4,I=Z)",
+          "f72r1.16(&Lz,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "okaly",
+        "total": 21,
+        "by_hand": {
+          "2": 6,
+          "3": 9,
+          "4": 6
+        },
+        "labels_by_hand": {
+          "4": 6,
+          "2": 1
+        },
+        "sample_labels": [
+          "f72r2.10(&Lz,H=4,I=Z)",
+          "f72r2.18(&Lz,H=4,I=Z)",
+          "f72r2.22(@Cc,H=4,I=Z)",
+          "f72v3.9(&Lz,H=4,I=Z)",
+          "f72v3.17(&Lz,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "choky",
+        "total": 40,
+        "by_hand": {
+          "1": 25,
+          "2": 3,
+          "3": 8,
+          "4": 4
+        },
+        "labels_by_hand": {
+          "4": 4,
+          "1": 1
+        },
+        "sample_labels": [
+          "f69v.2(@Cc,H=4,I=C)",
+          "f70r1.2(@Cc,H=4,I=C)",
+          "f70r2.15(@Cc,H=4,I=C)",
+          "f70r2.19(@Cc,H=4,I=C)",
+          "f99r.23(@Lf,H=1,I=P)"
+        ]
+      },
+      {
+        "word": "yteody",
+        "total": 13,
+        "by_hand": {
+          "1": 1,
+          "2": 4,
+          "4": 6,
+          "3": 2
+        },
+        "labels_by_hand": {
+          "4": 5
+        },
+        "sample_labels": [
+          "f68v2.6(@Cc,H=4,I=A)",
+          "f68v2.12(@Ro,H=4,I=A)",
+          "f70r1.11(@Ri,H=4,I=C)",
+          "f70r2.17(+Cc,H=4,I=C)",
+          "f72v2.14(&Lz,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "otor",
+        "total": 35,
+        "by_hand": {
+          "1": 12,
+          "2": 9,
+          "4": 5,
+          "3": 9
+        },
+        "labels_by_hand": {
+          "4": 4,
+          "2": 1,
+          "1": 1
+        },
+        "sample_labels": [
+          "f67r1.5(@Cc,H=4,I=A)",
+          "f68r1.26(@Ls,H=4,I=A)",
+          "f70v1.1(@Cc,H=4,I=Z)",
+          "f71v.12(@Cc,H=4,I=Z)",
+          "f86v4.1(@Cc,H=2,I=C)"
+        ]
+      },
+      {
+        "word": "aiir",
+        "total": 28,
+        "by_hand": {
+          "2": 7,
+          "4": 7,
+          "3": 13,
+          "@": 1
+        },
+        "labels_by_hand": {
+          "4": 5,
+          "2": 1
+        },
+        "sample_labels": [
+          "f68v1.1(@Cc,H=4,I=A)",
+          "f69r.34(@Ro,H=4,I=C)",
+          "f70r2.16(+Cc,H=4,I=C)",
+          "f70r2.17(+Cc,H=4,I=C)",
+          "f70r2.18(+Cc,H=4,I=C)"
+        ]
+      },
+      {
+        "word": "otees",
+        "total": 12,
+        "by_hand": {
+          "5": 1,
+          "4": 5,
+          "2": 3,
+          "1": 1,
+          "3": 2
+        },
+        "labels_by_hand": {
+          "4": 5,
+          "2": 3
+        },
+        "sample_labels": [
+          "f68v2.6(@Cc,H=4,I=A)",
+          "f70v2.1(@Cc,H=4,I=Z)",
+          "f72r2.6(@Cc,H=4,I=Z)",
+          "f72r2.32(@Cc,H=4,I=Z)",
+          "f72r3.14(@Cc,H=4,I=Z)"
+        ]
+      },
+      {
+        "word": "os",
+        "total": 32,
+        "by_hand": {
+          "1": 15,
+          "2": 8,
+          "4": 5,
+          "3": 4
+        },
+        "labels_by_hand": {
+          "4": 3,
+          "2": 4,
+          "1": 1
+        },
+        "sample_labels": [
+          "f69r.15(&L0,H=4,I=C)",
+          "f70r1.3(+Cc,H=4,I=C)",
+          "f72r3.1(@Cc,H=4,I=Z)",
+          "f85r2.1(@Cc,H=2,I=C)",
+          "f86v4.1(@Cc,H=2,I=C)"
+        ]
+      }
+    ]
+  }
+}

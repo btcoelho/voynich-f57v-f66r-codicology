@@ -1,0 +1,834 @@
+{
+  "test1_ring2_vs_f66r_margin_chars": {
+    "ring2_len": 68,
+    "margin_chars_len": 34,
+    "margin_chars_seq": [
+      "y",
+      "o",
+      "s",
+      "sh",
+      "y",
+      "d",
+      "o",
+      "f",
+      "@169;",
+      "x",
+      "air",
+      "d",
+      "sh",
+      "y",
+      "f",
+      "f",
+      "y",
+      "o",
+      "d",
+      "s",
+      "f",
+      "c",
+      "@172;",
+      "x",
+      "t",
+      "o",
+      "@195;",
+      "l",
+      "r",
+      "t",
+      "o",
+      "x",
+      "p",
+      "d"
+    ],
+    "margin_best_autocorr": {
+      "lag": 5,
+      "score": 0.1471
+    },
+    "margin_autocorr_lag17": 0.0588,
+    "p_value_lag17": 0.663,
+    "shared_alphabet": [
+      "@169;",
+      "@172;",
+      "c",
+      "d",
+      "f",
+      "l",
+      "o",
+      "p",
+      "r",
+      "t",
+      "x",
+      "y"
+    ],
+    "shared_alphabet_count": 12,
+    "best_window_alignment_matches": 4,
+    "best_window_offset_in_ring2": 1,
+    "p_value_window_alignment": 0.8611,
+    "adjacent_bigram_overlap": 2,
+    "p_value_bigram_overlap": 0.2424,
+    "special_signs_positions_in_16_49": [
+      {
+        "line": 24,
+        "idx_0": 8,
+        "idx_1": 9,
+        "sign": "@169;"
+      },
+      {
+        "line": 38,
+        "idx_0": 22,
+        "idx_1": 23,
+        "sign": "@172;"
+      },
+      {
+        "line": 42,
+        "idx_0": 26,
+        "idx_1": 27,
+        "sign": "@195;"
+      }
+    ]
+  },
+  "test2_f66r_margin15_vs_f57v_and_body": {
+    "margin15_words": [
+      "rary",
+      "rals",
+      "qor",
+      "dary",
+      "ykeol",
+      "saly",
+      "salf",
+      "fary",
+      "qotesy",
+      "ykaly",
+      "doly",
+      "saiin",
+      "qokal",
+      "qolsa",
+      "raral"
+    ],
+    "cosine_bigram_margin15_vs_f57v": 0.5517,
+    "p_value_margin15_vs_f57v_vs_randomB": 0.7895,
+    "cosine_bigram_margin15_vs_f66r_body": 0.3644,
+    "cosine_bigram_f57v_vs_f66r_body": 0.7065,
+    "exact_shared_margin15_f57v": [],
+    "exact_shared_margin15_f66r_body": [
+      "dary",
+      "qokal"
+    ]
+  },
+  "test3_quire8_affinity_vs_f57v": [
+    {
+      "folio": "f58v",
+      "n_words": 366,
+      "bigram_cosine_vs_f57v": 0.7552,
+      "exact_shared_words": 13
+    },
+    {
+      "folio": "f58r",
+      "n_words": 368,
+      "bigram_cosine_vs_f57v": 0.7488,
+      "exact_shared_words": 14
+    },
+    {
+      "folio": "f66v",
+      "n_words": 112,
+      "bigram_cosine_vs_f57v": 0.7428,
+      "exact_shared_words": 6
+    },
+    {
+      "folio": "f66r",
+      "n_words": 313,
+      "bigram_cosine_vs_f57v": 0.7227,
+      "exact_shared_words": 15
+    },
+    {
+      "folio": "f57r",
+      "n_words": 81,
+      "bigram_cosine_vs_f57v": 0.614,
+      "exact_shared_words": 6
+    },
+    {
+      "folio": "f65v",
+      "n_words": 38,
+      "bigram_cosine_vs_f57v": 0.5484,
+      "exact_shared_words": 4
+    },
+    {
+      "folio": "f65r",
+      "n_words": 3,
+      "bigram_cosine_vs_f57v": 0.3724,
+      "exact_shared_words": 0
+    }
+  ],
+  "test4_f66r_paragraphs": [
+    {
+      "paragraph": "P1",
+      "lines": "50-50",
+      "n_lines": 1,
+      "n_words": 9,
+      "first_word": "pdaiin",
+      "top3_initials": [
+        [
+          "o",
+          3
+        ],
+        [
+          "c",
+          3
+        ],
+        [
+          "p",
+          1
+        ]
+      ]
+    },
+    {
+      "paragraph": "P2",
+      "lines": "51-51",
+      "n_lines": 1,
+      "n_words": 9,
+      "first_word": "sair",
+      "top3_initials": [
+        [
+          "q",
+          4
+        ],
+        [
+          "o",
+          3
+        ],
+        [
+          "s",
+          2
+        ]
+      ]
+    },
+    {
+      "paragraph": "P3",
+      "lines": "52-52",
+      "n_lines": 1,
+      "n_words": 10,
+      "first_word": "ykshedy",
+      "top3_initials": [
+        [
+          "c",
+          6
+        ],
+        [
+          "y",
+          1
+        ],
+        [
+          "q",
+          1
+        ]
+      ]
+    },
+    {
+      "paragraph": "P4",
+      "lines": "53-53",
+      "n_lines": 1,
+      "n_words": 11,
+      "first_word": "shdy",
+      "top3_initials": [
+        [
+          "q",
+          3
+        ],
+        [
+          "c",
+          3
+        ],
+        [
+          "s",
+          1
+        ]
+      ]
+    },
+    {
+      "paragraph": "P5",
+      "lines": "54-54",
+      "n_lines": 1,
+      "n_words": 8,
+      "first_word": "qokeeody",
+      "top3_initials": [
+        [
+          "q",
+          5
+        ],
+        [
+          "s",
+          1
+        ],
+        [
+          "o",
+          1
+        ]
+      ]
+    },
+    {
+      "paragraph": "P6",
+      "lines": "55-55",
+      "n_lines": 1,
+      "n_words": 8,
+      "first_word": "ykeeody",
+      "top3_initials": [
+        [
+          "c",
+          3
+        ],
+        [
+          "y",
+          1
+        ],
+        [
+          "o",
+          1
+        ]
+      ]
+    },
+    {
+      "paragraph": "P7",
+      "lines": "56-56",
+      "n_lines": 1,
+      "n_words": 3,
+      "first_word": "dsheol",
+      "top3_initials": [
+        [
+          "d",
+          1
+        ],
+        [
+          "o",
+          1
+        ],
+        [
+          "s",
+          1
+        ]
+      ]
+    },
+    {
+      "paragraph": "P8",
+      "lines": "57-57",
+      "n_lines": 1,
+      "n_words": 8,
+      "first_word": "tocpheey",
+      "top3_initials": [
+        [
+          "q",
+          3
+        ],
+        [
+          "d",
+          2
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    {
+      "paragraph": "P9",
+      "lines": "58-58",
+      "n_lines": 1,
+      "n_words": 10,
+      "first_word": "dsholdaiir",
+      "top3_initials": [
+        [
+          "d",
+          3
+        ],
+        [
+          "s",
+          3
+        ],
+        [
+          "q",
+          1
+        ]
+      ]
+    },
+    {
+      "paragraph": "P10",
+      "lines": "59-59",
+      "n_lines": 1,
+      "n_words": 10,
+      "first_word": "qo",
+      "top3_initials": [
+        [
+          "c",
+          3
+        ],
+        [
+          "s",
+          3
+        ],
+        [
+          "d",
+          2
+        ]
+      ]
+    },
+    {
+      "paragraph": "P11",
+      "lines": "60-60",
+      "n_lines": 1,
+      "n_words": 9,
+      "first_word": "shor",
+      "top3_initials": [
+        [
+          "s",
+          3
+        ],
+        [
+          "q",
+          3
+        ],
+        [
+          "c",
+          2
+        ]
+      ]
+    },
+    {
+      "paragraph": "P12",
+      "lines": "61-61",
+      "n_lines": 1,
+      "n_words": 11,
+      "first_word": "qokchey",
+      "top3_initials": [
+        [
+          "d",
+          3
+        ],
+        [
+          "q",
+          2
+        ],
+        [
+          "c",
+          2
+        ]
+      ]
+    },
+    {
+      "paragraph": "P13",
+      "lines": "62-62",
+      "n_lines": 1,
+      "n_words": 9,
+      "first_word": "ol",
+      "top3_initials": [
+        [
+          "c",
+          2
+        ],
+        [
+          "d",
+          2
+        ],
+        [
+          "a",
+          2
+        ]
+      ]
+    },
+    {
+      "paragraph": "P14",
+      "lines": "63-63",
+      "n_lines": 1,
+      "n_words": 9,
+      "first_word": "pchof",
+      "top3_initials": [
+        [
+          "o",
+          3
+        ],
+        [
+          "p",
+          1
+        ],
+        [
+          "s",
+          1
+        ]
+      ]
+    },
+    {
+      "paragraph": "P15",
+      "lines": "64-64",
+      "n_lines": 1,
+      "n_words": 10,
+      "first_word": "dalcheeeky",
+      "top3_initials": [
+        [
+          "s",
+          3
+        ],
+        [
+          "d",
+          2
+        ],
+        [
+          "c",
+          2
+        ]
+      ]
+    },
+    {
+      "paragraph": "P16",
+      "lines": "65-65",
+      "n_lines": 1,
+      "n_words": 11,
+      "first_word": "dor",
+      "top3_initials": [
+        [
+          "d",
+          2
+        ],
+        [
+          "s",
+          2
+        ],
+        [
+          "c",
+          2
+        ]
+      ]
+    },
+    {
+      "paragraph": "P17",
+      "lines": "66-66",
+      "n_lines": 1,
+      "n_words": 7,
+      "first_word": "shor",
+      "top3_initials": [
+        [
+          "s",
+          4
+        ],
+        [
+          "d",
+          1
+        ],
+        [
+          "q",
+          1
+        ]
+      ]
+    },
+    {
+      "paragraph": "P18",
+      "lines": "67-67",
+      "n_lines": 1,
+      "n_words": 9,
+      "first_word": "psheody",
+      "top3_initials": [
+        [
+          "s",
+          3
+        ],
+        [
+          "p",
+          1
+        ],
+        [
+          "c",
+          1
+        ]
+      ]
+    },
+    {
+      "paragraph": "P19",
+      "lines": "68-68",
+      "n_lines": 1,
+      "n_words": 12,
+      "first_word": "sair",
+      "top3_initials": [
+        [
+          "d",
+          8
+        ],
+        [
+          "s",
+          1
+        ],
+        [
+          "o",
+          1
+        ]
+      ]
+    },
+    {
+      "paragraph": "P20",
+      "lines": "69-69",
+      "n_lines": 1,
+      "n_words": 9,
+      "first_word": "tosheo",
+      "top3_initials": [
+        [
+          "o",
+          4
+        ],
+        [
+          "q",
+          2
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    {
+      "paragraph": "P21",
+      "lines": "70-70",
+      "n_lines": 1,
+      "n_words": 11,
+      "first_word": "todeeey",
+      "top3_initials": [
+        [
+          "s",
+          4
+        ],
+        [
+          "k",
+          3
+        ],
+        [
+          "c",
+          2
+        ]
+      ]
+    },
+    {
+      "paragraph": "P22",
+      "lines": "71-71",
+      "n_lines": 1,
+      "n_words": 10,
+      "first_word": "saiir",
+      "top3_initials": [
+        [
+          "s",
+          3
+        ],
+        [
+          "c",
+          3
+        ],
+        [
+          "k",
+          2
+        ]
+      ]
+    },
+    {
+      "paragraph": "P23",
+      "lines": "72-72",
+      "n_lines": 1,
+      "n_words": 10,
+      "first_word": "sshedy",
+      "top3_initials": [
+        [
+          "c",
+          3
+        ],
+        [
+          "s",
+          2
+        ],
+        [
+          "o",
+          2
+        ]
+      ]
+    },
+    {
+      "paragraph": "P24",
+      "lines": "73-73",
+      "n_lines": 1,
+      "n_words": 10,
+      "first_word": "ysheeod",
+      "top3_initials": [
+        [
+          "q",
+          3
+        ],
+        [
+          "c",
+          3
+        ],
+        [
+          "d",
+          2
+        ]
+      ]
+    },
+    {
+      "paragraph": "P25",
+      "lines": "74-74",
+      "n_lines": 1,
+      "n_words": 9,
+      "first_word": "ydaiin",
+      "top3_initials": [
+        [
+          "o",
+          3
+        ],
+        [
+          "y",
+          1
+        ],
+        [
+          "s",
+          1
+        ]
+      ]
+    },
+    {
+      "paragraph": "P26",
+      "lines": "75-75",
+      "n_lines": 1,
+      "n_words": 12,
+      "first_word": "tcheo",
+      "top3_initials": [
+        [
+          "o",
+          4
+        ],
+        [
+          "s",
+          2
+        ],
+        [
+          "l",
+          2
+        ]
+      ]
+    },
+    {
+      "paragraph": "P27",
+      "lines": "76-76",
+      "n_lines": 1,
+      "n_words": 9,
+      "first_word": "daiin",
+      "top3_initials": [
+        [
+          "q",
+          4
+        ],
+        [
+          "s",
+          2
+        ],
+        [
+          "d",
+          1
+        ]
+      ]
+    },
+    {
+      "paragraph": "P28",
+      "lines": "77-77",
+      "n_lines": 1,
+      "n_words": 10,
+      "first_word": "qokey",
+      "top3_initials": [
+        [
+          "q",
+          3
+        ],
+        [
+          "c",
+          2
+        ],
+        [
+          "a",
+          1
+        ]
+      ]
+    },
+    {
+      "paragraph": "P29",
+      "lines": "78-78",
+      "n_lines": 1,
+      "n_words": 9,
+      "first_word": "dor",
+      "top3_initials": [
+        [
+          "l",
+          3
+        ],
+        [
+          "d",
+          2
+        ],
+        [
+          "s",
+          2
+        ]
+      ]
+    },
+    {
+      "paragraph": "P30",
+      "lines": "79-79",
+      "n_lines": 1,
+      "n_words": 8,
+      "first_word": "sheol",
+      "top3_initials": [
+        [
+          "o",
+          2
+        ],
+        [
+          "s",
+          1
+        ],
+        [
+          "l",
+          1
+        ]
+      ]
+    },
+    {
+      "paragraph": "P31",
+      "lines": "80-80",
+      "n_lines": 1,
+      "n_words": 9,
+      "first_word": "daiin",
+      "top3_initials": [
+        [
+          "s",
+          3
+        ],
+        [
+          "d",
+          2
+        ],
+        [
+          "q",
+          2
+        ]
+      ]
+    },
+    {
+      "paragraph": "P32",
+      "lines": "81-81",
+      "n_lines": 1,
+      "n_words": 5,
+      "first_word": "lchey",
+      "top3_initials": [
+        [
+          "l",
+          2
+        ],
+        [
+          "s",
+          2
+        ],
+        [
+          "c",
+          1
+        ]
+      ]
+    }
+  ]
+}

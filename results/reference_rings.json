@@ -1,0 +1,209 @@
+{
+  "metadata": {
+    "created": "2026-12-30",
+    "purpose": "Reference dataset of historical circular/volvelle ring sequences for structural comparison against Voynich f57v Ring 2",
+    "verification_policy": "All sequences transcribed directly from downloaded primary images or verified editions in scratch/voynich_rings/ or the attached PDF."
+  },
+  "specimens": [
+    {
+      "id": "computus_volvelle_lunar_lccn2007681105",
+      "category": "volvelle_computus",
+      "title": "Volvelle lunar e calendário zodiacal (Library of Congress LCCN 2007681105)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_volvelle_showing_the_movement_of_the_moon_throughout_the_calendar_year_LCCN2007681105.jpg",
+      "local_image": "scratch/voynich_rings/lunar_calendar_volvelle.jpg",
+      "rings": [
+        {
+          "name": "Anel 1 (borda exterior)",
+          "cells": 360,
+          "unique_elements": 1,
+          "period": 1,
+          "direction": "continuous",
+          "sequence_summary": "360 divisões de 1 grau (30 por signo)"
+        },
+        {
+          "name": "Anel 2 (décadas de graus)",
+          "cells": 36,
+          "unique_elements": 3,
+          "period": 3,
+          "direction": "anti-clockwise_per_sign",
+          "sequence": ["10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30"]
+        },
+        {
+          "name": "Anel 3 (signos do zodíaco)",
+          "cells": 12,
+          "unique_elements": 12,
+          "period": 12,
+          "direction": "clockwise_from_12h",
+          "sequence": ["Sagittarius", "Scorpio", "Libra", "Virgo", "Leo", "Cancer", "Gemini", "Taurus", "Aries", "Pisces", "Aquarius", "Capricorn"]
+        },
+        {
+          "name": "Anel 4 (onda numérica simétrica 0-6-0)",
+          "cells": 26,
+          "unique_elements": 7,
+          "period": 13,
+          "direction": "clockwise_from_3h",
+          "sequence": ["0", "0", "1", "2", "3", "4", "5", "6", "5", "4", "3", "2", "1", "0", "0", "1", "2", "3", "4", "5", "6", "5", "4", "3", "2", "1"]
+        },
+        {
+          "name": "Anel 5 (disco móvel interno — horas)",
+          "cells": 12,
+          "unique_elements": 12,
+          "period": 12,
+          "direction": "clockwise_from_6h",
+          "sequence": ["12", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11"]
+        }
+      ]
+    },
+    {
+      "id": "computus_volvelle_apian_1524",
+      "category": "volvelle_computus",
+      "title": "Instrument théorique du Soleil — Petrus Apianus, La Cosmographie (1524)",
+      "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k6335840k",
+      "local_image": "scratch/voynich_rings/apian_1524_volvelle.jpg",
+      "rings": [
+        {
+          "name": "Anel 1 (décadas de graus)",
+          "cells": 36,
+          "unique_elements": 3,
+          "period": 3,
+          "direction": "counter-clockwise_from_12h",
+          "sequence": ["10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30", "10", "20", "30"]
+        },
+        {
+          "name": "Anel 2 (signos do zodíaco)",
+          "cells": 12,
+          "unique_elements": 12,
+          "period": 12,
+          "direction": "counter-clockwise_from_12h",
+          "sequence": ["CANCER", "LEO", "VIRGO", "LIBRA", "SCORPIVS", "SAGITTARIVS", "CAPRICORNVS", "AQVARIVS", "PISCES", "ARIES", "TAVRVS", "GEMINI"]
+        },
+        {
+          "name": "Anel 3 (meses do ano)",
+          "cells": 12,
+          "unique_elements": 12,
+          "period": 12,
+          "direction": "counter-clockwise_from_12h",
+          "sequence": ["IVNIVS", "IVLIVS", "AVGVST9", "SEPTEMB9", "OCTOBER", "NOVEMB9", "DECEMB9", "IANVARI", "FEBRVA", "MARTIVS", "APRILIS", "MAIVS"]
+        },
+        {
+          "name": "Anel 4 (dias do mês por décadas)",
+          "cells": 36,
+          "unique_elements": 5,
+          "period": "quasi-3",
+          "direction": "counter-clockwise_from_12h",
+          "sequence": ["10", "20", "30", "10", "20", "31", "10", "20", "31", "10", "20", "30", "10", "20", "31", "10", "20", "30", "10", "20", "29?", "10", "20", "31", "10", "20", "28", "10", "20", "31", "10", "20", "30", "10", "20", "31"]
+        }
+      ]
+    },
+    {
+      "id": "llull_ars_brevis_quarta_figura_1308",
+      "category": "combinatorial_medieval",
+      "title": "Ramon Llull, Ars brevis (1308) / Ars Magna — Quarta Figura",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Llull_-_Ars_Magna_Fig_1-4.png",
+      "local_image": "scratch/voynich_rings/llull_fig1_4.png",
+      "rings": [
+        {
+          "name": "Anel exterior (fixo)",
+          "cells": 9,
+          "unique_elements": 9,
+          "period": 9,
+          "direction": "clockwise_from_12h",
+          "sequence": ["B", "C", "D", "E", "F", "G", "H", "I", "K"]
+        },
+        {
+          "name": "Anel médio (móvel)",
+          "cells": 9,
+          "unique_elements": 9,
+          "period": 9,
+          "direction": "clockwise_from_12h",
+          "sequence": ["B", "C", "D", "E", "F", "G", "H", "I", "K"]
+        },
+        {
+          "name": "Anel interior (móvel)",
+          "cells": 9,
+          "unique_elements": 9,
+          "period": 9,
+          "direction": "clockwise_from_12h",
+          "sequence": ["B", "C", "D", "E", "F", "G", "H", "I", "K"]
+        }
+      ]
+    },
+    {
+      "id": "alberti_cipher_disk_1467",
+      "category": "renaissance_cipher_disk",
+      "title": "Leon Battista Alberti, De componendis cifris (1467)",
+      "source_url": "PDF attached p. 11 (Alberti_cipher_disk.svg)",
+      "local_image": "bystroushaak-notes-on-ai-assisted-voynich-research-2026-12.pdf (p. 11)",
+      "rings": [
+        {
+          "name": "Anel exterior (Stabilis / fixo)",
+          "cells": 24,
+          "unique_elements": 24,
+          "period": 24,
+          "direction": "clockwise_from_12h",
+          "sequence": ["A", "B", "C", "D", "E", "F", "G", "I", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "V", "X", "Z", "1", "2", "3", "4"]
+        },
+        {
+          "name": "Anel interior (Mobilis / móvel)",
+          "cells": 24,
+          "unique_elements": 24,
+          "period": 24,
+          "direction": "clockwise_from_12h",
+          "sequence": ["a", "c", "e", "g", "k", "l", "n", "p", "r", "t", "v", "z", "&", "x", "y", "s", "o", "m", "q", "i", "h", "f", "d", "b"]
+        }
+      ]
+    },
+    {
+      "id": "sefer_yetzirah_231_gates_wheel",
+      "category": "kabbalistic_cosmological",
+      "title": "Roda das 22 Letras do Sefer Yetzirah (2:4 — 3 Mães, 7 Duplas, 12 Simples)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yetziratic_wheel.png",
+      "local_image": "scratch/voynich_rings/yetziratic_wheel.png",
+      "rings": [
+        {
+          "name": "Anel interno (3 Letras Mães / Elementos)",
+          "cells": 3,
+          "unique_elements": 3,
+          "period": 3,
+          "direction": "clockwise_from_2h",
+          "sequence": ["א", "מ", "ש"]
+        },
+        {
+          "name": "Anel médio (7 Letras Duplas / Planetas / Dias)",
+          "cells": 7,
+          "unique_elements": 7,
+          "period": 7,
+          "direction": "clockwise_from_12h30",
+          "sequence": ["ב", "ג", "ד", "כ", "פ", "ר", "ת"]
+        },
+        {
+          "name": "Anel externo (12 Letras Simples / Signos / Meses)",
+          "cells": 12,
+          "unique_elements": 12,
+          "period": 12,
+          "direction": "clockwise_from_12h30",
+          "sequence": ["ה", "ו", "ז", "ח", "ט", "י", "ל", "נ", "ס", "ע", "צ", "ק"]
+        }
+      ]
+    },
+    {
+      "id": "voynich_f57v_ring2_reva",
+      "category": "voynich_target",
+      "title": "Manuscrito Voynich, f57v — Anel 2 (transcrição REVA, @bystroushaak 2026)",
+      "source_url": "bystroushaak-notes-on-ai-assisted-voynich-research-2026-12.pdf (pp. 10, 16, 17, 20)",
+      "local_image": "bystroushaak-notes-on-ai-assisted-voynich-research-2026-12.pdf",
+      "rings": [
+        {
+          "name": "Anel 2 (4 quadrantes x 17 signos)",
+          "cells": 68,
+          "unique_elements": 18,
+          "period": 17,
+          "direction": "clockwise_Q1_to_Q4",
+          "base_17_pattern": ["o", "l", "d", "r", "v", "x", "k", "m", "[f/p]", "169v", "t", "s?", "170", "171", "y", "e", "172"],
+          "exclusive_wheel_signs": ["v", "169v", "170", "171", "172"],
+          "quadrant_variation": "Posição #9 é 'f' em Q1 e Q2, e 'p' em Q3 e Q4"
+        }
+      ]
+    }
+  ]
+}

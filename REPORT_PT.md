@@ -1,0 +1,54 @@
+# Arquitetura Operacional e Codicológica do Eixo `f57v ↔ f66r` no Manuscrito Voynich (Beinecke MS 408)
+
+*English version available in [README.md](README.md).*
+
+## Resumo Executivo
+Este repositório apresenta uma análise reprodutível **estrutural, estatística, paleográfica e codicológica** do eixo **`f57v ↔ f66r`** e da estrutura de oficina das 5 mãos no Manuscrito Voynich (Beinecke MS 408), sem assumir mapeamentos fonéticos nem traduções não validadas.
+
+Combinando controlos de permutação de Monte Carlo (`2 000–10 000` iterações) com metadados codicológicos IVTFF 2.0 (bifólios `$B` e mãos de Lisa Fagin Davis `$H`) da transliteração Zandbergen–Landini (`ZL3b-n.txt`), documentamos **cinco resultados positivos verificados** e **sete hipóteses falsificadas** que eliminam becos sem saída comuns.
+
+---
+
+## 1. Resultados Positivos Verificados
+
+### A. `f57v` Anel 2 (`4 × 17`) pertence ao regime de escalas de *volvelle/computus*, não ao Disco de Alberti
+No espaço métrico `(TTR, H_norm, MaxAC)` ([`scripts/analyze_rings.py`](scripts/analyze_rings.py), [`results/metrics_report.json`](results/metrics_report.json)):
+- **`f57v` Anel 2 (`68 = 4 × 17`, com mutação `f → p` na pos. #9 entre Q1–Q2 e Q3–Q4):** `TTR = 0.2647`, `H_norm = 0.6811`, `MaxAC = 0.9706` (`lag = 17`).
+- **Distância euclidiana a escalas periódicas de volvéis:** `0.0950` (Volvelle Lunar LCCN `2007681105`, Anel 4 `0–6–0`) e `0.3071` (Petrus Apianus 1524, Anel 4 dias/décadas com fecho variável `{28, 29?, 30, 31}`).
+- **Distância ao regime alfabético/taxonômico (`TTR = 1.0, MaxAC = 0.0`):** `1.2587` — inclui o **Disco de Alberti (1467)** (também anacrónico face ao C-14 do pergaminho, `1404–1438`), a *Quarta Figura* de Ramon Llull (1308) e a roda do *Sefer Yetzirah*.
+
+### B. A ponte `f57v ↔ f66r` (`@169;`, `@172;`) é paleograficamente autêntica — e fisicamente um díptico aberto
+1. **Verificação paleográfica (`voynich.nu/transcr.html`, rev. Maio 2025; notas de Stolfi `f57v.R2`):** `@169;` (`L9^`), `@170;`, `@171;` (*gallows* de 3 laços) e `@172;` (*lambda* invertido, anotado `<!cf f57v?>` em `f66r.38` no ZL3b) são **glifos raros distintos**, exclusivos de `f57v` e `f66r`.
+2. **Díptico físico no Caderno 8 (`$Q=H, $B=1`):** `f57` e `f66` formam **a mesma folha física de pergaminho**. Na folha aberta (ou antes da inserção de `f58+f65` e dos fólios perdidos `f59–f64`), **`f57v` (Mão 1)** e **`f66r` (Mão 5)** ficavam **frente a frente**, com a margem dupla esquerda de `f66r` (`15` palavras + `34` signos isolados) encostada à dobra central, ao lado da borda direita da roda `f57v`.
+
+### C. A coluna marginal exterior `f66r.1–15` comporta-se como índice de nomenclatura/rótulos
+Em [`scripts/analyze_anchors_and_margin15.py`](scripts/analyze_anchors_and_margin15.py) ([`results/anchors_and_margin15.json`](results/anchors_and_margin15.json)):
+- `13/15` palavras de `f66r.1–15` **nunca ocorrem no corpo de `f66r`** (`f66r.50–81`) e `6/15` são *hapax* absolutos (`rals, salf, fary, qotesy, qolsa, raral`).
+- Nas **`7` palavras não-triviais** atestadas fora de `f66r` (`rary, qor, dary, ykeol, saly, ykaly, doly`), **`17,14%` (`12/70`) ocorrem em rótulos/legendas**, quase o dobro da taxa base do manuscrito (**`9,12%`**, `3 442 / 37 726`), incluindo rótulos isolados de 1 palavra em **Farmacêutica** (`dary` `f88r.14`, `doly` `f89r2.2`), **Balneológica** (`dary` `f75v.30`) e **Zodíaco/Astronómica** (`rary, saly, ykaly`).
+
+### D. Arquitetura de oficina: 5 escribas especializados ligados em apenas `2` folhas físicas
+Cruzando as mãos de Lisa Fagin Davis (`$H=1..5`) com secções (`$I`) e bifólios (`$B`) ([`scripts/trace_hand5.py`](scripts/trace_hand5.py), [`scripts/analyze_workshop_seams_and_bridges.py`](scripts/analyze_workshop_seams_and_bridges.py)):
+- **Mão 1 (`113` pp., `L=A`):** Herbal (`95`) + Farmacêutica (`16`) + a roda única `f57v`.
+- **Mão 2 (`46` pp., `L=B`):** **100% da Balneológica (`19`)** + Herbal (`20`), Texto (`4`), Cosmológica (`3`).
+- **Mão 3 (`33` pp., quase toda `L=B`):** **100% das Receitas/Estrelas (`24`)** + Herbal (`8`), Texto (`1`).
+- **Mão 4 (`27` pp.):** **100% do Zodíaco (`12`) + 100% da Astronómica (`8`)** + Cosmológica (`7`).
+- **Mão 5 (`7` pp., `L=B`):** Restrita a **bifólios exteriores (`$B=1`)** no Caderno 6 (`f41+f48`, 4 Herbal B) e no Caderno 8 (`f57+f66`: `f57r`, `f66r`, `f66v`).
+- **Apenas `2` folhas físicas** juntam duas das 5 mãos principais — exatamente os dois grandes polos diagramáticos: **`f57+f66`** (`Mão 1` + `Mão 5`) e **`f85–f86 / fRos`** (`Mão 4` + `Mão 2`).
+
+### E. Estrutura interna de `f57v` e horizonte histórico (1380–1450)
+- **Agrupamento no Anel 4:** agrupamento estatisticamente significativo (`6` transições circulares, **`p = 0.0083`**, `10 000` permutações): `28` signos isolados (com `@170;` e `@171;`) + cláusula compacta de `5` palavras (`dar teodar otodal sheky oteeody`).
+- **Paralelos históricos (1380–1450):** `Getty MS Ludwig XII 7` (c. 1386), `Cambridge MS Pepys 911` (volvelle → blocos de texto), `Oxford MS Ashmole 6` (almanaques médicos dobráveis), *De balneis Puteolanis* + *Trotula*, e **Giovanni Fontana** em Pádua (*Bellicorum* c. 1420, *Secretum* c. 1430 `BnF NAL 635`).
+
+---
+
+## 2. Resultados Negativos Verificados (Hipóteses Falsificadas)
+
+| Hipótese testada | Métrica / Controlo | Resultado | Conclusão |
+| :--- | :--- | :--- | :--- |
+| Acróstico marginal (`f66r`, `f49v`, `f76r`) | Coincidência com inicial da linha ao lado | `1/32`, `1/26`, `1/9` | **Falsificada** |
+| `f66r.16–49` (`34`) = meia-volta do Anel 2 (`68`) | `autocorr(lag=17)`, janela circular, bigramas (`10k` perm.) | `p = 0.663`, `p = 0.861`, `p = 0.242` | **Falsificada** |
+| `f66r.1–15` extraído de `f57v` | Palavras exatas; cosseno bigramas vs. `L=B` aleatório | `0` exatas; `0.5517` (`p = 0.7895`) | **Falsificada** |
+| Pontes `@140;`, `@192;`, `@133;`, `@196;` | Definições EVA (`voynich.nu`) + posição linha 1 | Alógrafos de `o`, `r` e ligaduras ornamentais de `ch` | **Descartadas (falsos positivos)** |
+| *Hapax* de `f57v+f66r.1–15` = "raízes nuas" de `f58/f105v–f111r` | Levenshtein = 1 vs. `2 000` amostras de 7 fólios `L=B` | `19/32` vs. média `17.31` (`p = 0.262`) | **Falsificada** |
+| Concentração exclusiva de raras em Receitas (`$I=S`) | Permutação normalizada (`10k` it.) em 25 fólios | `f108r` (`p=0.018`), `f58v` (`p=0.028`), `f107r` (`p=0.060`) | **Não passa correção múltipla (`p < 0.002`)** |
+| Delimitadores regulares nos Anéis 1 e 3 | Desvio-padrão dos blocos `W` (`10k` perm.) | `p = 0.597` (Anel 1), `p = 0.525` (Anel 3) | **Falsificada** |

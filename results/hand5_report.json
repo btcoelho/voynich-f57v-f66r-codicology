@@ -1,0 +1,168 @@
+{
+  "hand_folio_counts": {
+    "1": 113,
+    "2": 46,
+    "5": 7,
+    "3": 33,
+    "4": 27,
+    "@": 1
+  },
+  "n_h5_folios": 7,
+  "h5_folios": [
+    {
+      "folio": "f41r",
+      "Q": "F",
+      "B": "1",
+      "I": "H",
+      "L": "B",
+      "n_words": 86,
+      "bigram_cos_vs_f66r_body": 0.8551,
+      "shared_words_with_f66r_body": 19,
+      "m15_hits": [
+        "qokal"
+      ]
+    },
+    {
+      "folio": "f41v",
+      "Q": "F",
+      "B": "1",
+      "I": "H",
+      "L": "B",
+      "n_words": 59,
+      "bigram_cos_vs_f66r_body": 0.8938,
+      "shared_words_with_f66r_body": 18,
+      "m15_hits": [
+        "qokal"
+      ]
+    },
+    {
+      "folio": "f48r",
+      "Q": "F",
+      "B": "1",
+      "I": "H",
+      "L": "B",
+      "n_words": 85,
+      "bigram_cos_vs_f66r_body": 0.8911,
+      "shared_words_with_f66r_body": 21,
+      "m15_hits": []
+    },
+    {
+      "folio": "f48v",
+      "Q": "F",
+      "B": "1",
+      "I": "H",
+      "L": "B",
+      "n_words": 108,
+      "bigram_cos_vs_f66r_body": 0.8685,
+      "shared_words_with_f66r_body": 22,
+      "m15_hits": []
+    },
+    {
+      "folio": "f57r",
+      "Q": "H",
+      "B": "1",
+      "I": "H",
+      "L": "B",
+      "n_words": 81,
+      "bigram_cos_vs_f66r_body": 0.9157,
+      "shared_words_with_f66r_body": 18,
+      "m15_hits": []
+    },
+    {
+      "folio": "f66r",
+      "Q": "H",
+      "B": "1",
+      "I": "T",
+      "L": "B",
+      "n_words": 313,
+      "bigram_cos_vs_f66r_body": 1.0,
+      "shared_words_with_f66r_body": 221,
+      "m15_hits": [
+        "dary",
+        "doly",
+        "fary",
+        "qokal",
+        "qolsa",
+        "qor",
+        "qotesy",
+        "rals",
+        "raral",
+        "rary",
+        "saiin",
+        "salf",
+        "saly",
+        "ykaly",
+        "ykeol"
+      ]
+    },
+    {
+      "folio": "f66v",
+      "Q": "H",
+      "B": "1",
+      "I": "H",
+      "L": "B",
+      "n_words": 112,
+      "bigram_cos_vs_f66r_body": 0.9414,
+      "shared_words_with_f66r_body": 24,
+      "m15_hits": [
+        "saiin"
+      ]
+    }
+  ],
+  "h5_bifolia_cohabitation": {
+    "F_B1": [
+      {
+        "folio": "f41r",
+        "H": "5",
+        "I": "H",
+        "L": "B"
+      },
+      {
+        "folio": "f41v",
+        "H": "5",
+        "I": "H",
+        "L": "B"
+      },
+      {
+        "folio": "f48r",
+        "H": "5",
+        "I": "H",
+        "L": "B"
+      },
+      {
+        "folio": "f48v",
+        "H": "5",
+        "I": "H",
+        "L": "B"
+      }
+    ],
+    "H_B1": [
+      {
+        "folio": "f57r",
+        "H": "5",
+        "I": "H",
+        "L": "B"
+      },
+      {
+        "folio": "f57v",
+        "H": "1",
+        "I": "C",
+        "L": "?"
+      },
+      {
+        "folio": "f66r",
+        "H": "5",
+        "I": "T",
+        "L": "B"
+      },
+      {
+        "folio": "f66v",
+        "H": "5",
+        "I": "H",
+        "L": "B"
+      }
+    ]
+  },
+  "f66r_similarity_mean_within_H5": 0.8943,
+  "f66r_similarity_mean_other_LangB": 0.859
+}

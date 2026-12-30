@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these scripts or findings, please cite this repository."
+title: "Operational and Codicological Architecture of the f57v–f66r Axis in the Voynich Manuscript (Beinecke MS 408)"
+type: dataset
+authors:
+  - alias: "btcoelho"
+date-released: "2026-12-30"
+url: "https://github.com/btcoelho/voynich-f57v-f66r-codicology"
+license: MIT
+keywords:
+  - Voynich Manuscript
+  - Beinecke MS 408
+  - f57v
+  - f66r
+  - codicology
+  - volvelle
+  - palaeography

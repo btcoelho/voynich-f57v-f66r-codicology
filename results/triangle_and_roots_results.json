@@ -1,0 +1,1484 @@
+{
+  "summary_counts": {
+    "total_query_words_f57v_plus_f66r_m15": 78,
+    "rare_query_words_1_to_15": [
+      "daram",
+      "das",
+      "doly",
+      "dshdy",
+      "karody",
+      "kedar",
+      "lkeeol",
+      "ofchey",
+      "okear",
+      "okees",
+      "olkeedal",
+      "opaiin",
+      "oteeody",
+      "otodal",
+      "rary",
+      "saly",
+      "shes",
+      "sos",
+      "teodar",
+      "ykaly",
+      "ykeol"
+    ],
+    "n_rare_query": 21,
+    "hapax_query_words": [
+      "arkaldy",
+      "aros",
+      "ch'",
+      "daro",
+      "ddal",
+      "deeodal",
+      "defo",
+      "dkals",
+      "dkedar",
+      "eeety",
+      "fary",
+      "ocfhor",
+      "ofol",
+      "okeely",
+      "okeeod",
+      "oparairdly",
+      "otardaly",
+      "otodarag",
+      "pchchy",
+      "qolsa",
+      "qotesy",
+      "rals",
+      "raral",
+      "rkedam",
+      "salf",
+      "sher",
+      "shkeal",
+      "soefchees",
+      "soeos",
+      "vo",
+      "vs",
+      "yf"
+    ],
+    "n_hapax_query": 32
+  },
+  "test1_recipes_enrichment": {
+    "n_recipe_folios": 25,
+    "total_rare_hits_in_recipes": 36,
+    "top10_recipes_by_pvalue": [
+      {
+        "folio": "f108r",
+        "n_words": 483,
+        "rare_hits": 5,
+        "rate_per_100": 1.035,
+        "p_value": 0.0184,
+        "matched_words": [
+          "oteeody",
+          "ykeol"
+        ]
+      },
+      {
+        "folio": "f58v",
+        "n_words": 364,
+        "rare_hits": 4,
+        "rate_per_100": 1.099,
+        "p_value": 0.0276,
+        "matched_words": [
+          "opaiin",
+          "ykaly"
+        ]
+      },
+      {
+        "folio": "f107r",
+        "n_words": 476,
+        "rare_hits": 4,
+        "rate_per_100": 0.84,
+        "p_value": 0.0597,
+        "matched_words": [
+          "lkeeol",
+          "ofchey",
+          "otodal",
+          "rary"
+        ]
+      },
+      {
+        "folio": "f105v",
+        "n_words": 387,
+        "rare_hits": 3,
+        "rate_per_100": 0.775,
+        "p_value": 0.1222,
+        "matched_words": [
+          "karody",
+          "kedar",
+          "okees"
+        ]
+      },
+      {
+        "folio": "f58r",
+        "n_words": 367,
+        "rare_hits": 2,
+        "rate_per_100": 0.545,
+        "p_value": 0.3305,
+        "matched_words": [
+          "ykaly",
+          "ykeol"
+        ]
+      },
+      {
+        "folio": "f105r",
+        "n_words": 369,
+        "rare_hits": 2,
+        "rate_per_100": 0.542,
+        "p_value": 0.3338,
+        "matched_words": [
+          "okees",
+          "opaiin"
+        ]
+      },
+      {
+        "folio": "f106v",
+        "n_words": 441,
+        "rare_hits": 2,
+        "rate_per_100": 0.454,
+        "p_value": 0.4088,
+        "matched_words": [
+          "okear",
+          "oteeody"
+        ]
+      },
+      {
+        "folio": "f107v",
+        "n_words": 449,
+        "rare_hits": 2,
+        "rate_per_100": 0.445,
+        "p_value": 0.4232,
+        "matched_words": [
+          "opaiin",
+          "rary"
+        ]
+      },
+      {
+        "folio": "f108v",
+        "n_words": 566,
+        "rare_hits": 2,
+        "rate_per_100": 0.353,
+        "p_value": 0.5476,
+        "matched_words": [
+          "kedar",
+          "okear"
+        ]
+      },
+      {
+        "folio": "f111r",
+        "n_words": 597,
+        "rare_hits": 2,
+        "rate_per_100": 0.335,
+        "p_value": 0.5725,
+        "matched_words": [
+          "daram",
+          "lkeeol"
+        ]
+      }
+    ],
+    "top12_langB_folios_by_rate": [
+      {
+        "folio": "f85r2",
+        "n_words": 155,
+        "rare_hits": 4,
+        "rate_per_100": 2.581,
+        "matched_words": [
+          "okees",
+          "opaiin"
+        ]
+      },
+      {
+        "folio": "f31v",
+        "n_words": 104,
+        "rare_hits": 2,
+        "rate_per_100": 1.923,
+        "matched_words": [
+          "okear",
+          "okees"
+        ]
+      },
+      {
+        "folio": "f95v2",
+        "n_words": 53,
+        "rare_hits": 1,
+        "rate_per_100": 1.887,
+        "matched_words": [
+          "ykaly"
+        ]
+      },
+      {
+        "folio": "f43r",
+        "n_words": 151,
+        "rare_hits": 2,
+        "rate_per_100": 1.325,
+        "matched_words": [
+          "das",
+          "kedar"
+        ]
+      },
+      {
+        "folio": "f40r",
+        "n_words": 89,
+        "rare_hits": 1,
+        "rate_per_100": 1.124,
+        "matched_words": [
+          "daram"
+        ]
+      },
+      {
+        "folio": "f108r",
+        "n_words": 483,
+        "rare_hits": 5,
+        "rate_per_100": 1.035,
+        "matched_words": [
+          "oteeody",
+          "ykeol"
+        ]
+      },
+      {
+        "folio": "f34r",
+        "n_words": 118,
+        "rare_hits": 1,
+        "rate_per_100": 0.847,
+        "matched_words": [
+          "daram"
+        ]
+      },
+      {
+        "folio": "f107r",
+        "n_words": 476,
+        "rare_hits": 4,
+        "rate_per_100": 0.84,
+        "matched_words": [
+          "lkeeol",
+          "ofchey",
+          "otodal",
+          "rary"
+        ]
+      },
+      {
+        "folio": "f105v",
+        "n_words": 387,
+        "rare_hits": 3,
+        "rate_per_100": 0.775,
+        "matched_words": [
+          "karody",
+          "kedar",
+          "okees"
+        ]
+      },
+      {
+        "folio": "f66r",
+        "n_words": 295,
+        "rare_hits": 2,
+        "rate_per_100": 0.678,
+        "matched_words": [
+          "okees",
+          "shes"
+        ]
+      },
+      {
+        "folio": "f43v",
+        "n_words": 149,
+        "rare_hits": 1,
+        "rate_per_100": 0.671,
+        "matched_words": [
+          "doly"
+        ]
+      },
+      {
+        "folio": "f39r",
+        "n_words": 153,
+        "rare_hits": 1,
+        "rate_per_100": 0.654,
+        "matched_words": [
+          "dshdy"
+        ]
+      }
+    ],
+    "target_contexts": {
+      "f107r": [
+        {
+          "line": 13,
+          "loc": "+P0",
+          "matched": [
+            "otodal"
+          ],
+          "text": "polchls aiin sheky qokaiin opchal shedy pshedaiin otodal shedy otaral"
+        },
+        {
+          "line": 30,
+          "loc": "+P0",
+          "matched": [
+            "rary"
+          ],
+          "text": "pair aiiikheedy shalkaiin kairy okaral qokaiin opaichy opal rary ky"
+        },
+        {
+          "line": 35,
+          "loc": "+P0",
+          "matched": [
+            "lkeeol"
+          ],
+          "text": "daiin shl lkeeol lchedy qokor lkaiin chedy qotaiin al ol kaldaim"
+        },
+        {
+          "line": 38,
+          "loc": "+P0",
+          "matched": [
+            "ofchey"
+          ],
+          "text": "poaral orar ofchey qoteedy qotaiin opchedy qokchey otlchdain aly"
+        }
+      ],
+      "f105v": [
+        {
+          "line": 8,
+          "loc": "+P0",
+          "matched": [
+            "kedar"
+          ],
+          "text": "fodal kedar olpchesd araiin ksheeol opchedy pchedy opcheddl pchdar air odar"
+        },
+        {
+          "line": 13,
+          "loc": "+P0",
+          "matched": [
+            "okees"
+          ],
+          "text": "saiin opchedy qokchdy otar al kair okees lkchdal"
+        },
+        {
+          "line": 29,
+          "loc": "+P0",
+          "matched": [
+            "karody"
+          ],
+          "text": "tdol tor oaldar aiir okokeedy karody qoeedy sho qopchedy daiin opairam"
+        }
+      ],
+      "f58r": [
+        {
+          "line": 13,
+          "loc": "+P0",
+          "matched": [
+            "ykeol"
+          ],
+          "text": "ytar sheear cheoldy ykeol cheal cheody chal chaiin ol oly"
+        },
+        {
+          "line": 40,
+          "loc": "+P0",
+          "matched": [
+            "ykaly"
+          ],
+          "text": "yroleeey ar airaly pchody tshaly alols ykaly kar aram"
+        }
+      ],
+      "f58v": [
+        {
+          "line": 1,
+          "loc": "@P0",
+          "matched": [
+            "opaiin",
+            "opaiin"
+          ],
+          "text": "tol shokchy opaiin opaiin chofaly ypar ypal opal opaldaiin"
+        },
+        {
+          "line": 8,
+          "loc": "+P0",
+          "matched": [
+            "ykaly"
+          ],
+          "text": "taiin ckhey daldy qokair alar ytal aiin otaiin ykaiin ykaly dam"
+        },
+        {
+          "line": 26,
+          "loc": "+P0",
+          "matched": [
+            "ykaly"
+          ],
+          "text": "ykaly qokal ol al qokeos okal ar okos al shekar qokair alam"
+        }
+      ]
+    }
+  },
+  "test2_hapax_morphological_neighbors": {
+    "subgraph_folios": [
+      "f58r",
+      "f58v",
+      "f66r",
+      "f105v",
+      "f107r",
+      "f108v",
+      "f111r"
+    ],
+    "subgraph_vocab_size": 1343,
+    "hapax_with_global_lev1_neighbor": 25,
+    "hapax_with_subgraph_lev1_neighbor": 19,
+    "ctrl_random7_langB_mean": 17.31,
+    "ctrl_random7_langB_p_value": 0.262,
+    "relation_types_global": [
+      [
+        "sub_final",
+        48
+      ],
+      [
+        "sub_init",
+        45
+      ],
+      [
+        "sub_mid",
+        37
+      ],
+      [
+        "delete_mid",
+        12
+      ],
+      [
+        "insert_mid",
+        10
+      ],
+      [
+        "drop_prefix",
+        10
+      ],
+      [
+        "drop_suffix",
+        9
+      ],
+      [
+        "suffix",
+        7
+      ],
+      [
+        "prefix",
+        6
+      ]
+    ],
+    "relation_types_subgraph": [
+      [
+        "sub_final",
+        16
+      ],
+      [
+        "sub_mid",
+        14
+      ],
+      [
+        "sub_init",
+        13
+      ],
+      [
+        "drop_prefix",
+        6
+      ],
+      [
+        "drop_suffix",
+        4
+      ],
+      [
+        "delete_mid",
+        4
+      ],
+      [
+        "insert_mid",
+        2
+      ],
+      [
+        "suffix",
+        1
+      ],
+      [
+        "prefix",
+        1
+      ]
+    ],
+    "hapax_neighbors_subgraph": {
+      "ch'": [
+        {
+          "word": "chy",
+          "freq": 144,
+          "rel": "sub_final:'->y"
+        },
+        {
+          "word": "cho",
+          "freq": 73,
+          "rel": "sub_final:'->o"
+        },
+        {
+          "word": "chl",
+          "freq": 27,
+          "rel": "sub_final:'->l"
+        },
+        {
+          "word": "chs",
+          "freq": 15,
+          "rel": "sub_final:'->s"
+        },
+        {
+          "word": "chr",
+          "freq": 8,
+          "rel": "sub_final:'->r"
+        },
+        {
+          "word": "che",
+          "freq": 3,
+          "rel": "sub_final:'->e"
+        }
+      ],
+      "daro": [
+        {
+          "word": "dar",
+          "freq": 298,
+          "rel": "drop_suffix:-o"
+        },
+        {
+          "word": "dary",
+          "freq": 20,
+          "rel": "sub_final:o->y"
+        },
+        {
+          "word": "dard",
+          "freq": 1,
+          "rel": "sub_final:o->d"
+        }
+      ],
+      "ddal": [
+        {
+          "word": "dal",
+          "freq": 228,
+          "rel": "drop_prefix:-d"
+        },
+        {
+          "word": "odal",
+          "freq": 14,
+          "rel": "sub_init:d->o"
+        }
+      ],
+      "deeodal": [
+        {
+          "word": "keeodal",
+          "freq": 2,
+          "rel": "sub_init:d->k"
+        }
+      ],
+      "dkedar": [
+        {
+          "word": "okedar",
+          "freq": 6,
+          "rel": "sub_init:d->o"
+        },
+        {
+          "word": "kedar",
+          "freq": 3,
+          "rel": "drop_prefix:-d"
+        },
+        {
+          "word": "lkedar",
+          "freq": 1,
+          "rel": "sub_init:d->l"
+        }
+      ],
+      "eeety": [
+        {
+          "word": "eeedy",
+          "freq": 7,
+          "rel": "sub_mid:t->d"
+        }
+      ],
+      "fary": [
+        {
+          "word": "ary",
+          "freq": 23,
+          "rel": "drop_prefix:-f"
+        },
+        {
+          "word": "dary",
+          "freq": 20,
+          "rel": "sub_init:f->d"
+        },
+        {
+          "word": "rary",
+          "freq": 4,
+          "rel": "sub_init:f->r"
+        }
+      ],
+      "ofol": [
+        {
+          "word": "otol",
+          "freq": 76,
+          "rel": "sub_mid:f->t"
+        },
+        {
+          "word": "okol",
+          "freq": 74,
+          "rel": "sub_mid:f->k"
+        },
+        {
+          "word": "olol",
+          "freq": 18,
+          "rel": "sub_mid:f->l"
+        },
+        {
+          "word": "orol",
+          "freq": 12,
+          "rel": "sub_mid:f->r"
+        },
+        {
+          "word": "fol",
+          "freq": 3,
+          "rel": "drop_prefix:-o"
+        }
+      ],
+      "okeely": [
+        {
+          "word": "okeey",
+          "freq": 181,
+          "rel": "delete_mid"
+        },
+        {
+          "word": "okeedy",
+          "freq": 108,
+          "rel": "sub_mid:l->d"
+        },
+        {
+          "word": "okeeey",
+          "freq": 27,
+          "rel": "sub_mid:l->e"
+        },
+        {
+          "word": "okeoly",
+          "freq": 6,
+          "rel": "sub_mid:e->o"
+        }
+      ],
+      "okeeod": [
+        {
+          "word": "okeeo",
+          "freq": 20,
+          "rel": "drop_suffix:-d"
+        },
+        {
+          "word": "okeeody",
+          "freq": 15,
+          "rel": "suffix:+y"
+        },
+        {
+          "word": "okeeol",
+          "freq": 15,
+          "rel": "sub_final:d->l"
+        },
+        {
+          "word": "okeed",
+          "freq": 3,
+          "rel": "delete_mid"
+        },
+        {
+          "word": "qokeeod",
+          "freq": 2,
+          "rel": "prefix:+q"
+        }
+      ],
+      "pchchy": [
+        {
+          "word": "pchshy",
+          "freq": 1,
+          "rel": "sub_mid:c->s"
+        }
+      ],
+      "qotesy": [
+        {
+          "word": "qotedy",
+          "freq": 88,
+          "rel": "sub_mid:s->d"
+        },
+        {
+          "word": "qoteey",
+          "freq": 42,
+          "rel": "sub_mid:s->e"
+        },
+        {
+          "word": "qotey",
+          "freq": 22,
+          "rel": "delete_mid"
+        }
+      ],
+      "rals": [
+        {
+          "word": "ral",
+          "freq": 18,
+          "rel": "drop_suffix:-s"
+        },
+        {
+          "word": "als",
+          "freq": 4,
+          "rel": "drop_prefix:-r"
+        }
+      ],
+      "raral": [
+        {
+          "word": "aral",
+          "freq": 19,
+          "rel": "drop_prefix:-r"
+        },
+        {
+          "word": "raram",
+          "freq": 3,
+          "rel": "sub_final:l->m"
+        }
+      ],
+      "salf": [
+        {
+          "word": "sal",
+          "freq": 47,
+          "rel": "drop_suffix:-f"
+        }
+      ],
+      "sher": [
+        {
+          "word": "shey",
+          "freq": 271,
+          "rel": "sub_final:r->y"
+        },
+        {
+          "word": "shor",
+          "freq": 90,
+          "rel": "sub_mid:e->o"
+        },
+        {
+          "word": "sheo",
+          "freq": 48,
+          "rel": "sub_final:r->o"
+        },
+        {
+          "word": "sheor",
+          "freq": 46,
+          "rel": "insert_mid"
+        },
+        {
+          "word": "shar",
+          "freq": 33,
+          "rel": "sub_mid:e->a"
+        },
+        {
+          "word": "shear",
+          "freq": 23,
+          "rel": "insert_mid"
+        }
+      ],
+      "shkeal": [
+        {
+          "word": "sheal",
+          "freq": 18,
+          "rel": "delete_mid"
+        },
+        {
+          "word": "sheeal",
+          "freq": 1,
+          "rel": "sub_mid:k->e"
+        }
+      ],
+      "vo": [
+        {
+          "word": "qo",
+          "freq": 49,
+          "rel": "sub_init:v->q"
+        },
+        {
+          "word": "lo",
+          "freq": 18,
+          "rel": "sub_init:v->l"
+        },
+        {
+          "word": "so",
+          "freq": 5,
+          "rel": "sub_init:v->s"
+        },
+        {
+          "word": "ko",
+          "freq": 4,
+          "rel": "sub_init:v->k"
+        }
+      ],
+      "vs": [
+        {
+          "word": "os",
+          "freq": 32,
+          "rel": "sub_init:v->o"
+        },
+        {
+          "word": "ls",
+          "freq": 13,
+          "rel": "sub_init:v->l"
+        }
+      ]
+    },
+    "hapax_neighbors_global_sample": {
+      "aros": [
+        {
+          "word": "arol",
+          "freq": 8,
+          "rel": "sub_final:s->l"
+        },
+        {
+          "word": "aror",
+          "freq": 6,
+          "rel": "sub_final:s->r"
+        },
+        {
+          "word": "arom",
+          "freq": 3,
+          "rel": "sub_final:s->m"
+        },
+        {
+          "word": "alos",
+          "freq": 1,
+          "rel": "sub_mid:r->l"
+        },
+        {
+          "word": "taros",
+          "freq": 1,
+          "rel": "prefix:+t"
+        },
+        {
+          "word": "arod",
+          "freq": 1,
+          "rel": "sub_final:s->d"
+        }
+      ],
+      "ch'": [
+        {
+          "word": "chy",
+          "freq": 144,
+          "rel": "sub_final:'->y"
+        },
+        {
+          "word": "cho",
+          "freq": 73,
+          "rel": "sub_final:'->o"
+        },
+        {
+          "word": "chl",
+          "freq": 27,
+          "rel": "sub_final:'->l"
+        },
+        {
+          "word": "chs",
+          "freq": 15,
+          "rel": "sub_final:'->s"
+        },
+        {
+          "word": "chr",
+          "freq": 8,
+          "rel": "sub_final:'->r"
+        },
+        {
+          "word": "ch",
+          "freq": 7,
+          "rel": "drop_suffix:-'"
+        }
+      ],
+      "daro": [
+        {
+          "word": "dar",
+          "freq": 298,
+          "rel": "drop_suffix:-o"
+        },
+        {
+          "word": "dary",
+          "freq": 20,
+          "rel": "sub_final:o->y"
+        },
+        {
+          "word": "darol",
+          "freq": 3,
+          "rel": "suffix:+l"
+        },
+        {
+          "word": "daror",
+          "freq": 3,
+          "rel": "suffix:+r"
+        },
+        {
+          "word": "darom",
+          "freq": 3,
+          "rel": "suffix:+m"
+        },
+        {
+          "word": "dalo",
+          "freq": 3,
+          "rel": "sub_mid:r->l"
+        }
+      ],
+      "ddal": [
+        {
+          "word": "dal",
+          "freq": 228,
+          "rel": "drop_prefix:-d"
+        },
+        {
+          "word": "odal",
+          "freq": 14,
+          "rel": "sub_init:d->o"
+        },
+        {
+          "word": "ydal",
+          "freq": 3,
+          "rel": "sub_init:d->y"
+        },
+        {
+          "word": "sdal",
+          "freq": 2,
+          "rel": "sub_init:d->s"
+        },
+        {
+          "word": "dydal",
+          "freq": 1,
+          "rel": "insert_mid"
+        },
+        {
+          "word": "pdal",
+          "freq": 1,
+          "rel": "sub_init:d->p"
+        }
+      ],
+      "deeodal": [
+        {
+          "word": "keeodal",
+          "freq": 2,
+          "rel": "sub_init:d->k"
+        },
+        {
+          "word": "teeodal",
+          "freq": 1,
+          "rel": "sub_init:d->t"
+        }
+      ],
+      "dkals": [
+        {
+          "word": "dals",
+          "freq": 7,
+          "rel": "delete_mid"
+        },
+        {
+          "word": "ddals",
+          "freq": 1,
+          "rel": "sub_mid:k->d"
+        }
+      ],
+      "dkedar": [
+        {
+          "word": "okedar",
+          "freq": 6,
+          "rel": "sub_init:d->o"
+        },
+        {
+          "word": "kedar",
+          "freq": 3,
+          "rel": "drop_prefix:-d"
+        },
+        {
+          "word": "deedar",
+          "freq": 1,
+          "rel": "sub_mid:k->e"
+        },
+        {
+          "word": "lkedar",
+          "freq": 1,
+          "rel": "sub_init:d->l"
+        },
+        {
+          "word": "dkedam",
+          "freq": 1,
+          "rel": "sub_final:r->m"
+        },
+        {
+          "word": "ykedar",
+          "freq": 1,
+          "rel": "sub_init:d->y"
+        }
+      ],
+      "eeety": [
+        {
+          "word": "eeedy",
+          "freq": 7,
+          "rel": "sub_mid:t->d"
+        },
+        {
+          "word": "eeey",
+          "freq": 4,
+          "rel": "delete_mid"
+        },
+        {
+          "word": "deeety",
+          "freq": 1,
+          "rel": "prefix:+d"
+        }
+      ],
+      "fary": [
+        {
+          "word": "ary",
+          "freq": 23,
+          "rel": "drop_prefix:-f"
+        },
+        {
+          "word": "dary",
+          "freq": 20,
+          "rel": "sub_init:f->d"
+        },
+        {
+          "word": "sary",
+          "freq": 6,
+          "rel": "sub_init:f->s"
+        },
+        {
+          "word": "rary",
+          "freq": 4,
+          "rel": "sub_init:f->r"
+        },
+        {
+          "word": "kary",
+          "freq": 4,
+          "rel": "sub_init:f->k"
+        },
+        {
+          "word": "far",
+          "freq": 3,
+          "rel": "drop_suffix:-y"
+        }
+      ],
+      "ocfhor": [
+        {
+          "word": "ochor",
+          "freq": 6,
+          "rel": "delete_mid"
+        },
+        {
+          "word": "octhor",
+          "freq": 2,
+          "rel": "sub_mid:f->t"
+        }
+      ],
+      "ofol": [
+        {
+          "word": "otol",
+          "freq": 76,
+          "rel": "sub_mid:f->t"
+        },
+        {
+          "word": "okol",
+          "freq": 74,
+          "rel": "sub_mid:f->k"
+        },
+        {
+          "word": "olol",
+          "freq": 18,
+          "rel": "sub_mid:f->l"
+        },
+        {
+          "word": "orol",
+          "freq": 12,
+          "rel": "sub_mid:f->r"
+        },
+        {
+          "word": "opol",
+          "freq": 3,
+          "rel": "sub_mid:f->p"
+        },
+        {
+          "word": "fol",
+          "freq": 3,
+          "rel": "drop_prefix:-o"
+        }
+      ],
+      "okeely": [
+        {
+          "word": "okeey",
+          "freq": 181,
+          "rel": "delete_mid"
+        },
+        {
+          "word": "okeedy",
+          "freq": 108,
+          "rel": "sub_mid:l->d"
+        },
+        {
+          "word": "okeeey",
+          "freq": 27,
+          "rel": "sub_mid:l->e"
+        },
+        {
+          "word": "okeoly",
+          "freq": 6,
+          "rel": "sub_mid:e->o"
+        },
+        {
+          "word": "okeeoly",
+          "freq": 2,
+          "rel": "insert_mid"
+        },
+        {
+          "word": "okealy",
+          "freq": 1,
+          "rel": "sub_mid:e->a"
+        }
+      ],
+      "okeeod": [
+        {
+          "word": "okeeo",
+          "freq": 20,
+          "rel": "drop_suffix:-d"
+        },
+        {
+          "word": "okeeody",
+          "freq": 15,
+          "rel": "suffix:+y"
+        },
+        {
+          "word": "okeeol",
+          "freq": 15,
+          "rel": "sub_final:d->l"
+        },
+        {
+          "word": "okeeor",
+          "freq": 9,
+          "rel": "sub_final:d->r"
+        },
+        {
+          "word": "okeeos",
+          "freq": 7,
+          "rel": "sub_final:d->s"
+        },
+        {
+          "word": "okeod",
+          "freq": 6,
+          "rel": "delete_mid"
+        }
+      ],
+      "pchchy": [
+        {
+          "word": "chchy",
+          "freq": 2,
+          "rel": "drop_prefix:-p"
+        },
+        {
+          "word": "dchchy",
+          "freq": 1,
+          "rel": "sub_init:p->d"
+        },
+        {
+          "word": "pchshy",
+          "freq": 1,
+          "rel": "sub_mid:c->s"
+        }
+      ],
+      "qotesy": [
+        {
+          "word": "qotedy",
+          "freq": 88,
+          "rel": "sub_mid:s->d"
+        },
+        {
+          "word": "qoteey",
+          "freq": 42,
+          "rel": "sub_mid:s->e"
+        },
+        {
+          "word": "qotey",
+          "freq": 22,
+          "rel": "delete_mid"
+        },
+        {
+          "word": "qotes",
+          "freq": 2,
+          "rel": "drop_suffix:-y"
+        },
+        {
+          "word": "qoteesy",
+          "freq": 1,
+          "rel": "insert_mid"
+        },
+        {
+          "word": "qoteshy",
+          "freq": 1,
+          "rel": "insert_mid"
+        }
+      ],
+      "rals": [
+        {
+          "word": "ral",
+          "freq": 18,
+          "rel": "drop_suffix:-s"
+        },
+        {
+          "word": "dals",
+          "freq": 7,
+          "rel": "sub_init:r->d"
+        },
+        {
+          "word": "als",
+          "freq": 4,
+          "rel": "drop_prefix:-r"
+        },
+        {
+          "word": "raly",
+          "freq": 3,
+          "rel": "sub_final:s->y"
+        },
+        {
+          "word": "ralos",
+          "freq": 1,
+          "rel": "insert_mid"
+        }
+      ],
+      "raral": [
+        {
+          "word": "aral",
+          "freq": 19,
+          "rel": "drop_prefix:-r"
+        },
+        {
+          "word": "saral",
+          "freq": 4,
+          "rel": "sub_init:r->s"
+        },
+        {
+          "word": "raram",
+          "freq": 3,
+          "rel": "sub_final:l->m"
+        },
+        {
+          "word": "daral",
+          "freq": 3,
+          "rel": "sub_init:r->d"
+        },
+        {
+          "word": "taral",
+          "freq": 2,
+          "rel": "sub_init:r->t"
+        },
+        {
+          "word": "oaral",
+          "freq": 2,
+          "rel": "sub_init:r->o"
+        }
+      ],
+      "rkedam": [
+        {
+          "word": "okedam",
+          "freq": 3,
+          "rel": "sub_init:r->o"
+        },
+        {
+          "word": "dkedam",
+          "freq": 1,
+          "rel": "sub_init:r->d"
+        }
+      ],
+      "salf": [
+        {
+          "word": "sal",
+          "freq": 47,
+          "rel": "drop_suffix:-f"
+        },
+        {
+          "word": "saly",
+          "freq": 3,
+          "rel": "sub_final:f->y"
+        },
+        {
+          "word": "salo",
+          "freq": 2,
+          "rel": "sub_final:f->o"
+        }
+      ],
+      "sher": [
+        {
+          "word": "shey",
+          "freq": 271,
+          "rel": "sub_final:r->y"
+        },
+        {
+          "word": "shor",
+          "freq": 90,
+          "rel": "sub_mid:e->o"
+        },
+        {
+          "word": "sheo",
+          "freq": 48,
+          "rel": "sub_final:r->o"
+        },
+        {
+          "word": "sheor",
+          "freq": 46,
+          "rel": "insert_mid"
+        },
+        {
+          "word": "shar",
+          "freq": 33,
+          "rel": "sub_mid:e->a"
+        },
+        {
+          "word": "she",
+          "freq": 25,
+          "rel": "drop_suffix:-r"
+        }
+      ],
+      "shkeal": [
+        {
+          "word": "sheal",
+          "freq": 18,
+          "rel": "delete_mid"
+        },
+        {
+          "word": "shkal",
+          "freq": 1,
+          "rel": "delete_mid"
+        },
+        {
+          "word": "shkear",
+          "freq": 1,
+          "rel": "sub_final:l->r"
+        },
+        {
+          "word": "shkeol",
+          "freq": 1,
+          "rel": "sub_mid:a->o"
+        },
+        {
+          "word": "sheeal",
+          "freq": 1,
+          "rel": "sub_mid:k->e"
+        }
+      ],
+      "soeos": [
+        {
+          "word": "sheos",
+          "freq": 13,
+          "rel": "sub_mid:o->h"
+        },
+        {
+          "word": "soeom",
+          "freq": 1,
+          "rel": "sub_final:s->m"
+        },
+        {
+          "word": "oeos",
+          "freq": 1,
+          "rel": "drop_prefix:-s"
+        },
+        {
+          "word": "soees",
+          "freq": 1,
+          "rel": "sub_mid:o->e"
+        },
+        {
+          "word": "soes",
+          "freq": 1,
+          "rel": "delete_mid"
+        }
+      ],
+      "vo": [
+        {
+          "word": "qo",
+          "freq": 49,
+          "rel": "sub_init:v->q"
+        },
+        {
+          "word": "lo",
+          "freq": 18,
+          "rel": "sub_init:v->l"
+        },
+        {
+          "word": "do",
+          "freq": 14,
+          "rel": "sub_init:v->d"
+        },
+        {
+          "word": "ro",
+          "freq": 9,
+          "rel": "sub_init:v->r"
+        },
+        {
+          "word": "so",
+          "freq": 5,
+          "rel": "sub_init:v->s"
+        },
+        {
+          "word": "ko",
+          "freq": 4,
+          "rel": "sub_init:v->k"
+        }
+      ],
+      "vs": [
+        {
+          "word": "os",
+          "freq": 32,
+          "rel": "sub_init:v->o"
+        },
+        {
+          "word": "ls",
+          "freq": 13,
+          "rel": "sub_init:v->l"
+        },
+        {
+          "word": "as",
+          "freq": 11,
+          "rel": "sub_init:v->a"
+        },
+        {
+          "word": "ds",
+          "freq": 2,
+          "rel": "sub_init:v->d"
+        },
+        {
+          "word": "es",
+          "freq": 2,
+          "rel": "sub_init:v->e"
+        },
+        {
+          "word": "ss",
+          "freq": 1,
+          "rel": "sub_init:v->s"
+        }
+      ],
+      "yf": [
+        {
+          "word": "yk",
+          "freq": 8,
+          "rel": "sub_final:f->k"
+        },
+        {
+          "word": "yd",
+          "freq": 2,
+          "rel": "sub_final:f->d"
+        },
+        {
+          "word": "yt",
+          "freq": 2,
+          "rel": "sub_final:f->t"
+        },
+        {
+          "word": "yo",
+          "freq": 1,
+          "rel": "sub_final:f->o"
+        },
+        {
+          "word": "yy",
+          "freq": 1,
+          "rel": "sub_final:f->y"
+        },
+        {
+          "word": "ys",
+          "freq": 1,
+          "rel": "sub_final:f->s"
+        }
+      ]
+    }
+  }
+}

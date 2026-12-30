@@ -1,0 +1,423 @@
+{
+  "f66r_summary": {
+    "meta": {
+      "Q": "H",
+      "P": "G",
+      "F": "z",
+      "B": "1",
+      "I": "T",
+      "L": "B",
+      "H": "5",
+      "X": "O"
+    },
+    "n_margin_words": 15,
+    "n_margin_chars": 34,
+    "n_paragraphs": 5,
+    "n_body_lines": 32,
+    "n_body_words": 294,
+    "lx_words": [
+      "otcheo",
+      "daiin",
+      "chty",
+      "ykees",
+      "cheg"
+    ]
+  },
+  "margin_words_occurrence": [
+    {
+      "line": 1,
+      "word": "rary",
+      "in_f66r_body": 0,
+      "elsewhere_in_ms": 4,
+      "sample_locs": [
+        "f71r.10",
+        "f72v2.33",
+        "f107r.30",
+        "f107v.31"
+      ]
+    },
+    {
+      "line": 2,
+      "word": "rals",
+      "in_f66r_body": 0,
+      "elsewhere_in_ms": 0,
+      "sample_locs": []
+    },
+    {
+      "line": 3,
+      "word": "qor",
+      "in_f66r_body": 0,
+      "elsewhere_in_ms": 20,
+      "sample_locs": [
+        "f17r.4",
+        "f24r.14",
+        "f29r.9",
+        "f30r.7",
+        "f36r.5"
+      ]
+    },
+    {
+      "line": 4,
+      "word": "dary",
+      "in_f66r_body": 1,
+      "elsewhere_in_ms": 19,
+      "sample_locs": [
+        "f29v.2",
+        "f32r.9",
+        "f43v.3",
+        "f43v.15",
+        "f45r.6"
+      ]
+    },
+    {
+      "line": 5,
+      "word": "ykeol",
+      "in_f66r_body": 0,
+      "elsewhere_in_ms": 12,
+      "sample_locs": [
+        "f45r.4",
+        "f45r.4",
+        "f51v.10",
+        "f58r.13",
+        "f68v3.17"
+      ]
+    },
+    {
+      "line": 6,
+      "word": "saly",
+      "in_f66r_body": 0,
+      "elsewhere_in_ms": 3,
+      "sample_locs": [
+        "f73v.22",
+        "f80v.7",
+        "f116r.3"
+      ]
+    },
+    {
+      "line": 7,
+      "word": "salf",
+      "in_f66r_body": 0,
+      "elsewhere_in_ms": 0,
+      "sample_locs": []
+    },
+    {
+      "line": 8,
+      "word": "fary",
+      "in_f66r_body": 0,
+      "elsewhere_in_ms": 0,
+      "sample_locs": []
+    },
+    {
+      "line": 9,
+      "word": "qotesy",
+      "in_f66r_body": 0,
+      "elsewhere_in_ms": 0,
+      "sample_locs": []
+    },
+    {
+      "line": 10,
+      "word": "ykaly",
+      "in_f66r_body": 0,
+      "elsewhere_in_ms": 6,
+      "sample_locs": [
+        "f58r.40",
+        "f58v.8",
+        "f58v.26",
+        "f67r2.9",
+        "f67v2.14"
+      ]
+    },
+    {
+      "line": 11,
+      "word": "doly",
+      "in_f66r_body": 0,
+      "elsewhere_in_ms": 5,
+      "sample_locs": [
+        "f43v.1",
+        "f69r.26",
+        "f80v.2",
+        "f89r2.2",
+        "f102r1.8"
+      ]
+    },
+    {
+      "line": 12,
+      "word": "saiin",
+      "in_f66r_body": 0,
+      "elsewhere_in_ms": 118,
+      "sample_locs": [
+        "f2r.6",
+        "f2r.10",
+        "f8v.1",
+        "f9r.9",
+        "f16r.9"
+      ]
+    },
+    {
+      "line": 13,
+      "word": "qokal",
+      "in_f66r_body": 2,
+      "elsewhere_in_ms": 192,
+      "sample_locs": [
+        "f34r.14",
+        "f39r.16",
+        "f40r.3",
+        "f41r.8",
+        "f41v.6"
+      ]
+    },
+    {
+      "line": 14,
+      "word": "qolsa",
+      "in_f66r_body": 0,
+      "elsewhere_in_ms": 0,
+      "sample_locs": []
+    },
+    {
+      "line": 15,
+      "word": "raral",
+      "in_f66r_body": 0,
+      "elsewhere_in_ms": 0,
+      "sample_locs": []
+    }
+  ],
+  "special_signs_in_ms": {
+    "@169;": [
+      "f57v.3(+Cc)",
+      "f66r.24(+L0)"
+    ],
+    "@172;": [
+      "f57v.3(+Cc)",
+      "f57v.4(+Cc)",
+      "f66r.38(+L0)"
+    ],
+    "@195;": [
+      "f66r.42(+L0)"
+    ]
+  },
+  "margin_char_vs_body_init_offset0": 1,
+  "paragraph_profiles": [
+    {
+      "paragraph": "P1",
+      "lines": "50-56",
+      "n_lines": 7,
+      "n_words": 58,
+      "first_word": "pdaiin",
+      "best_section": "H(L=B)",
+      "best_sim": 0.3156,
+      "sims": {
+        "S(L=B)": 0.2709,
+        "H(L=A)": 0.0569,
+        "B(L=B)": 0.2483,
+        "H(L=B)": 0.3156,
+        "P(L=A)": 0.097,
+        "T(L=B)": 0.2534,
+        "Z(L=?)": 0.1393,
+        "C(L=B)": 0.1953
+      }
+    },
+    {
+      "paragraph": "P2",
+      "lines": "57-62",
+      "n_lines": 6,
+      "n_words": 57,
+      "first_word": "tocpheey",
+      "best_section": "B(L=B)",
+      "best_sim": 0.3187,
+      "sims": {
+        "S(L=B)": 0.2538,
+        "H(L=A)": 0.28,
+        "B(L=B)": 0.3187,
+        "H(L=B)": 0.3091,
+        "P(L=A)": 0.3033,
+        "T(L=B)": 0.2767,
+        "Z(L=?)": 0.1531,
+        "C(L=B)": 0.247
+      }
+    },
+    {
+      "paragraph": "P3",
+      "lines": "63-66",
+      "n_lines": 4,
+      "n_words": 37,
+      "first_word": "pchof",
+      "best_section": "B(L=B)",
+      "best_sim": 0.2982,
+      "sims": {
+        "S(L=B)": 0.2428,
+        "H(L=A)": 0.0808,
+        "B(L=B)": 0.2982,
+        "H(L=B)": 0.2206,
+        "P(L=A)": 0.1187,
+        "T(L=B)": 0.2864,
+        "Z(L=?)": 0.155,
+        "C(L=B)": 0.1552
+      }
+    },
+    {
+      "paragraph": "P4",
+      "lines": "67-69",
+      "n_lines": 3,
+      "n_words": 30,
+      "first_word": "psheody",
+      "best_section": "P(L=A)",
+      "best_sim": 0.3457,
+      "sims": {
+        "S(L=B)": 0.2154,
+        "H(L=A)": 0.2874,
+        "B(L=B)": 0.3448,
+        "H(L=B)": 0.267,
+        "P(L=A)": 0.3457,
+        "T(L=B)": 0.2718,
+        "Z(L=?)": 0.1372,
+        "C(L=B)": 0.2524
+      }
+    },
+    {
+      "paragraph": "P5",
+      "lines": "70-81",
+      "n_lines": 12,
+      "n_words": 112,
+      "first_word": "todeeey",
+      "best_section": "B(L=B)",
+      "best_sim": 0.3931,
+      "sims": {
+        "S(L=B)": 0.359,
+        "H(L=A)": 0.2924,
+        "B(L=B)": 0.3931,
+        "H(L=B)": 0.3799,
+        "P(L=A)": 0.3811,
+        "T(L=B)": 0.3658,
+        "Z(L=?)": 0.2676,
+        "C(L=B)": 0.313
+      }
+    }
+  ],
+  "overall_f66r_section_sims": {
+    "S(L=B)": 0.4792,
+    "H(L=A)": 0.3559,
+    "B(L=B)": 0.5581,
+    "H(L=B)": 0.5304,
+    "P(L=A)": 0.4478,
+    "T(L=B)": 0.5103,
+    "Z(L=?)": 0.3113,
+    "C(L=B)": 0.4137
+  },
+  "margin_words_section_sims": {
+    "S(L=B)": 0.0359,
+    "H(L=A)": 0.0162,
+    "B(L=B)": 0.0635,
+    "H(L=B)": 0.0319,
+    "P(L=A)": 0.0257,
+    "T(L=B)": 0.0352,
+    "Z(L=?)": 0.0192,
+    "C(L=B)": 0.0227
+  },
+  "other_margin_folios": {
+    "f49v": {
+      "total_margin_entries": 26,
+      "sample": [
+        [
+          1,
+          "@L0",
+          "f"
+        ],
+        [
+          3,
+          "*L0",
+          "o"
+        ],
+        [
+          5,
+          "*L0",
+          "r"
+        ],
+        [
+          7,
+          "*L0",
+          "y"
+        ],
+        [
+          9,
+          "*L0",
+          "e"
+        ],
+        [
+          11,
+          "*L0",
+          "@140;"
+        ],
+        [
+          13,
+          "*L0",
+          "k"
+        ],
+        [
+          15,
+          "*L0",
+          "s"
+        ],
+        [
+          17,
+          "*L0",
+          "p"
+        ],
+        [
+          19,
+          "*L0",
+          "o"
+        ]
+      ]
+    },
+    "f76r": {
+      "total_margin_entries": 9,
+      "sample": [
+        [
+          4,
+          "*L0",
+          "s"
+        ],
+        [
+          7,
+          "*L0",
+          "d"
+        ],
+        [
+          10,
+          "*L0",
+          "q"
+        ],
+        [
+          14,
+          "*L0",
+          "s"
+        ],
+        [
+          18,
+          "*L0",
+          "o"
+        ],
+        [
+          22,
+          "*L0",
+          "l"
+        ],
+        [
+          27,
+          "*L0",
+          "k"
+        ],
+        [
+          31,
+          "*L0",
+          "r"
+        ],
+        [
+          37,
+          "*L0",
+          "s"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,764 @@
+{
+  "corpus_baseline": {
+    "total_tokens": 37726,
+    "label_tokens": 3442,
+    "prose_tokens": 34284,
+    "baseline_label_rate": 0.0912
+  },
+  "point1_margin15_external_context": {
+    "non_common_7words_label_rate": 0.1714,
+    "non_common_7words_label_hits": 12,
+    "non_common_7words_total_ext": 70,
+    "words": [
+      {
+        "word": "rary",
+        "external_total": 4,
+        "by_section": {
+          "?": 4
+        },
+        "by_locus_type": {
+          "Label(Lz)": 1,
+          "Label(Cc)": 1,
+          "Prose": 2
+        },
+        "label_rate": 0.5,
+        "label_examples": [
+          "f71r.10(&Lz, I=?): oteotey rary",
+          "f72v2.33(@Cc, I=?): otaiin otshedy chokeedy otes al al ar chetolain sheodaly sheokey okealy rary"
+        ],
+        "sample_prose": [
+          "f107r.30(+P0, I=?): pair aiiikheedy shalkaiin kairy okaral qokaiin",
+          "f107v.31(+P0, I=?): sokod chey lkaiin chedy qe okeody"
+        ]
+      },
+      {
+        "word": "rals",
+        "external_total": 0,
+        "by_section": {},
+        "by_locus_type": {},
+        "label_rate": null,
+        "label_examples": [],
+        "sample_prose": []
+      },
+      {
+        "word": "qor",
+        "external_total": 20,
+        "by_section": {
+          "?": 20
+        },
+        "by_locus_type": {
+          "Prose": 20
+        },
+        "label_rate": 0.0,
+        "label_examples": [],
+        "sample_prose": [
+          "f17r.4(+P0, I=?): tcho@154; shol qokol qor olaiin opydgsom",
+          "f24r.14(+P0, I=?): qor cheey qod char cthal",
+          "f29r.9(+P0, I=?): qokshe qor chey kor cheod ychom"
+        ]
+      },
+      {
+        "word": "dary",
+        "external_total": 20,
+        "by_section": {
+          "?": 20
+        },
+        "by_locus_type": {
+          "Prose": 15,
+          "Label(Ro)": 3,
+          "Label(Ln)": 1,
+          "Label(Lf)": 1
+        },
+        "label_rate": 0.25,
+        "label_examples": [
+          "f67v1.13(@Ro, I=?): otorkeol orsheey dary",
+          "f68v2.18(@Ro, I=?): choteey dary",
+          "f69r.29(@Ro, I=?): dary dar aloly",
+          "f75v.30(@Ln, I=?): dary",
+          "f88r.14(@Lf, I=?): dary"
+        ],
+        "sample_prose": [
+          "f29v.2(+P0, I=?): qotcheaiin s chol chol cthy chey",
+          "f32r.9(+P0, I=?): dytchor dary",
+          "f43v.3(+P0, I=?): tody teedy qot chocthy chky oky"
+        ]
+      },
+      {
+        "word": "ykeol",
+        "external_total": 12,
+        "by_section": {
+          "?": 12
+        },
+        "by_locus_type": {
+          "Prose": 12
+        },
+        "label_rate": 0.0,
+        "label_examples": [],
+        "sample_prose": [
+          "f45r.4(+P0, I=?): lor y kaiin ykeol ykeol cham",
+          "f45r.4(+P0, I=?): lor y kaiin ykeol ykeol cham",
+          "f51v.10(+P0, I=?): ykeol sheo qokody fold"
+        ]
+      },
+      {
+        "word": "saly",
+        "external_total": 3,
+        "by_section": {
+          "?": 3
+        },
+        "by_locus_type": {
+          "Label(Cc)": 1,
+          "Prose": 2
+        },
+        "label_rate": 0.3333,
+        "label_examples": [
+          "f73v.22(@Cc, I=?): oteotos alshy oteolain chokeedam otody qoty shedy chdy tchol oteody cheytey choty okey dy okecholy otey chodaiin chey okeedy saly ar daly"
+        ],
+        "sample_prose": [
+          "f80v.7(+P0, I=?): polshol tchey qokol shedy qotshey saly",
+          "f116r.3(+P0, I=?): dain chl lshey cthy lshedy oteor"
+        ]
+      },
+      {
+        "word": "salf",
+        "external_total": 0,
+        "by_section": {},
+        "by_locus_type": {},
+        "label_rate": null,
+        "label_examples": [],
+        "sample_prose": []
+      },
+      {
+        "word": "fary",
+        "external_total": 0,
+        "by_section": {},
+        "by_locus_type": {},
+        "label_rate": null,
+        "label_examples": [],
+        "sample_prose": []
+      },
+      {
+        "word": "qotesy",
+        "external_total": 0,
+        "by_section": {},
+        "by_locus_type": {},
+        "label_rate": null,
+        "label_examples": [],
+        "sample_prose": []
+      },
+      {
+        "word": "ykaly",
+        "external_total": 6,
+        "by_section": {
+          "?": 6
+        },
+        "by_locus_type": {
+          "Prose": 4,
+          "Label(L)": 1,
+          "Label(Ri)": 1
+        },
+        "label_rate": 0.3333,
+        "label_examples": [
+          "f67r2.9(&L0, I=?): ykar ykaly",
+          "f67v2.14(@Ri, I=?): o?r ykaly char"
+        ],
+        "sample_prose": [
+          "f58r.40(+P0, I=?): yroleeey ar airaly pchody tshaly alols",
+          "f58v.8(+P0, I=?): taiin ckhey daldy qokair alar ytal",
+          "f58v.26(+P0, I=?): ykaly qokal ol al qokeos okal"
+        ]
+      },
+      {
+        "word": "doly",
+        "external_total": 5,
+        "by_section": {
+          "?": 5
+        },
+        "by_locus_type": {
+          "Prose": 3,
+          "Label(Ro)": 1,
+          "Label(Lf)": 1
+        },
+        "label_rate": 0.4,
+        "label_examples": [
+          "f69r.26(@Ro, I=?): doly dal dar chyky",
+          "f89r2.2(@Lf, I=?): doly"
+        ],
+        "sample_prose": [
+          "f43v.1(@P0, I=?): pdsairy dalteoshy doly sheet or arodl",
+          "f80v.2(+P0, I=?): tshedy qotedy olkain otal chckhy qoky",
+          "f102r1.8(@P0, I=?): pshodaiin qoorar chopychofol daiin oteol qoteol"
+        ]
+      },
+      {
+        "word": "saiin",
+        "external_total": 118,
+        "by_section": {
+          "?": 118
+        },
+        "by_locus_type": {
+          "Prose": 114,
+          "Label(Cc)": 4
+        },
+        "label_rate": 0.0339,
+        "label_examples": [
+          "f67r1.6(+Cc, I=?): dair al cheol dal oekaiin sol daiin eetees saiin ykeos l chy otodaiin chetejy otar dair ar chedar okeedy oteodaiin ychsy chekeey ot dol al cheor okeo r oiin cheeky ary okeo keds oshey shchey chol dair dain cho dar aldy",
+          "f70v1.12(@Cc, I=?): daiin okey otodal cheokeeo okeodal shol olaiin saiin sheo qokeeol otchykey chekeal oteosaiin chekey okeolol chees o?eey opotey dal al s otecheo dal",
+          "f72r2.6(@Cc, I=?): oteos aiin okeo daiin okeey cheo keodal chol okeol olckhhy oteeykeey tey okalaiin okalchal chey al o keey daiin otar al chotaiin otchey qoeeeo s ckhal chekaiin otaiin chy d r aiin al y chho chekaiin okedal qokeodal saiin otois otees",
+          "f72v1.33(@Cc, I=?): otalal dalal ykeols oteo r aiin yotoam oteey saiin oteeos am"
+        ],
+        "sample_prose": [
+          "f2r.6(+P0, I=?): saiin dain ddkol sorytoldydchol dchy cthy",
+          "f2r.10(+P0, I=?): qo'ky cholaiin shol sheky daiincthey keol",
+          "f8v.1(@P0, I=?): c@216;hod sooc@196;hsol shol otol chol opcheaiin"
+        ]
+      },
+      {
+        "word": "qokal",
+        "external_total": 192,
+        "by_section": {
+          "?": 192
+        },
+        "by_locus_type": {
+          "Prose": 189,
+          "Label(Ri)": 1,
+          "Label(Cc)": 1,
+          "Label(Ln)": 1
+        },
+        "label_rate": 0.0156,
+        "label_examples": [
+          "f68v3.11(@Ri, I=?): ycheeo key qokal okeeg",
+          "f70r1.3(+Cc, I=?): okeodar chy oteody tochady okchody ytar ytory okeol choly yk y okchedy chkal ofchon qokal opolaiin okeos oty dal cheokeey dal cheo al oteeoky chety chodalar okal chear aly oteos ar os al okolair dy",
+          "f75v.25(+Ln, I=?): qokal"
+        ],
+        "sample_prose": [
+          "f34r.14(+P0, I=?): or ar y kar ol al",
+          "f39r.16(+Pc, I=?): oteol cholkal qokal dar ykdy",
+          "f40r.3(+P0, I=?): shy qokal chdy chckhdotor aiir o"
+        ]
+      },
+      {
+        "word": "qolsa",
+        "external_total": 0,
+        "by_section": {},
+        "by_locus_type": {},
+        "label_rate": null,
+        "label_examples": [],
+        "sample_prose": []
+      },
+      {
+        "word": "raral",
+        "external_total": 0,
+        "by_section": {},
+        "by_locus_type": {},
+        "label_rate": null,
+        "label_examples": [],
+        "sample_prose": []
+      }
+    ]
+  },
+  "point2_visual_anchor_bridges": {
+    "@192;": {
+      "total_occurrences": 4,
+      "folios": [
+        "f1r",
+        "f49v",
+        "f72r3"
+      ],
+      "occurrences": [
+        {
+          "folio": "f1r",
+          "line": 19,
+          "loc": "+P0",
+          "section": "?",
+          "lang": "?",
+          "token": "@192;chy",
+          "context": "dchar shcthaiin okaiir chey @192;chy @130;tol cthols dlocto"
+        },
+        {
+          "folio": "f49v",
+          "line": 21,
+          "loc": "*L0",
+          "section": "?",
+          "lang": "?",
+          "token": "@192;",
+          "context": "@192;"
+        },
+        {
+          "folio": "f49v",
+          "line": 35,
+          "loc": "*L0",
+          "section": "?",
+          "lang": "?",
+          "token": "@192;",
+          "context": "@192;"
+        },
+        {
+          "folio": "f72r3",
+          "line": 6,
+          "loc": "&Lz",
+          "section": "?",
+          "lang": "?",
+          "token": "oto@192;aiin",
+          "context": "oto@192;aiin"
+        }
+      ],
+      "words_in_bridge_lines_by_folio": {
+        "f1r": [
+          "chey",
+          "chy",
+          "cthols",
+          "dchar",
+          "dlocto",
+          "okaiir",
+          "shcthaiin",
+          "tol"
+        ],
+        "f49v": [],
+        "f72r3": [
+          "otoaiin"
+        ]
+      }
+    },
+    "@164;": {
+      "total_occurrences": 1,
+      "folios": [
+        "f49v"
+      ],
+      "occurrences": [
+        {
+          "folio": "f49v",
+          "line": 29,
+          "loc": "*L0",
+          "section": "?",
+          "lang": "?",
+          "token": "@164;",
+          "context": "@164;"
+        }
+      ],
+      "words_in_bridge_lines_by_folio": {
+        "f49v": []
+      }
+    },
+    "@140;": {
+      "total_occurrences": 4,
+      "folios": [
+        "f18v",
+        "f49v"
+      ],
+      "occurrences": [
+        {
+          "folio": "f18v",
+          "line": 2,
+          "loc": "+P0",
+          "section": "?",
+          "lang": "?",
+          "token": "shy@140;",
+          "context": "qoeees or oaiin shy@140; okshy qokchy qokchy s g"
+        },
+        {
+          "folio": "f49v",
+          "line": 11,
+          "loc": "*L0",
+          "section": "?",
+          "lang": "?",
+          "token": "@140;",
+          "context": "@140;"
+        },
+        {
+          "folio": "f49v",
+          "line": 27,
+          "loc": "*L0",
+          "section": "?",
+          "lang": "?",
+          "token": "@140;",
+          "context": "@140;"
+        },
+        {
+          "folio": "f49v",
+          "line": 41,
+          "loc": "*L0",
+          "section": "?",
+          "lang": "?",
+          "token": "@140;",
+          "context": "@140;"
+        }
+      ],
+      "words_in_bridge_lines_by_folio": {
+        "f18v": [
+          "oaiin",
+          "okshy",
+          "or",
+          "qoeees",
+          "qokchy",
+          "shy"
+        ],
+        "f49v": []
+      }
+    },
+    "@133;": {
+      "total_occurrences": 10,
+      "folios": [
+        "f100v",
+        "f101r",
+        "f102r2",
+        "f30v",
+        "f68r2",
+        "f80r",
+        "f86v6",
+        "f90v2",
+        "f95v1",
+        "f99v"
+      ],
+      "occurrences": [
+        {
+          "folio": "f30v",
+          "line": 1,
+          "loc": "@P0",
+          "section": "?",
+          "lang": "?",
+          "token": "c@132;hsc@133;hain",
+          "context": "c@132;hsc@133;hain shosaiin chocthey sho chepchy shor sheaiin"
+        },
+        {
+          "folio": "f68r2",
+          "line": 7,
+          "loc": "@Ls",
+          "section": "?",
+          "lang": "?",
+          "token": "o@167;olchc@133;hy",
+          "context": "o@167;olchc@133;hy"
+        },
+        {
+          "folio": "f80r",
+          "line": 34,
+          "loc": "+P0",
+          "section": "?",
+          "lang": "?",
+          "token": "c@132;hc@133;hey",
+          "context": "c@132;hc@133;hey rcheky shepchedy qokar ol qockhey olchey qokedy koroiin y"
+        },
+        {
+          "folio": "f86v6",
+          "line": 13,
+          "loc": "+P0",
+          "section": "?",
+          "lang": "?",
+          "token": "c@132;holc@133;hy",
+          "context": "c@132;holc@133;hy qopaiin yfchdy cpholkaiin cholfchy qopar aroiiin opchedy opoly"
+        },
+        {
+          "folio": "f90v2",
+          "line": 1,
+          "loc": "@P0",
+          "section": "?",
+          "lang": "?",
+          "token": "c@181;hdai@133;hy",
+          "context": "c@181;hdai@133;hy qocfhey opolraiin ofchedal s?shese shodaiin sheas"
+        },
+        {
+          "folio": "f95v1",
+          "line": 1,
+          "loc": "@P0",
+          "section": "?",
+          "lang": "?",
+          "token": "c@133;hoepaiin",
+          "context": "c@132;holteedy c@133;hoepaiin oekshy qofchdaiin shoyfar okshy okain ar alfshed"
+        },
+        {
+          "folio": "f99v",
+          "line": 37,
+          "loc": "@P0",
+          "section": "?",
+          "lang": "?",
+          "token": "soc@133;hey",
+          "context": "c@132;eol soc@133;hey qokol olkeol daiinokoly"
+        },
+        {
+          "folio": "f100v",
+          "line": 14,
+          "loc": "@P0",
+          "section": "?",
+          "lang": "?",
+          "token": "c@132;hdeec@133;hy",
+          "context": "c@132;hdeec@133;hy sheocphy qoteody ckhoor ar chor oteey daiin qokomo"
+        },
+        {
+          "folio": "f101r",
+          "line": 3,
+          "loc": "+P0",
+          "section": "?",
+          "lang": "?",
+          "token": "@183;olc@133;heol",
+          "context": "@183;olc@133;heol okeor r sheol qokol shey dol shey okeey ctheey yteeoldy kchol"
+        },
+        {
+          "folio": "f102r2",
+          "line": 16,
+          "loc": "@P0",
+          "section": "?",
+          "lang": "?",
+          "token": "dc@133;hody",
+          "context": "c@132;hol dc@133;hody cthol soeees ykeody qokeey qotchy soefchocphy"
+        }
+      ],
+      "words_in_bridge_lines_by_folio": {
+        "f100v": [
+          "ar",
+          "chdeechy",
+          "chor",
+          "ckhoor",
+          "daiin",
+          "oteey",
+          "qokomo",
+          "qoteody",
+          "sheocphy"
+        ],
+        "f101r": [
+          "am",
+          "ctheey",
+          "dar",
+          "dol",
+          "kchol",
+          "okeey",
+          "okeor",
+          "ol",
+          "olcheol",
+          "or",
+          "otol",
+          "qokol",
+          "qotoiir",
+          "sheey",
+          "sheo",
+          "sheody",
+          "sheol",
+          "sheor",
+          "shey",
+          "tchey",
+          "yteeoldy"
+        ],
+        "f102r2": [
+          "chol",
+          "cthol",
+          "dchody",
+          "qokeey",
+          "qotchy",
+          "soeees",
+          "soefchocphy",
+          "ykeody"
+        ],
+        "f30v": [
+          "chepchy",
+          "chocthey",
+          "chschain",
+          "sheaiin",
+          "sho",
+          "shor",
+          "shosaiin"
+        ],
+        "f68r2": [
+          "oolchchy"
+        ],
+        "f80r": [
+          "chchey",
+          "koroiin",
+          "ol",
+          "olchey",
+          "qockhey",
+          "qokar",
+          "qokedy",
+          "rcheky",
+          "shepchedy"
+        ],
+        "f86v6": [
+          "aroiiin",
+          "cholchy",
+          "cholfchy",
+          "cpholkaiin",
+          "opchedy",
+          "opoly",
+          "qopaiin",
+          "qopar",
+          "yfchdy"
+        ],
+        "f90v2": [
+          "chdaihy",
+          "ofchedal",
+          "opolraiin",
+          "qocfhey",
+          "s?shese",
+          "sheas",
+          "shodaiin"
+        ],
+        "f95v1": [
+          "alfshed",
+          "ar",
+          "choepaiin",
+          "cholteedy",
+          "oekshy",
+          "okain",
+          "okshy",
+          "qofchdaiin",
+          "shoyfar"
+        ],
+        "f99v": [
+          "ceol",
+          "daiinokoly",
+          "olkeol",
+          "qokol",
+          "sochey"
+        ]
+      }
+    },
+    "@167;": {
+      "total_occurrences": 3,
+      "folios": [
+        "f56r",
+        "f68r1",
+        "f68r2"
+      ],
+      "occurrences": [
+        {
+          "folio": "f56r",
+          "line": 1,
+          "loc": "@P0",
+          "section": "?",
+          "lang": "?",
+          "token": "o@167;chal",
+          "context": "o@167;chal chchs@168;y oty esedy chy ychocphy chorchy chy"
+        },
+        {
+          "folio": "f68r1",
+          "line": 30,
+          "loc": "@Ls",
+          "section": "?",
+          "lang": "?",
+          "token": "@167;oeeodc@196;hy",
+          "context": "@167;oeeodc@196;hy"
+        },
+        {
+          "folio": "f68r2",
+          "line": 7,
+          "loc": "@Ls",
+          "section": "?",
+          "lang": "?",
+          "token": "o@167;olchc@133;hy",
+          "context": "o@167;olchc@133;hy"
+        }
+      ],
+      "words_in_bridge_lines_by_folio": {
+        "f56r": [
+          "chchsy",
+          "chorchy",
+          "chy",
+          "esedy",
+          "ochal",
+          "oty",
+          "ychocphy"
+        ],
+        "f68r1": [
+          "oeeodchy"
+        ],
+        "f68r2": [
+          "oolchchy"
+        ]
+      }
+    },
+    "@196;": {
+      "total_occurrences": 5,
+      "folios": [
+        "f35r",
+        "f42r",
+        "f68r1",
+        "f8r",
+        "f8v"
+      ],
+      "occurrences": [
+        {
+          "folio": "f8r",
+          "line": 14,
+          "loc": "*P0",
+          "section": "?",
+          "lang": "?",
+          "token": "c@196;hey",
+          "context": "c@132;ho c@196;hey shol chofydysho chey kshey lody cholal"
+        },
+        {
+          "folio": "f8v",
+          "line": 1,
+          "loc": "@P0",
+          "section": "?",
+          "lang": "?",
+          "token": "sooc@196;hsol",
+          "context": "c@216;hod sooc@196;hsol shol otol chol opcheaiin opydaiin saiin"
+        },
+        {
+          "folio": "f35r",
+          "line": 1,
+          "loc": "@P0",
+          "section": "?",
+          "lang": "?",
+          "token": "c@196;hy",
+          "context": "c@132;hoo r choly c@196;hy choty char dy"
+        },
+        {
+          "folio": "f42r",
+          "line": 1,
+          "loc": "@P0",
+          "section": "?",
+          "lang": "?",
+          "token": "cthaihc@196;hy",
+          "context": "c@155;ho ofaiin cthaihc@196;hy otcheey pchear"
+        },
+        {
+          "folio": "f68r1",
+          "line": 30,
+          "loc": "@Ls",
+          "section": "?",
+          "lang": "?",
+          "token": "@167;oeeodc@196;hy",
+          "context": "@167;oeeodc@196;hy"
+        }
+      ],
+      "words_in_bridge_lines_by_folio": {
+        "f35r": [
+          "char",
+          "choly",
+          "choo",
+          "choty",
+          "chy",
+          "dy"
+        ],
+        "f42r": [
+          "cho",
+          "cthaihchy",
+          "ofaiin",
+          "otcheey",
+          "pchear"
+        ],
+        "f68r1": [
+          "oeeodchy"
+        ],
+        "f8r": [
+          "chey",
+          "cho",
+          "chofydysho",
+          "cholal",
+          "kshey",
+          "lody",
+          "shol"
+        ],
+        "f8v": [
+          "chod",
+          "chol",
+          "opcheaiin",
+          "opydaiin",
+          "otol",
+          "saiin",
+          "shol",
+          "soochsol"
+        ]
+      }
+    }
+  }
+}
