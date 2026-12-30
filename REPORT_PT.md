@@ -52,3 +52,9 @@ Cruzando as mãos de Lisa Fagin Davis (`$H=1..5`) com secções (`$I`) e bifóli
 | *Hapax* de `f57v+f66r.1–15` = "raízes nuas" de `f58/f105v–f111r` | Levenshtein = 1 vs. `2 000` amostras de 7 fólios `L=B` | `19/32` vs. média `17.31` (`p = 0.262`) | **Falsificada** |
 | Concentração exclusiva de raras em Receitas (`$I=S`) | Permutação normalizada (`10k` it.) em 25 fólios | `f108r` (`p=0.018`), `f58v` (`p=0.028`), `f107r` (`p=0.060`) | **Não passa correção múltipla (`p < 0.002`)** |
 | Delimitadores regulares nos Anéis 1 e 3 | Desvio-padrão dos blocos `W` (`10k` perm.) | `p = 0.597` (Anel 1), `p = 0.525` (Anel 3) | **Falsificada** |
+
+---
+
+## 3. Autoria e Créditos
+- **Autor:** Bruno Telmo Figueiredo Coelho ([@btcoelho](https://github.com/btcoelho))
+- **Assistência Técnica e de Investigação (IA):** Antigravity (Google DeepMind) — desenvolvimento dos scripts estatísticos, controlos de permutação de Monte Carlo, levantamento comparativo e redação técnica.

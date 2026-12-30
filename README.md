@@ -70,5 +70,9 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/analyze_workshop_seams_and_bridges.py
    ```
 
+## Author & Acknowledgments
+- **Author:** Bruno Telmo Figueiredo Coelho ([@btcoelho](https://github.com/btcoelho))
+- **AI Research & Technical Assistance:** Antigravity (Google DeepMind) — statistical scripting, Monte Carlo permutation controls, comparative literature survey, and technical drafting.
+
 ## License & Citation
 Code and analysis are released under the [MIT License](LICENSE). See [CITATION.cff](CITATION.cff) for citation metadata.
