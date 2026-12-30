@@ -7,6 +7,7 @@ authors:
     family-names: "Figueiredo Coelho"
     alias: "btcoelho"
 date-released: "2026-12-30"
+doi: "10.5281/zenodo.25798964"
 url: "https://github.com/btcoelho/voynich-f57v-f66r-codicology"
 license: MIT
 abstract: "Statistical, palaeographic, and codicological analysis of the f57v–f66r axis and five-scribe workshop structure in the Voynich Manuscript (Beinecke MS 408). Conducted by Bruno Telmo Figueiredo Coelho with AI research and scripting assistance from Antigravity (Google DeepMind)."

@@ -1,5 +1,7 @@
 # Arquitetura Operacional e Codicológica do Eixo `f57v ↔ f66r` no Manuscrito Voynich (Beinecke MS 408)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25798964.svg)](https://doi.org/10.5281/zenodo.25798964)
+
 *English version available in [README.md](README.md).*
 
 ## Resumo Executivo

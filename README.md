@@ -1,5 +1,7 @@
 # Operational and Codicological Architecture of the `f57v ↔ f66r` Axis in the Voynich Manuscript (Beinecke MS 408)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25798964.svg)](https://doi.org/10.5281/zenodo.25798964)
+
 *Versão em Português disponível em [REPORT_PT.md](REPORT_PT.md).*
 
 ## Executive Summary
