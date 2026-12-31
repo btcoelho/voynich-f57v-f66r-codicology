@@ -1,0 +1,103 @@
+{
+  "coverage": {
+    "total_labels": 567,
+    "aligned_labels": 284,
+    "aligned_folios": 33,
+    "aligned_non_marginal": 229,
+    "aligned_L0_marginal": 55,
+    "aligned_o": 145,
+    "aligned_ot_or_ok": 98,
+    "aligned_non_o": 84
+  },
+  "o_vs_non_o_on_aligned_non_marginal": {
+    "dist_nearest_unit": {
+      "n_a": 145,
+      "n_b": 84,
+      "a_mean": 0.0125,
+      "b_mean": 0.0036,
+      "diff": 0.0089,
+      "perm_p": 0.0589
+    },
+    "direct_contact_pct": {
+      "n_a": 145,
+      "n_b": 84,
+      "a_mean": 87.5862,
+      "b_mean": 90.4762,
+      "diff": -2.89,
+      "perm_p": 0.5245
+    },
+    "discrete_unit_pct": {
+      "n_a": 145,
+      "n_b": 84,
+      "a_mean": 13.1034,
+      "b_mean": 2.381,
+      "diff": 10.7225,
+      "perm_p": 0.008
+    },
+    "is_1to1_unit_pct": {
+      "n_a": 145,
+      "n_b": 84,
+      "a_mean": 13.7931,
+      "b_mean": 8.3333,
+      "diff": 5.4598,
+      "perm_p": 0.2847
+    },
+    "above_pct": {
+      "n_a": 145,
+      "n_b": 84,
+      "a_mean": 12.4138,
+      "b_mean": 9.5238,
+      "diff": 2.89,
+      "perm_p": 0.5245
+    },
+    "within_folio_pos_consistency": {
+      "n_a": 21,
+      "n_b": 12,
+      "a_mean": 0.812,
+      "b_mean": 0.9068,
+      "diff": -0.0949,
+      "perm_p": 0.1289
+    }
+  },
+  "ot_ok_vs_non_o_on_aligned_non_marginal": {
+    "dist_nearest_unit": {
+      "n_a": 98,
+      "n_b": 84,
+      "a_mean": 0.0104,
+      "b_mean": 0.0036,
+      "diff": 0.0068,
+      "perm_p": 0.0569
+    },
+    "direct_contact_pct": {
+      "n_a": 98,
+      "n_b": 84,
+      "a_mean": 86.7347,
+      "b_mean": 90.4762,
+      "diff": -3.7415,
+      "perm_p": 0.5075
+    },
+    "discrete_unit_pct": {
+      "n_a": 98,
+      "n_b": 84,
+      "a_mean": 15.3061,
+      "b_mean": 2.381,
+      "diff": 12.9252,
+      "perm_p": 0.002
+    },
+    "is_1to1_unit_pct": {
+      "n_a": 98,
+      "n_b": 84,
+      "a_mean": 15.3061,
+      "b_mean": 8.3333,
+      "diff": 6.9728,
+      "perm_p": 0.1768
+    }
+  },
+  "L0_marginal_negative_control": {
+    "n_aligned": 55,
+    "mean_dist": 0.0162,
+    "direct_contact_pct": 87.3,
+    "discrete_unit_pct": 12.7,
+    "o_pct_in_all_L0": 19.0
+  }
+}
