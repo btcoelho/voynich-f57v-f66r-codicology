@@ -1,0 +1,546 @@
+{
+  "M11A_Abertura": {
+    "MultiInit_vs_ProseInit_o": {
+      "n_pos": 43,
+      "n_neg": 215,
+      "pos_pct": 62.79,
+      "neg_pct": 16.28,
+      "diff_pp": 46.51,
+      "ci90_pp": [
+        34.69,
+        59.71
+      ],
+      "ci95_pp": [
+        33.01,
+        62.63
+      ],
+      "perm_p": 0.001
+    },
+    "MultiInit_vs_ProseInit_ot": {
+      "n_pos": 43,
+      "n_neg": 215,
+      "pos_pct": 32.56,
+      "neg_pct": 4.19,
+      "diff_pp": 28.37,
+      "ci90_pp": [
+        15.01,
+        43.8
+      ],
+      "ci95_pp": [
+        13.02,
+        47.02
+      ],
+      "perm_p": 0.001
+    },
+    "Solo_vs_ProseInit_o": {
+      "n_pos": 519,
+      "n_neg": 2583,
+      "pos_pct": 51.25,
+      "neg_pct": 16.18,
+      "diff_pp": 35.07,
+      "ci90_pp": [
+        24.43,
+        45.41
+      ],
+      "ci95_pp": [
+        22.49,
+        47.58
+      ],
+      "perm_p": 0.001
+    },
+    "MultiInit_vs_MultiSub_o": {
+      "n_pos": 42,
+      "n_neg": 83,
+      "pos_pct": 61.9,
+      "neg_pct": 15.66,
+      "diff_pp": 46.24,
+      "ci90_pp": [
+        34.46,
+        61.31
+      ],
+      "ci95_pp": [
+        31.66,
+        63.43
+      ],
+      "perm_p": 0.001
+    },
+    "OOS_LabelOpenings_vs_ProseInit_o_LFO": {
+      "n_pos_eval": 562,
+      "n_neg_eval": 1674,
+      "oof_AUC": 0.7034,
+      "folio_boot_ci95": [
+        0.6517,
+        0.7549
+      ],
+      "per_group": null
+    },
+    "OOS_LabelOpenings_vs_ProseInit_o_LOQO": {
+      "n_pos_eval": 522,
+      "n_neg_eval": 1486,
+      "oof_AUC": 0.7274,
+      "folio_boot_ci95": [
+        0.6648,
+        0.7852
+      ],
+      "per_group": {
+        "A": {
+          "n_pos": 2,
+          "n_neg": 6,
+          "AUC": 0.5
+        },
+        "B": {
+          "n_pos": 1,
+          "n_neg": 3,
+          "AUC": 0.3333
+        },
+        "C": {
+          "n_pos": 1,
+          "n_neg": 3,
+          "AUC": 1.0
+        },
+        "F": {
+          "n_pos": 1,
+          "n_neg": 3,
+          "AUC": 0.3333
+        },
+        "G": {
+          "n_pos": 26,
+          "n_neg": 76,
+          "AUC": 0.5354
+        },
+        "H": {
+          "n_pos": 51,
+          "n_neg": 121,
+          "AUC": 0.5709
+        },
+        "I": {
+          "n_pos": 81,
+          "n_neg": 217,
+          "AUC": 0.7578
+        },
+        "J": {
+          "n_pos": 6,
+          "n_neg": 15,
+          "AUC": 0.9611
+        },
+        "M": {
+          "n_pos": 124,
+          "n_neg": 371,
+          "AUC": 0.7906
+        },
+        "O": {
+          "n_pos": 82,
+          "n_neg": 244,
+          "AUC": 0.7868
+        },
+        "S": {
+          "n_pos": 146,
+          "n_neg": 424,
+          "AUC": 0.7147
+        },
+        "T": {
+          "n_pos": 1,
+          "n_neg": 3,
+          "AUC": 1.0
+        }
+      }
+    },
+    "OOS_LabelOpenings_vs_ProseInit_o_LOSO": {
+      "n_pos_eval": 522,
+      "n_neg_eval": 1510,
+      "oof_AUC": 0.715,
+      "folio_boot_ci95": [
+        0.6432,
+        0.7741
+      ],
+      "per_group": {
+        "A": {
+          "n_pos": 73,
+          "n_neg": 180,
+          "AUC": 0.7278
+        },
+        "B": {
+          "n_pos": 115,
+          "n_neg": 345,
+          "AUC": 0.8018
+        },
+        "C": {
+          "n_pos": 10,
+          "n_neg": 30,
+          "AUC": 0.8283
+        },
+        "H": {
+          "n_pos": 32,
+          "n_neg": 96,
+          "AUC": 0.457
+        },
+        "P": {
+          "n_pos": 232,
+          "n_neg": 679,
+          "AUC": 0.7415
+        },
+        "T": {
+          "n_pos": 60,
+          "n_neg": 180,
+          "AUC": 0.5569
+        }
+      }
+    }
+  },
+  "M11B_Fecho": {
+    "MultiFinal_vs_ProseFinal_end_m": {
+      "n_pos": 43,
+      "n_neg": 215,
+      "pos_pct": 18.6,
+      "neg_pct": 18.14,
+      "diff_pp": 0.47,
+      "ci90_pp": [
+        -11.75,
+        12.66
+      ],
+      "ci95_pp": [
+        -13.22,
+        15.58
+      ],
+      "perm_p": 1.0
+    },
+    "MultiFinal_vs_ProseFinal_end_y": {
+      "n_pos": 43,
+      "n_neg": 215,
+      "pos_pct": 27.91,
+      "neg_pct": 34.88,
+      "diff_pp": -6.98,
+      "ci90_pp": [
+        -22.24,
+        7.4
+      ],
+      "ci95_pp": [
+        -24.09,
+        9.52
+      ],
+      "perm_p": 0.3866
+    },
+    "Solo_vs_ProseFinal_end_m": {
+      "n_pos": 519,
+      "n_neg": 2591,
+      "pos_pct": 4.05,
+      "neg_pct": 12.58,
+      "diff_pp": -8.54,
+      "ci90_pp": [
+        -11.02,
+        -5.68
+      ],
+      "ci95_pp": [
+        -11.48,
+        -5.18
+      ],
+      "perm_p": 0.001
+    },
+    "MultiFinal_vs_ProseInterior_end_m": {
+      "n_pos": 43,
+      "n_neg": 215,
+      "pos_pct": 18.6,
+      "neg_pct": 1.4,
+      "diff_pp": 17.21,
+      "ci90_pp": [
+        6.76,
+        29.91
+      ],
+      "ci95_pp": [
+        4.81,
+        31.55
+      ],
+      "perm_p": 0.001
+    }
+  },
+  "M11C_Hierarquia": {
+    "Step1_Register_only_LabelOpenings_vs_ProseInit_LFO": {
+      "n_pos_eval": 562,
+      "n_neg_eval": 1674,
+      "oof_AUC": 0.6405,
+      "folio_boot_ci95": [
+        0.5758,
+        0.7054
+      ],
+      "per_group": null
+    },
+    "Step1_Register_only_LabelOpenings_vs_ProseInit_LOQO": {
+      "n_pos_eval": 522,
+      "n_neg_eval": 1486,
+      "oof_AUC": 0.6083,
+      "folio_boot_ci95": [
+        0.5434,
+        0.6695
+      ],
+      "per_group": {
+        "A": {
+          "n_pos": 2,
+          "n_neg": 6,
+          "AUC": 0.8333
+        },
+        "B": {
+          "n_pos": 1,
+          "n_neg": 3,
+          "AUC": 0.6667
+        },
+        "C": {
+          "n_pos": 1,
+          "n_neg": 3,
+          "AUC": 1.0
+        },
+        "F": {
+          "n_pos": 1,
+          "n_neg": 3,
+          "AUC": 0.8333
+        },
+        "G": {
+          "n_pos": 26,
+          "n_neg": 76,
+          "AUC": 0.5435
+        },
+        "H": {
+          "n_pos": 51,
+          "n_neg": 121,
+          "AUC": 0.5218
+        },
+        "I": {
+          "n_pos": 81,
+          "n_neg": 217,
+          "AUC": 0.5316
+        },
+        "J": {
+          "n_pos": 6,
+          "n_neg": 15,
+          "AUC": 0.5833
+        },
+        "M": {
+          "n_pos": 124,
+          "n_neg": 371,
+          "AUC": 0.6118
+        },
+        "O": {
+          "n_pos": 82,
+          "n_neg": 244,
+          "AUC": 0.5998
+        },
+        "S": {
+          "n_pos": 146,
+          "n_neg": 424,
+          "AUC": 0.6511
+        },
+        "T": {
+          "n_pos": 1,
+          "n_neg": 3,
+          "AUC": 0.6667
+        }
+      }
+    },
+    "Step2_Register_plus_O_LabelOpenings_vs_ProseInit_LFO": {
+      "n_pos_eval": 562,
+      "n_neg_eval": 1674,
+      "oof_AUC": 0.7308,
+      "folio_boot_ci95": [
+        0.6836,
+        0.7827
+      ],
+      "per_group": null
+    },
+    "Step2_Register_plus_O_LabelOpenings_vs_ProseInit_LOQO": {
+      "n_pos_eval": 522,
+      "n_neg_eval": 1486,
+      "oof_AUC": 0.7708,
+      "folio_boot_ci95": [
+        0.7206,
+        0.8188
+      ],
+      "per_group": {
+        "A": {
+          "n_pos": 2,
+          "n_neg": 6,
+          "AUC": 0.8333
+        },
+        "B": {
+          "n_pos": 1,
+          "n_neg": 3,
+          "AUC": 0.5
+        },
+        "C": {
+          "n_pos": 1,
+          "n_neg": 3,
+          "AUC": 1.0
+        },
+        "F": {
+          "n_pos": 1,
+          "n_neg": 3,
+          "AUC": 0.6667
+        },
+        "G": {
+          "n_pos": 26,
+          "n_neg": 76,
+          "AUC": 0.5415
+        },
+        "H": {
+          "n_pos": 51,
+          "n_neg": 121,
+          "AUC": 0.5814
+        },
+        "I": {
+          "n_pos": 81,
+          "n_neg": 217,
+          "AUC": 0.759
+        },
+        "J": {
+          "n_pos": 6,
+          "n_neg": 15,
+          "AUC": 0.9778
+        },
+        "M": {
+          "n_pos": 124,
+          "n_neg": 371,
+          "AUC": 0.8249
+        },
+        "O": {
+          "n_pos": 82,
+          "n_neg": 244,
+          "AUC": 0.8026
+        },
+        "S": {
+          "n_pos": 146,
+          "n_neg": 424,
+          "AUC": 0.7791
+        },
+        "T": {
+          "n_pos": 1,
+          "n_neg": 3,
+          "AUC": 1.0
+        }
+      }
+    },
+    "Step2b_O_only_LabelOpenings_vs_f57v_len_matched": {
+      "n_pos": 486,
+      "n_neg": 941,
+      "pos_pct": 57.61,
+      "neg_pct": 38.36,
+      "diff_pp": 19.25,
+      "ci90_pp": [
+        12.08,
+        25.82
+      ],
+      "ci95_pp": [
+        10.95,
+        26.81
+      ],
+      "perm_p": 0.001
+    },
+    "Step3_WithinEntry_Order_MultiInit_vs_MultiSub_O_LFO": {
+      "n_pos_eval": 36,
+      "n_neg_eval": 76,
+      "oof_AUC": 0.6756,
+      "folio_boot_ci95": [
+        0.572,
+        0.7939
+      ],
+      "per_group": null
+    },
+    "Step3_WithinEntry_Order_MultiInit_vs_MultiSub_O_LOQO": {
+      "n_pos_eval": 30,
+      "n_neg_eval": 57,
+      "oof_AUC": 0.7026,
+      "folio_boot_ci95": [
+        0.6297,
+        0.8134
+      ],
+      "per_group": {
+        "H": {
+          "n_pos": 1,
+          "n_neg": 2,
+          "AUC": 1.0
+        },
+        "I": {
+          "n_pos": 12,
+          "n_neg": 22,
+          "AUC": 0.6553
+        },
+        "J": {
+          "n_pos": 1,
+          "n_neg": 1,
+          "AUC": 1.0
+        },
+        "K": {
+          "n_pos": 1,
+          "n_neg": 2,
+          "AUC": 0.5
+        },
+        "M": {
+          "n_pos": 7,
+          "n_neg": 16,
+          "AUC": 0.8571
+        },
+        "O": {
+          "n_pos": 7,
+          "n_neg": 13,
+          "AUC": 0.9341
+        },
+        "S": {
+          "n_pos": 1,
+          "n_neg": 1,
+          "AUC": 0.5
+        }
+      }
+    }
+  },
+  "M11D_Falsificacao": {
+    "Negative_LengthOnly_MultiInit_vs_MultiSub_LFO": {
+      "n_pos_eval": 36,
+      "n_neg_eval": 76,
+      "oof_AUC": 0.5567,
+      "folio_boot_ci95": [
+        0.4759,
+        0.6305
+      ],
+      "per_group": null
+    },
+    "Negative_RegisterOnly_MultiInit_vs_MultiSub_LFO": {
+      "n_pos_eval": 36,
+      "n_neg_eval": 76,
+      "oof_AUC": 0.411,
+      "folio_boot_ci95": [
+        0.2722,
+        0.5668
+      ],
+      "per_group": null
+    },
+    "ByHand_LabelOpenings_vs_ProseInit_O_LFO": {
+      "1": {
+        "n_pos_eval": 263,
+        "n_neg_eval": 771,
+        "oof_AUC": 0.7597,
+        "folio_boot_ci95": [
+          0.6898,
+          0.8191
+        ],
+        "per_group": null
+      },
+      "2": {
+        "n_pos_eval": 124,
+        "n_neg_eval": 369,
+        "oof_AUC": 0.8115,
+        "folio_boot_ci95": [
+          0.7145,
+          0.9022
+        ],
+        "per_group": null
+      },
+      "4": {
+        "n_pos_eval": 79,
+        "n_neg_eval": 212,
+        "oof_AUC": 0.7613,
+        "folio_boot_ci95": [
+          0.6282,
+          0.9284
+        ],
+        "per_group": null
+      }
+    }
+  }
+}

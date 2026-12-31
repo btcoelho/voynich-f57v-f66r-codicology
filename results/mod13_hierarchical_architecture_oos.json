@@ -1,0 +1,151 @@
+{
+  "populations_summary": {
+    "f57v_ge2": {
+      "n": 90,
+      "mean_len": 4.49,
+      "no_q_pct": 98.89,
+      "no_chsh_pct": 87.78,
+      "init_o_pct": 24.44,
+      "ok_pct": 8.89,
+      "ot_pct": 8.89,
+      "ol_pct": 1.11
+    },
+    "Diagrammatic_Labels_ACZ": {
+      "n": 120,
+      "mean_len": 5.9,
+      "no_q_pct": 99.17,
+      "no_chsh_pct": 62.5,
+      "init_o_pct": 70.83,
+      "ok_pct": 17.5,
+      "ot_pct": 25.83,
+      "ol_pct": 2.5
+    },
+    "TextPage_Labels_HBPT": {
+      "n": 440,
+      "mean_len": 4.99,
+      "no_q_pct": 97.95,
+      "no_chsh_pct": 81.59,
+      "init_o_pct": 46.82,
+      "ok_pct": 15.23,
+      "ot_pct": 14.55,
+      "ol_pct": 5.23
+    },
+    "Prose_Init": {
+      "n": 4047,
+      "mean_len": 5.43,
+      "no_q_pct": 86.95,
+      "no_chsh_pct": 54.29,
+      "init_o_pct": 13.66,
+      "ok_pct": 3.16,
+      "ot_pct": 2.45,
+      "ol_pct": 2.55
+    }
+  },
+  "Level1_Register_noQ_noChsh": {
+    "DiagLabels_vs_Prose_LFO": {
+      "n_pos_eval": 120,
+      "n_neg_eval": 360,
+      "oof_AUC": 0.6228,
+      "folio_boot_ci95": [
+        0.5322,
+        0.7578
+      ]
+    },
+    "DiagLabels_vs_Prose_LOQO": {
+      "n_pos_eval": 87,
+      "n_neg_eval": 232,
+      "oof_AUC": 0.5315,
+      "folio_boot_ci95": [
+        0.4408,
+        0.6554
+      ]
+    },
+    "TextLabels_vs_Prose_LFO": {
+      "n_pos_eval": 438,
+      "n_neg_eval": 1308,
+      "oof_AUC": 0.6485,
+      "folio_boot_ci95": [
+        0.5783,
+        0.7185
+      ]
+    },
+    "TextLabels_vs_Prose_LOQO": {
+      "n_pos_eval": 433,
+      "n_neg_eval": 1248,
+      "oof_AUC": 0.6063,
+      "folio_boot_ci95": [
+        0.5305,
+        0.6724
+      ]
+    },
+    "f57v_vs_Prose_OOF_from_OtherLabels": {
+      "n_pos": 90,
+      "n_neg": 360,
+      "AUC": 0.6938
+    }
+  },
+  "Level2_EntryType_o_ot_ok": {
+    "DiagLabels_vs_TextLabels_LFO": {
+      "n_pos_eval": 114,
+      "n_neg_eval": 309,
+      "oof_AUC": 0.6253,
+      "folio_boot_ci95": [
+        0.4929,
+        0.749
+      ]
+    },
+    "DiagLabels_vs_TextLabels_LOQO": {
+      "n_pos_eval": 0,
+      "n_neg_eval": 0,
+      "oof_AUC": null,
+      "folio_boot_ci95": null
+    },
+    "DiagLabels_vs_TextLabels_RegisterOnly_LFO": {
+      "n_pos_eval": 114,
+      "n_neg_eval": 309,
+      "oof_AUC": 0.5697,
+      "folio_boot_ci95": [
+        0.3927,
+        0.7109
+      ]
+    },
+    "f57v_vs_DiagLabels_len_matched": {
+      "n_f57v": 90,
+      "n_target": 203,
+      "f57v_init_o_pct": 24.44,
+      "target_init_o_pct": 73.4,
+      "diff_init_o_pp": -48.95,
+      "f57v_ot_pct": 8.89,
+      "target_ot_pct": 23.15,
+      "diff_ot_pp": -14.26
+    },
+    "f57v_vs_TextLabels_len_matched": {
+      "n_f57v": 90,
+      "n_target": 270,
+      "f57v_init_o_pct": 24.44,
+      "target_init_o_pct": 37.78,
+      "diff_init_o_pp": -13.33,
+      "f57v_ot_pct": 8.89,
+      "target_ot_pct": 10.0,
+      "diff_ot_pp": -1.11
+    }
+  },
+  "Level3_WithinEntry_Order": {
+    "DiagLabels_multi_LFO": {
+      "n_entries": 17,
+      "order_acc": 0.7059
+    },
+    "DiagLabels_multi_LOQO": {
+      "n_entries": 17,
+      "order_acc": 0.7059
+    },
+    "TextLabels_multi_LFO": {
+      "n_entries": 24,
+      "order_acc": 0.8125
+    },
+    "TextLabels_multi_LOQO": {
+      "n_entries": 24,
+      "order_acc": 0.8542
+    }
+  }
+}

@@ -1,0 +1,1139 @@
+{
+  "n_label_entries": 43,
+  "n_unique_label_sequences": 43,
+  "OOS_order_ablations": {
+    "Length_only": {
+      "LFO_5fold": {
+        "n_entries": 43,
+        "order_acc_vs_sub_mean": 0.5581,
+        "folio_boot_ci95": [
+          0.4565,
+          0.6667
+        ],
+        "order_acc_init_vs_final": 0.5581,
+        "by_hand": {
+          "1": {
+            "n": 14,
+            "acc": 0.5
+          },
+          "2": {
+            "n": 9,
+            "acc": 0.5
+          },
+          "3": {
+            "n": 2,
+            "acc": 0.5
+          },
+          "4": {
+            "n": 17,
+            "acc": 0.6176
+          },
+          "5": {
+            "n": 1,
+            "acc": 1.0
+          }
+        },
+        "by_quire": {
+          "A": {
+            "n": 1,
+            "acc": 1.0
+          },
+          "C": {
+            "n": 1,
+            "acc": 1.0
+          },
+          "H": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "I": {
+            "n": 12,
+            "acc": 0.5833
+          },
+          "J": {
+            "n": 3,
+            "acc": 0.6667
+          },
+          "K": {
+            "n": 2,
+            "acc": 0.75
+          },
+          "M": {
+            "n": 9,
+            "acc": 0.5
+          },
+          "O": {
+            "n": 7,
+            "acc": 0.5714
+          },
+          "S": {
+            "n": 5,
+            "acc": 0.2
+          },
+          "T": {
+            "n": 1,
+            "acc": 0.0
+          }
+        }
+      },
+      "LOQO": {
+        "n_entries": 43,
+        "order_acc_vs_sub_mean": 0.5581,
+        "folio_boot_ci95": [
+          0.4531,
+          0.6711
+        ],
+        "order_acc_init_vs_final": 0.5581,
+        "by_hand": {
+          "1": {
+            "n": 14,
+            "acc": 0.5
+          },
+          "2": {
+            "n": 9,
+            "acc": 0.5
+          },
+          "3": {
+            "n": 2,
+            "acc": 0.5
+          },
+          "4": {
+            "n": 17,
+            "acc": 0.6176
+          },
+          "5": {
+            "n": 1,
+            "acc": 1.0
+          }
+        },
+        "by_quire": {
+          "A": {
+            "n": 1,
+            "acc": 1.0
+          },
+          "C": {
+            "n": 1,
+            "acc": 1.0
+          },
+          "H": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "I": {
+            "n": 12,
+            "acc": 0.5833
+          },
+          "J": {
+            "n": 3,
+            "acc": 0.6667
+          },
+          "K": {
+            "n": 2,
+            "acc": 0.75
+          },
+          "M": {
+            "n": 9,
+            "acc": 0.5
+          },
+          "O": {
+            "n": 7,
+            "acc": 0.5714
+          },
+          "S": {
+            "n": 5,
+            "acc": 0.2
+          },
+          "T": {
+            "n": 1,
+            "acc": 0.0
+          }
+        }
+      }
+    },
+    "O_opening_only": {
+      "LFO_5fold": {
+        "n_entries": 43,
+        "order_acc_vs_sub_mean": 0.7442,
+        "folio_boot_ci95": [
+          0.6531,
+          0.8485
+        ],
+        "order_acc_init_vs_final": 0.7326,
+        "by_hand": {
+          "1": {
+            "n": 14,
+            "acc": 0.6786
+          },
+          "2": {
+            "n": 9,
+            "acc": 0.8889
+          },
+          "3": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "4": {
+            "n": 17,
+            "acc": 0.6765
+          },
+          "5": {
+            "n": 1,
+            "acc": 1.0
+          }
+        },
+        "by_quire": {
+          "A": {
+            "n": 1,
+            "acc": 0.0
+          },
+          "C": {
+            "n": 1,
+            "acc": 1.0
+          },
+          "H": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "I": {
+            "n": 12,
+            "acc": 0.5833
+          },
+          "J": {
+            "n": 3,
+            "acc": 1.0
+          },
+          "K": {
+            "n": 2,
+            "acc": 0.75
+          },
+          "M": {
+            "n": 9,
+            "acc": 0.8889
+          },
+          "O": {
+            "n": 7,
+            "acc": 0.8571
+          },
+          "S": {
+            "n": 5,
+            "acc": 0.5
+          },
+          "T": {
+            "n": 1,
+            "acc": 1.0
+          }
+        }
+      },
+      "LOQO": {
+        "n_entries": 43,
+        "order_acc_vs_sub_mean": 0.7442,
+        "folio_boot_ci95": [
+          0.6633,
+          0.8462
+        ],
+        "order_acc_init_vs_final": 0.7326,
+        "by_hand": {
+          "1": {
+            "n": 14,
+            "acc": 0.6786
+          },
+          "2": {
+            "n": 9,
+            "acc": 0.8889
+          },
+          "3": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "4": {
+            "n": 17,
+            "acc": 0.6765
+          },
+          "5": {
+            "n": 1,
+            "acc": 1.0
+          }
+        },
+        "by_quire": {
+          "A": {
+            "n": 1,
+            "acc": 0.0
+          },
+          "C": {
+            "n": 1,
+            "acc": 1.0
+          },
+          "H": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "I": {
+            "n": 12,
+            "acc": 0.5833
+          },
+          "J": {
+            "n": 3,
+            "acc": 1.0
+          },
+          "K": {
+            "n": 2,
+            "acc": 0.75
+          },
+          "M": {
+            "n": 9,
+            "acc": 0.8889
+          },
+          "O": {
+            "n": 7,
+            "acc": 0.8571
+          },
+          "S": {
+            "n": 5,
+            "acc": 0.5
+          },
+          "T": {
+            "n": 1,
+            "acc": 1.0
+          }
+        }
+      }
+    },
+    "M_right_only": {
+      "LFO_5fold": {
+        "n_entries": 43,
+        "order_acc_vs_sub_mean": 0.593,
+        "folio_boot_ci95": [
+          0.5319,
+          0.6625
+        ],
+        "order_acc_init_vs_final": 0.5814,
+        "by_hand": {
+          "1": {
+            "n": 14,
+            "acc": 0.5357
+          },
+          "2": {
+            "n": 9,
+            "acc": 0.5
+          },
+          "3": {
+            "n": 2,
+            "acc": 0.5
+          },
+          "4": {
+            "n": 17,
+            "acc": 0.7059
+          },
+          "5": {
+            "n": 1,
+            "acc": 0.5
+          }
+        },
+        "by_quire": {
+          "A": {
+            "n": 1,
+            "acc": 0.5
+          },
+          "C": {
+            "n": 1,
+            "acc": 0.5
+          },
+          "H": {
+            "n": 2,
+            "acc": 0.5
+          },
+          "I": {
+            "n": 12,
+            "acc": 0.6667
+          },
+          "J": {
+            "n": 3,
+            "acc": 0.8333
+          },
+          "K": {
+            "n": 2,
+            "acc": 0.75
+          },
+          "M": {
+            "n": 9,
+            "acc": 0.5
+          },
+          "O": {
+            "n": 7,
+            "acc": 0.5714
+          },
+          "S": {
+            "n": 5,
+            "acc": 0.5
+          },
+          "T": {
+            "n": 1,
+            "acc": 0.5
+          }
+        }
+      },
+      "LOQO": {
+        "n_entries": 43,
+        "order_acc_vs_sub_mean": 0.593,
+        "folio_boot_ci95": [
+          0.5319,
+          0.6585
+        ],
+        "order_acc_init_vs_final": 0.5814,
+        "by_hand": {
+          "1": {
+            "n": 14,
+            "acc": 0.5357
+          },
+          "2": {
+            "n": 9,
+            "acc": 0.5
+          },
+          "3": {
+            "n": 2,
+            "acc": 0.5
+          },
+          "4": {
+            "n": 17,
+            "acc": 0.7059
+          },
+          "5": {
+            "n": 1,
+            "acc": 0.5
+          }
+        },
+        "by_quire": {
+          "A": {
+            "n": 1,
+            "acc": 0.5
+          },
+          "C": {
+            "n": 1,
+            "acc": 0.5
+          },
+          "H": {
+            "n": 2,
+            "acc": 0.5
+          },
+          "I": {
+            "n": 12,
+            "acc": 0.6667
+          },
+          "J": {
+            "n": 3,
+            "acc": 0.8333
+          },
+          "K": {
+            "n": 2,
+            "acc": 0.75
+          },
+          "M": {
+            "n": 9,
+            "acc": 0.5
+          },
+          "O": {
+            "n": 7,
+            "acc": 0.5714
+          },
+          "S": {
+            "n": 5,
+            "acc": 0.5
+          },
+          "T": {
+            "n": 1,
+            "acc": 0.5
+          }
+        }
+      }
+    },
+    "Morph_no_O_no_M": {
+      "LFO_5fold": {
+        "n_entries": 43,
+        "order_acc_vs_sub_mean": 0.5814,
+        "folio_boot_ci95": [
+          0.4615,
+          0.7273
+        ],
+        "order_acc_init_vs_final": 0.593,
+        "by_hand": {
+          "1": {
+            "n": 14,
+            "acc": 0.6429
+          },
+          "2": {
+            "n": 9,
+            "acc": 0.5
+          },
+          "3": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "4": {
+            "n": 17,
+            "acc": 0.5
+          },
+          "5": {
+            "n": 1,
+            "acc": 1.0
+          }
+        },
+        "by_quire": {
+          "A": {
+            "n": 1,
+            "acc": 0.0
+          },
+          "C": {
+            "n": 1,
+            "acc": 1.0
+          },
+          "H": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "I": {
+            "n": 12,
+            "acc": 0.5417
+          },
+          "J": {
+            "n": 3,
+            "acc": 0.3333
+          },
+          "K": {
+            "n": 2,
+            "acc": 0.5
+          },
+          "M": {
+            "n": 9,
+            "acc": 0.5
+          },
+          "O": {
+            "n": 7,
+            "acc": 0.7143
+          },
+          "S": {
+            "n": 5,
+            "acc": 0.6
+          },
+          "T": {
+            "n": 1,
+            "acc": 1.0
+          }
+        }
+      },
+      "LOQO": {
+        "n_entries": 43,
+        "order_acc_vs_sub_mean": 0.5814,
+        "folio_boot_ci95": [
+          0.4574,
+          0.7222
+        ],
+        "order_acc_init_vs_final": 0.6163,
+        "by_hand": {
+          "1": {
+            "n": 14,
+            "acc": 0.6429
+          },
+          "2": {
+            "n": 9,
+            "acc": 0.5
+          },
+          "3": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "4": {
+            "n": 17,
+            "acc": 0.5
+          },
+          "5": {
+            "n": 1,
+            "acc": 1.0
+          }
+        },
+        "by_quire": {
+          "A": {
+            "n": 1,
+            "acc": 0.0
+          },
+          "C": {
+            "n": 1,
+            "acc": 1.0
+          },
+          "H": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "I": {
+            "n": 12,
+            "acc": 0.5417
+          },
+          "J": {
+            "n": 3,
+            "acc": 0.3333
+          },
+          "K": {
+            "n": 2,
+            "acc": 0.5
+          },
+          "M": {
+            "n": 9,
+            "acc": 0.5
+          },
+          "O": {
+            "n": 7,
+            "acc": 0.5714
+          },
+          "S": {
+            "n": 5,
+            "acc": 0.8
+          },
+          "T": {
+            "n": 1,
+            "acc": 1.0
+          }
+        }
+      }
+    },
+    "Morph_no_O_no_M_plus_Len": {
+      "LFO_5fold": {
+        "n_entries": 43,
+        "order_acc_vs_sub_mean": 0.5698,
+        "folio_boot_ci95": [
+          0.4468,
+          0.7222
+        ],
+        "order_acc_init_vs_final": 0.593,
+        "by_hand": {
+          "1": {
+            "n": 14,
+            "acc": 0.6429
+          },
+          "2": {
+            "n": 9,
+            "acc": 0.5
+          },
+          "3": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "4": {
+            "n": 17,
+            "acc": 0.4706
+          },
+          "5": {
+            "n": 1,
+            "acc": 1.0
+          }
+        },
+        "by_quire": {
+          "A": {
+            "n": 1,
+            "acc": 0.0
+          },
+          "C": {
+            "n": 1,
+            "acc": 1.0
+          },
+          "H": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "I": {
+            "n": 12,
+            "acc": 0.5
+          },
+          "J": {
+            "n": 3,
+            "acc": 0.3333
+          },
+          "K": {
+            "n": 2,
+            "acc": 0.5
+          },
+          "M": {
+            "n": 9,
+            "acc": 0.5
+          },
+          "O": {
+            "n": 7,
+            "acc": 0.7143
+          },
+          "S": {
+            "n": 5,
+            "acc": 0.6
+          },
+          "T": {
+            "n": 1,
+            "acc": 1.0
+          }
+        }
+      },
+      "LOQO": {
+        "n_entries": 43,
+        "order_acc_vs_sub_mean": 0.5698,
+        "folio_boot_ci95": [
+          0.4535,
+          0.7179
+        ],
+        "order_acc_init_vs_final": 0.593,
+        "by_hand": {
+          "1": {
+            "n": 14,
+            "acc": 0.6429
+          },
+          "2": {
+            "n": 9,
+            "acc": 0.5
+          },
+          "3": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "4": {
+            "n": 17,
+            "acc": 0.4706
+          },
+          "5": {
+            "n": 1,
+            "acc": 1.0
+          }
+        },
+        "by_quire": {
+          "A": {
+            "n": 1,
+            "acc": 0.0
+          },
+          "C": {
+            "n": 1,
+            "acc": 1.0
+          },
+          "H": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "I": {
+            "n": 12,
+            "acc": 0.5
+          },
+          "J": {
+            "n": 3,
+            "acc": 0.3333
+          },
+          "K": {
+            "n": 2,
+            "acc": 0.5
+          },
+          "M": {
+            "n": 9,
+            "acc": 0.5
+          },
+          "O": {
+            "n": 7,
+            "acc": 0.7143
+          },
+          "S": {
+            "n": 5,
+            "acc": 0.6
+          },
+          "T": {
+            "n": 1,
+            "acc": 1.0
+          }
+        }
+      }
+    },
+    "O_plus_M_only": {
+      "LFO_5fold": {
+        "n_entries": 43,
+        "order_acc_vs_sub_mean": 0.7791,
+        "folio_boot_ci95": [
+          0.6863,
+          0.8684
+        ],
+        "order_acc_init_vs_final": 0.7674,
+        "by_hand": {
+          "1": {
+            "n": 14,
+            "acc": 0.6786
+          },
+          "2": {
+            "n": 9,
+            "acc": 0.8889
+          },
+          "3": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "4": {
+            "n": 17,
+            "acc": 0.7647
+          },
+          "5": {
+            "n": 1,
+            "acc": 1.0
+          }
+        },
+        "by_quire": {
+          "A": {
+            "n": 1,
+            "acc": 0.0
+          },
+          "C": {
+            "n": 1,
+            "acc": 1.0
+          },
+          "H": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "I": {
+            "n": 12,
+            "acc": 0.6667
+          },
+          "J": {
+            "n": 3,
+            "acc": 1.0
+          },
+          "K": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "M": {
+            "n": 9,
+            "acc": 0.8889
+          },
+          "O": {
+            "n": 7,
+            "acc": 0.8571
+          },
+          "S": {
+            "n": 5,
+            "acc": 0.5
+          },
+          "T": {
+            "n": 1,
+            "acc": 1.0
+          }
+        }
+      },
+      "LOQO": {
+        "n_entries": 43,
+        "order_acc_vs_sub_mean": 0.7791,
+        "folio_boot_ci95": [
+          0.6939,
+          0.869
+        ],
+        "order_acc_init_vs_final": 0.7674,
+        "by_hand": {
+          "1": {
+            "n": 14,
+            "acc": 0.6786
+          },
+          "2": {
+            "n": 9,
+            "acc": 0.8889
+          },
+          "3": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "4": {
+            "n": 17,
+            "acc": 0.7647
+          },
+          "5": {
+            "n": 1,
+            "acc": 1.0
+          }
+        },
+        "by_quire": {
+          "A": {
+            "n": 1,
+            "acc": 0.0
+          },
+          "C": {
+            "n": 1,
+            "acc": 1.0
+          },
+          "H": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "I": {
+            "n": 12,
+            "acc": 0.6667
+          },
+          "J": {
+            "n": 3,
+            "acc": 1.0
+          },
+          "K": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "M": {
+            "n": 9,
+            "acc": 0.8889
+          },
+          "O": {
+            "n": 7,
+            "acc": 0.8571
+          },
+          "S": {
+            "n": 5,
+            "acc": 0.5
+          },
+          "T": {
+            "n": 1,
+            "acc": 1.0
+          }
+        }
+      }
+    },
+    "All_plus_Len": {
+      "LFO_5fold": {
+        "n_entries": 43,
+        "order_acc_vs_sub_mean": 0.7907,
+        "folio_boot_ci95": [
+          0.6957,
+          0.9118
+        ],
+        "order_acc_init_vs_final": 0.7907,
+        "by_hand": {
+          "1": {
+            "n": 14,
+            "acc": 0.7143
+          },
+          "2": {
+            "n": 9,
+            "acc": 0.8889
+          },
+          "3": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "4": {
+            "n": 17,
+            "acc": 0.7647
+          },
+          "5": {
+            "n": 1,
+            "acc": 1.0
+          }
+        },
+        "by_quire": {
+          "A": {
+            "n": 1,
+            "acc": 0.0
+          },
+          "C": {
+            "n": 1,
+            "acc": 1.0
+          },
+          "H": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "I": {
+            "n": 12,
+            "acc": 0.6667
+          },
+          "J": {
+            "n": 3,
+            "acc": 1.0
+          },
+          "K": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "M": {
+            "n": 9,
+            "acc": 0.8889
+          },
+          "O": {
+            "n": 7,
+            "acc": 0.7143
+          },
+          "S": {
+            "n": 5,
+            "acc": 0.8
+          },
+          "T": {
+            "n": 1,
+            "acc": 1.0
+          }
+        }
+      },
+      "LOQO": {
+        "n_entries": 43,
+        "order_acc_vs_sub_mean": 0.7674,
+        "folio_boot_ci95": [
+          0.6667,
+          0.9
+        ],
+        "order_acc_init_vs_final": 0.7674,
+        "by_hand": {
+          "1": {
+            "n": 14,
+            "acc": 0.7143
+          },
+          "2": {
+            "n": 9,
+            "acc": 0.8889
+          },
+          "3": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "4": {
+            "n": 17,
+            "acc": 0.7059
+          },
+          "5": {
+            "n": 1,
+            "acc": 1.0
+          }
+        },
+        "by_quire": {
+          "A": {
+            "n": 1,
+            "acc": 0.0
+          },
+          "C": {
+            "n": 1,
+            "acc": 1.0
+          },
+          "H": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "I": {
+            "n": 12,
+            "acc": 0.5833
+          },
+          "J": {
+            "n": 3,
+            "acc": 1.0
+          },
+          "K": {
+            "n": 2,
+            "acc": 1.0
+          },
+          "M": {
+            "n": 9,
+            "acc": 0.8889
+          },
+          "O": {
+            "n": 7,
+            "acc": 0.7143
+          },
+          "S": {
+            "n": 5,
+            "acc": 0.8
+          },
+          "T": {
+            "n": 1,
+            "acc": 1.0
+          }
+        }
+      }
+    }
+  },
+  "Prose_trained_model_transferred_to_Labels_acc": 0.7442,
+  "DiD_within_entry_gradients_vs_matched_ShortProse": {
+    "n_labels": 43,
+    "n_matched_prose_lines": 173,
+    "gradients": {
+      "init_o": {
+        "label_init_pct": 62.79,
+        "label_final_pct": 25.58,
+        "label_grad_pp": 37.21,
+        "prose_init_pct": 17.34,
+        "prose_final_pct": 15.61,
+        "prose_grad_pp": 1.73,
+        "DiD_pp": 35.48,
+        "perm_p": 0.002
+      },
+      "ot": {
+        "label_init_pct": 32.56,
+        "label_final_pct": 2.33,
+        "label_grad_pp": 30.23,
+        "prose_init_pct": 5.2,
+        "prose_final_pct": 4.05,
+        "prose_grad_pp": 1.16,
+        "DiD_pp": 29.08,
+        "perm_p": 0.001
+      },
+      "ok": {
+        "label_init_pct": 16.28,
+        "label_final_pct": 4.65,
+        "label_grad_pp": 11.63,
+        "prose_init_pct": 3.47,
+        "prose_final_pct": 2.89,
+        "prose_grad_pp": 0.58,
+        "DiD_pp": 11.05,
+        "perm_p": 0.048
+      },
+      "no_chsh": {
+        "label_init_pct": 76.74,
+        "label_final_pct": 76.74,
+        "label_grad_pp": 0.0,
+        "prose_init_pct": 58.38,
+        "prose_final_pct": 71.1,
+        "prose_grad_pp": -12.72,
+        "DiD_pp": 12.72,
+        "perm_p": 0.2907
+      },
+      "end_m": {
+        "label_init_pct": 2.33,
+        "label_final_pct": 18.6,
+        "label_grad_pp": -16.28,
+        "prose_init_pct": 0.58,
+        "prose_final_pct": 8.09,
+        "prose_grad_pp": -7.51,
+        "DiD_pp": -8.76,
+        "perm_p": 0.1219
+      },
+      "end_y": {
+        "label_init_pct": 11.63,
+        "label_final_pct": 27.91,
+        "label_grad_pp": -16.28,
+        "prose_init_pct": 19.08,
+        "prose_final_pct": 38.73,
+        "prose_grad_pp": -19.65,
+        "DiD_pp": 3.37,
+        "perm_p": 0.7762
+      },
+      "end_n": {
+        "label_init_pct": 16.28,
+        "label_final_pct": 9.3,
+        "label_grad_pp": 6.98,
+        "prose_init_pct": 19.08,
+        "prose_final_pct": 15.03,
+        "prose_grad_pp": 4.05,
+        "DiD_pp": 2.93,
+        "perm_p": 0.7712
+      },
+      "end_l": {
+        "label_init_pct": 16.28,
+        "label_final_pct": 18.6,
+        "label_grad_pp": -2.33,
+        "prose_init_pct": 16.76,
+        "prose_final_pct": 7.51,
+        "prose_grad_pp": 9.25,
+        "DiD_pp": -11.57,
+        "perm_p": 0.2288
+      },
+      "end_r": {
+        "label_init_pct": 32.56,
+        "label_final_pct": 9.3,
+        "label_grad_pp": 23.26,
+        "prose_init_pct": 25.43,
+        "prose_final_pct": 18.5,
+        "prose_grad_pp": 6.94,
+        "DiD_pp": 16.32,
+        "perm_p": 0.0989
+      }
+    }
+  }
+}
