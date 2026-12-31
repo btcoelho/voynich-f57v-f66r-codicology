@@ -1,0 +1,183 @@
+{
+  "n_folios": 176,
+  "Leave_Folios_Out_5fold": {
+    "1_Full_Page": {
+      "n": 176,
+      "rho": 0.089,
+      "tau_b": 0.0723,
+      "AUC_diag_vs_prose": 0.7757,
+      "means": [
+        0.3284,
+        0.3294,
+        0.5479
+      ]
+    },
+    "2_Illustration_Mask": {
+      "n": 176,
+      "rho": 0.0392,
+      "tau_b": 0.0332,
+      "AUC_diag_vs_prose": 0.6297,
+      "means": [
+        0.3409,
+        0.3351,
+        0.4603
+      ]
+    },
+    "3_Writing_Mask": {
+      "n": 176,
+      "rho": 0.1258,
+      "tau_b": 0.1025,
+      "AUC_diag_vs_prose": 0.7486,
+      "means": [
+        0.3054,
+        0.3497,
+        0.5355
+      ]
+    },
+    "4_Illustration+Writing": {
+      "n": 176,
+      "rho": 0.094,
+      "tau_b": 0.0761,
+      "AUC_diag_vs_prose": 0.7108,
+      "means": [
+        0.2839,
+        0.2957,
+        0.4962
+      ]
+    },
+    "5_EVA_only": {
+      "n": 176,
+      "rho": 0.1801,
+      "tau_b": 0.1406,
+      "AUC_diag_vs_prose": 0.9716,
+      "means": [
+        0.2718,
+        0.3133,
+        0.7714
+      ]
+    },
+    "6_EVA+Writing_Mask": {
+      "n": 176,
+      "rho": 0.1557,
+      "tau_b": 0.1236,
+      "AUC_diag_vs_prose": 0.8635,
+      "means": [
+        0.2202,
+        0.2836,
+        0.7132
+      ]
+    },
+    "7_EVA+Illustration_Mask": {
+      "n": 176,
+      "rho": 0.1219,
+      "tau_b": 0.096,
+      "AUC_diag_vs_prose": 0.877,
+      "means": [
+        0.2471,
+        0.2578,
+        0.7108
+      ]
+    },
+    "8_EVA+Illustration+Writing": {
+      "n": 176,
+      "rho": 0.1233,
+      "tau_b": 0.0998,
+      "AUC_diag_vs_prose": 0.8473,
+      "means": [
+        0.2201,
+        0.2432,
+        0.6852
+      ]
+    }
+  },
+  "Leave_Quires_Out_6fold": {
+    "1_Full_Page": {
+      "n": 176,
+      "rho": 0.1028,
+      "tau_b": 0.0835,
+      "AUC_diag_vs_prose": 0.7284,
+      "means": [
+        0.3951,
+        0.4128,
+        0.5122
+      ]
+    },
+    "2_Illustration_Mask": {
+      "n": 176,
+      "rho": -0.0421,
+      "tau_b": -0.0322,
+      "AUC_diag_vs_prose": 0.5716,
+      "means": [
+        0.4042,
+        0.3598,
+        0.4586
+      ]
+    },
+    "3_Writing_Mask": {
+      "n": 176,
+      "rho": 0.1193,
+      "tau_b": 0.0967,
+      "AUC_diag_vs_prose": 0.7365,
+      "means": [
+        0.353,
+        0.3909,
+        0.544
+      ]
+    },
+    "4_Illustration+Writing": {
+      "n": 176,
+      "rho": 0.038,
+      "tau_b": 0.0301,
+      "AUC_diag_vs_prose": 0.6689,
+      "means": [
+        0.3569,
+        0.3446,
+        0.5034
+      ]
+    },
+    "5_EVA_only": {
+      "n": 176,
+      "rho": 0.1736,
+      "tau_b": 0.1355,
+      "AUC_diag_vs_prose": 0.977,
+      "means": [
+        0.273,
+        0.3149,
+        0.7554
+      ]
+    },
+    "6_EVA+Writing_Mask": {
+      "n": 176,
+      "rho": 0.169,
+      "tau_b": 0.1336,
+      "AUC_diag_vs_prose": 0.8595,
+      "means": [
+        0.2553,
+        0.3209,
+        0.6632
+      ]
+    },
+    "7_EVA+Illustration_Mask": {
+      "n": 176,
+      "rho": 0.0317,
+      "tau_b": 0.026,
+      "AUC_diag_vs_prose": 0.8581,
+      "means": [
+        0.2953,
+        0.2547,
+        0.6557
+      ]
+    },
+    "8_EVA+Illustration+Writing": {
+      "n": 176,
+      "rho": 0.079,
+      "tau_b": 0.0629,
+      "AUC_diag_vs_prose": 0.8257,
+      "means": [
+        0.279,
+        0.2744,
+        0.6274
+      ]
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "n_folios": 176,
+  "class_glyph_profiles": {
+    "global_class0_prose": {
+      "aspect": 1.0906,
+      "solidity": 0.4827,
+      "circularity": 0.5847,
+      "curvature": 5.1249,
+      "hole_frac": 0.4568,
+      "h_sym": 0.5551,
+      "v_sym": 0.5376,
+      "thickness": 1.2505,
+      "glyph_h": 10.1407
+    },
+    "global_class1_mixed": {
+      "aspect": 1.1087,
+      "solidity": 0.4709,
+      "circularity": 0.545,
+      "curvature": 5.3679,
+      "hole_frac": 0.5268,
+      "h_sym": 0.5454,
+      "v_sym": 0.5247,
+      "thickness": 1.2454,
+      "glyph_h": 10.6913
+    },
+    "global_class2_diag": {
+      "aspect": 1.0904,
+      "solidity": 0.4277,
+      "circularity": 0.5901,
+      "curvature": 5.1303,
+      "hole_frac": 0.391,
+      "h_sym": 0.4695,
+      "v_sym": 0.4677,
+      "thickness": 1.2304,
+      "glyph_h": 10.66
+    },
+    "H4_class1_mixed": null,
+    "H4_class2_diag": {
+      "aspect": 1.0713,
+      "solidity": 0.4294,
+      "circularity": 0.5994,
+      "curvature": 5.1128,
+      "hole_frac": 0.4125,
+      "h_sym": 0.4693,
+      "v_sym": 0.4678,
+      "thickness": 1.2402,
+      "glyph_h": 10.7925
+    },
+    "H2_class0_prose": {
+      "aspect": 1.0551,
+      "solidity": 0.4927,
+      "circularity": 0.6069,
+      "curvature": 4.9375,
+      "hole_frac": 0.4565,
+      "h_sym": 0.553,
+      "v_sym": 0.5413,
+      "thickness": 1.2384,
+      "glyph_h": 9.635
+    },
+    "H2_class1_mixed": {
+      "aspect": 1.1648,
+      "solidity": 0.4675,
+      "circularity": 0.502,
+      "curvature": 5.6252,
+      "hole_frac": 0.6126,
+      "h_sym": 0.5497,
+      "v_sym": 0.5155,
+      "thickness": 1.2403,
+      "glyph_h": 10.88
+    },
+    "H2_class2_diag": null
+  },
+  "Leave_Folios_Out": {
+    "A_Shape_Intrinsic_Only": {
+      "n": 176,
+      "rho": 0.0886,
+      "AUC": 0.8027
+    },
+    "B_Calligraphy_Thickness_Size": {
+      "n": 176,
+      "rho": 0.0699,
+      "AUC": 0.5797
+    },
+    "C_Spatial_Density_Only": {
+      "n": 176,
+      "rho": 0.0963,
+      "AUC": 0.7527
+    },
+    "AB_Shape_Plus_Calligraphy": {
+      "n": 176,
+      "rho": 0.0634,
+      "AUC": 0.8014
+    },
+    "ABC_All_Glyph_Visual": {
+      "n": 176,
+      "rho": 0.0893,
+      "AUC": 0.7946
+    }
+  },
+  "Leave_Quires_Out": {
+    "A_Shape_Intrinsic_Only": {
+      "n": 176,
+      "rho": 0.1333,
+      "AUC": 0.7905
+    },
+    "B_Calligraphy_Thickness_Size": {
+      "n": 176,
+      "rho": 0.1367,
+      "AUC": 0.4554
+    },
+    "C_Spatial_Density_Only": {
+      "n": 176,
+      "rho": 0.1428,
+      "AUC": 0.6986
+    },
+    "AB_Shape_Plus_Calligraphy": {
+      "n": 176,
+      "rho": 0.1595,
+      "AUC": 0.7811
+    },
+    "ABC_All_Glyph_Visual": {
+      "n": 176,
+      "rho": 0.1721,
+      "AUC": 0.7811
+    }
+  },
+  "Leave_Hand_4_Out": {
+    "A_Shape_Intrinsic_Only": {
+      "n": 4,
+      "rho": -0.4,
+      "AUC": null,
+      "mean_c0": null,
+      "mean_c2": 0.6237
+    },
+    "B_Calligraphy_Thickness_Size": {
+      "n": 4,
+      "rho": -0.4,
+      "AUC": null,
+      "mean_c0": null,
+      "mean_c2": 0.3785
+    },
+    "C_Spatial_Density_Only": {
+      "n": 4,
+      "rho": -1.0,
+      "AUC": null,
+      "mean_c0": null,
+      "mean_c2": 0.4244
+    },
+    "AB_Shape_Plus_Calligraphy": {
+      "n": 4,
+      "rho": -0.4,
+      "AUC": null,
+      "mean_c0": null,
+      "mean_c2": 0.5945
+    },
+    "ABC_All_Glyph_Visual": {
+      "n": 4,
+      "rho": -0.4,
+      "AUC": null,
+      "mean_c0": null,
+      "mean_c2": 0.5696
+    }
+  },
+  "Leave_Hand_1_Out": {
+    "A_Shape_Intrinsic_Only": {
+      "n": 98,
+      "rho": 0.2177,
+      "AUC": 0.9432,
+      "mean_c0": 0.3791,
+      "mean_c2": 0.732
+    },
+    "B_Calligraphy_Thickness_Size": {
+      "n": 98,
+      "rho": 0.0566,
+      "AUC": 0.3864,
+      "mean_c0": 0.407,
+      "mean_c2": 0.3184
+    },
+    "C_Spatial_Density_Only": {
+      "n": 98,
+      "rho": -0.0461,
+      "AUC": 0.6023,
+      "mean_c0": 0.4582,
+      "mean_c2": 0.4037
+    },
+    "AB_Shape_Plus_Calligraphy": {
+      "n": 98,
+      "rho": 0.2028,
+      "AUC": 0.8409,
+      "mean_c0": 0.3339,
+      "mean_c2": 0.6327
+    },
+    "ABC_All_Glyph_Visual": {
+      "n": 98,
+      "rho": 0.1709,
+      "AUC": 0.7159,
+      "mean_c0": 0.3473,
+      "mean_c2": 0.5799
+    }
+  }
+}

@@ -131,6 +131,11 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
    - **Dependence structure control (`GroupKFold`):** Performance holds when excluding entire bifolia (`52` groups: $\rho = 0.6761$, `AUC = 0.9588`) and entire quires (`18` groups: $\rho = 0.6616$, $C = 0.9229$, `AUC = 0.9564`).
    - **Whole-folio audit (`N = 224`):** Class counts `{0: 162, 1: 40, 2: 22, 3: 0}`; 4-class exact accuracy `70.98%`, **within-1 class accuracy `100.00%`** (`0/162` pure-prose folios confused with diagrams; `0/22` diagram folios confused with pure prose).
    - **Image-based glyph extraction (0% EVA, `176` Beinecke high-res folio scans) ([`scripts/exp_mod3d_visual_image_audit.py`](scripts/exp_mod3d_visual_image_audit.py), [`results/mod3d_visual_image_results.json`](results/mod3d_visual_image_results.json)):** Script-scale connected ink components (`5–38 × 3–60 px`, shape-only without ink density) separate diagram folios from pure-prose folios at **`AUC = 0.7770`** (`Leave-Folios-Out`) and **`AUC = 0.7378`** (`Leave-Quires-Out`), though raw-pixel components without prior text-box segmentation do not recover the fine ordinal correlation ($\rho = 0.0794–0.1078$; $\rho$ vs. EVA $= 0.0515–0.0685$).
+9. **Module 3E — Visual Segmentation Audit (`Full_Page` vs. `Illustration_Mask` vs. `Writing_Mask` vs. `EVA`) ([`scripts/exp_mod3e_visual_segmentation_audit.py`](scripts/exp_mod3e_visual_segmentation_audit.py), [`results/mod3e_visual_segmentation.json`](results/mod3e_visual_segmentation.json)):**
+   - Using purely geometric/chromatic masks (0% EVA), **`Writing_Mask`** (text bands outside pigment/large drawing lines) outperforms `Illustration_Mask` and `Full_Page` in ordinal correlation ($\rho = +0.1258$, `AUC = 0.7486` LFO; $\rho = +0.1193$, **`AUC = 0.7365`** `Leave-Quires-Out`) and is the only pure-pixel representation that orders all 3 classes monotonically (`0.3054 < 0.3497 < 0.5355`). `Illustration_Mask` collapses in `Leave-Quires-Out` ($\rho = -0.0421$, `AUC = 0.5716`). Neither adds gain over `EVA_only` (`AUC = 0.9770`).
+10. **Module 3F — Glyph-Level Visual Audit: Intrinsic Shape vs. Calligraphy vs. Spatial Density ([`scripts/exp_mod3f_glyph_level_visual_audit.py`](scripts/exp_mod3f_glyph_level_visual_audit.py), [`results/mod3f_glyph_visual_audit.json`](results/mod3f_glyph_visual_audit.json)):**
+   - **Intrinsic glyph shape (`A`) dominates** (solidity, H/V symmetry, circularity, curvature, enclosed loops — 0% size, thickness, or density): **`AUC = 0.8027`** (`Leave-Folios-Out`) and **`AUC = 0.7905`** (`Leave-Quires-Out`), outperforming spatial density (`C`: `0.7527` / `0.6986`), while **calligraphy/stroke thickness (`B`) is near chance** (`AUC = 0.5797` / `0.4554`; stroke thickness is constant `1.25` vs. `1.23`).
+   - Diagram glyphs show lower solidity (`0.4277` vs. `0.4827`) and lower H/V symmetry (`0.4695 / 0.4677` vs. `0.5551 / 0.5376`), and within **Hand 2** alone, moving from prose to mixed pages lowers solidity (`0.4927 → 0.4675`) and circularity (`0.6069 → 0.5020`).
 
 ---
 
@@ -168,6 +173,8 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_mod3c_proper_ordinal_and_folio_boot.py
    python3 scripts/exp_mod3d_final_audit.py
    python3 scripts/exp_mod3d_visual_image_audit.py
+   python3 scripts/exp_mod3e_visual_segmentation_audit.py
+   python3 scripts/exp_mod3f_glyph_level_visual_audit.py
    ```
 
 ## Author & Acknowledgments
