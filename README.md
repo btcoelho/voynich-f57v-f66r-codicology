@@ -96,7 +96,27 @@ To avoid confirmation bias, we tested three competing explanations for `f57v ↔
 
 ---
 
-## 4. Reproducing the Analysis
+## 4. Comparative Structural Catalog & Graphic Grammar (Modules 1–3)
+To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, `18` quires, `52` bifolia), we built a codex-wide structural catalog and tested out-of-distribution generalization of the `P–R–C–L` graphic grammar:
+
+1. **Module 1 — Bifolia & Marginal Columns ([`scripts/build_codex_structural_catalog.py`](scripts/build_codex_structural_catalog.py), [`results/codex_structural_catalog.json`](results/codex_structural_catalog.json)):**
+   - Layouts: `166` `Text+Drawing/Labels`, `30` `Pure Prose`, `18` `Diagram/Rings`, `10` `Diagram/Rings+Text`, `2` `Labels Only`.
+   - Only **`2`** multi-hand bifolia exist codex-wide (`Q=H, B=1`: `f57/f66` Hands `1,5`, sections `C,H,T`; `Q=T, B=2`: `f104/f115` Hands `3,@`, section `S`).
+   - Only **`7`** folios have `L0 ≥ 4` marginal columns (`f66r`, `f49v`, `f76r`, `f67r2`, `f69r`, `f75v`, `f57v`).
+2. **Module 2 — Diagram Catalog (`28` diagram folios, `38` `C*/R*` loci) ([`scripts/build_diagram_catalog.py`](scripts/build_diagram_catalog.py), [`results/diagram_catalog.json`](results/diagram_catalog.json)):**
+   - **`f57v` (`Cc`, `n=187`) is structurally unique**: the sole short-token/isolated-glyph ring (`mean_len = 2.35`, `57.2%` single-char, `maxAC = 0.2727` at `lag = 17`). All other `37` loci have `mean_len = 4.23–5.40` and `maxAC ≤ 0.0625` for `n ≥ 48`.
+   - Geometry vs. writing gradient across the codex: `Prose (P)` → `Radial (R)` → `Circular (C)` → `Labels (L)` shows `q-` dropping (`15.5% → 4.9% → 2.0% → 1.6%`), `no_chsh` rising (`59.7% → 65.7% → 68.4% → 77.6%`), and `-ary/-aly/-oly` rising (`1.2% → 4.6% → 3.3% → 8.2%`).
+3. **Module 2B — Four Controls on Geometry vs. Writing ([`scripts/exp_mod2b_geometry_controls.py`](scripts/exp_mod2b_geometry_controls.py), [`results/mod2b_geometry_controls.json`](results/mod2b_geometry_controls.json)):**
+   - **Hand 4 alone:** `q-` drops `9×` (`6.39% → 4.93% → 1.61% → 0.71%`).
+   - **Equal sample size (`N = 300`, `1,000` draws) & Frequency tiers (`unique types` + `freq ≤ 2`):** all morphological differences persist (`q-`, `-ary/-aly/-oly`, `no_chsh`).
+   - **5-fold CV token classification (no geometry metadata):** **`63.73%`** binary (`P` vs. `DIAG`, chance `50%`) and **`36.07%`** 4-way (`P/R/C/L`, chance `25%`).
+4. **Module 3 — Out-of-Distribution Generalization ([`scripts/exp_mod3_grammar_generalization.py`](scripts/exp_mod3_grammar_generalization.py), [`results/mod3_generalization.json`](results/mod3_generalization.json)):**
+   - **Leave-Folios-Out (5-fold by folio):** **`93.70%`** locus-level `P` vs. `L` accuracy (`n = 270`), ordering unseen loci monotonically: `P (-0.7252) < C (+0.0459) < R (+0.2106) < L (+0.5177)`.
+   - **Leave-One-Hand-Out & Leave-One-Family-Out:** Generalizes when excluding **Hand 4** (`P -0.3571 < C +0.0436 < R +0.2381 < L +0.7102`), **Hand 2**, or entire diagram families (`Z`, `A`, `C`). Excluding **Hand 1** places `f57v.Cc` at `+1.7847` (extreme `L`-pole outlier).
+
+---
+
+## 5. Reproducing the Analysis
 All precomputed JSON outputs are stored in [`results/`](results/). To re-run the Python scripts from scratch:
 1. Download the official Zandbergen–Landini transliteration (`ZL3b-n.txt`) from [voynich.nu](https://www.voynich.nu/transcr.html) and place it in `scripts/` alongside copies of `results/reference_rings.json`, `results/f57v_all_rings.json`, and `results/stolfi_f57v_R2.txt`.
 2. Run any script with Python 3.10+ (standard library only, no external dependencies):
@@ -121,6 +141,10 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp7_scribe_vs_source.py
    python3 scripts/exp8_functional_hypotheses.py
    python3 scripts/exp9_cross_correspondence_test.py
+   python3 scripts/build_codex_structural_catalog.py
+   python3 scripts/build_diagram_catalog.py
+   python3 scripts/exp_mod2b_geometry_controls.py
+   python3 scripts/exp_mod3_grammar_generalization.py
    ```
 
 ## Author & Acknowledgments

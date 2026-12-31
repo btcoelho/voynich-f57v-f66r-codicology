@@ -94,6 +94,25 @@ Para evitar viés de confirmação, testámos três explicações concorrentes p
 
 ---
 
-## 4. Autoria e Créditos
+## 4. Catálogo Comparativo de Estruturas e Gramática Gráfica (Módulos 1–3)
+Para enquadrar `f57v` e `f66r` no códice completo (`226` fólios, `18` cadernos, `52` bifólios), construímos um catálogo estrutural global e testámos a generalização da gramática `P–R–C–L`:
+
+1. **Módulo 1 — Bifólios e Colunas Marginais ([`scripts/build_codex_structural_catalog.py`](scripts/build_codex_structural_catalog.py), [`results/codex_structural_catalog.json`](results/codex_structural_catalog.json)):**
+   - *Layouts*: `166` `Texto+Desenho/Rótulos`, `30` `Prosa Pura`, `18` `Diagrama/Anéis`, `10` `Diagrama/Anéis+Texto`, `2` `Rótulos sem Prosa`.
+   - Apenas **`2`** bifólios multi-mão (`Q=H, B=1`: `f57/f66` Mãos `1,5`, secções `C,H,T`; `Q=T, B=2`: `f104/f115` Mãos `3,@`, secção `S`) e **`7`** fólios com `L0 ≥ 4` (`f66r`, `f49v`, `f76r`, `f67r2`, `f69r`, `f75v`, `f57v`).
+2. **Módulo 2 — Catálogo de Diagramas (`28` fólios, `38` *loci* `C*/R*`) ([`scripts/build_diagram_catalog.py`](scripts/build_diagram_catalog.py), [`results/diagram_catalog.json`](results/diagram_catalog.json)):**
+   - **`f57v` (`Cc`, `n=187`) é estruturalmente único**: único anel de tokens curtos/glifos isolados (`mean_len = 2.35`, `57.2%` carater isolado, `maxAC = 0.2727` em `lag = 17`). Todos os outros `37` *loci* têm `mean_len = 4.23–5.40` e `maxAC ≤ 0.0625` para `n ≥ 48`.
+   - Gradiente `Prosa (P) → Raios (R) → Anéis (C) → Rótulos (L)`: `q-` cai (`15.5% → 4.9% → 2.0% → 1.6%`), sem `ch/sh` sobe (`59.7% → 65.7% → 68.4% → 77.6%`) e `-ary/-aly/-oly` sobe (`1.2% → 4.6% → 3.3% → 8.2%`).
+3. **Módulo 2B — Quatro Controlos sobre Geometria vs. Escrita ([`scripts/exp_mod2b_geometry_controls.py`](scripts/exp_mod2b_geometry_controls.py), [`results/mod2b_geometry_controls.json`](results/mod2b_geometry_controls.json)):**
+   - **Só Mão 4:** `q-` cai `9×` (`6.39% → 4.93% → 1.61% → 0.71%`).
+   - **Amostras de igual dimensão (`N = 300`, `1 000` iterações) e controlo por frequência (`tipos únicos` + `freq ≤ 2`):** o gradiente persiste integralmente.
+   - **Predição cruzada (*5-fold CV*):** **`63.73%`** binário (`P` vs. `DIAG`, acaso `50%`) e **`36.07%`** em 4 classes (`P/R/C/L`, acaso `25%`).
+4. **Módulo 3 — Generalização Fora da Amostra ([`scripts/exp_mod3_grammar_generalization.py`](scripts/exp_mod3_grammar_generalization.py), [`results/mod3_generalization.json`](results/mod3_generalization.json)):**
+   - ***Leave-Folios-Out* (`5-fold` por fólio):** **`93.70%`** de exatidão por *locus* (`P` vs. `L`, `n = 270`), ordenando *loci* nunca vistos ao longo de `P (-0.7252) < C (+0.0459) < R (+0.2106) < L (+0.5177)`.
+   - ***Leave-One-Hand-Out* e *Leave-One-Family-Out*:** generaliza ao excluir a **Mão 4** (`P -0.3571 < C +0.0436 < R +0.2381 < L +0.7102`), a **Mão 2**, ou famílias inteiras (`Z`, `A`, `C`). Ao excluir a **Mão 1**, `f57v.Cc` dispara para `+1.7847` (extremo do polo `L`).
+
+---
+
+## 5. Autoria e Créditos
 - **Autor:** Bruno Telmo Figueiredo Coelho ([@btcoelho](https://github.com/btcoelho))
 - **Assistência Técnica e de Investigação (IA):** Antigravity (Google DeepMind) — desenvolvimento dos scripts estatísticos, controlos de permutação de Monte Carlo, levantamento comparativo e redação técnica.
