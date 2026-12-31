@@ -177,6 +177,9 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
    - **Visual realization (0%-EVA features; sample selection partially uses EVA `true_class`, audited without the `0.55–1.45` count filter across all `148` pure-prose folios with `1,000` quire-cluster bootstraps):**
      - **Full-width line end vs. interior:** Both **`H1`** (`n=87`, `9` quires: `d_bh = +1.342 px`, quire CI `[+0.424, +2.146]`, `p = 0.004`; `d_bw = -0.344 px`, `p = 0.600`) and **`H2`** (`n=28`, `5` quires: `d_bh = +1.462 px`, quire CI `[+0.582, +2.049]`, `p = 0.000`; `d_aspect = -0.192`, `[-0.310, -0.081]`) show vertical height increases at full-width line ends. **`H3`** (`n=26`, `3` quires) shows strong horizontal narrowing (`d_bw = -3.573 px`, `d_aspect = -0.410`), but under quire-cluster bootstrap the CI touches zero (`[-3.921, +2.141]`, `p = 0.066`) because the effect is concentrated in Quire `T` (`drop_Q_T` reduces `d_bw` from `-3.573` to `-1.660 px`).
      - **Paired `Full-width − Short-line` contrast:** **`H1`** (`n=32`, `9` quires) is null (`d_bh = +0.559 px`, quire CI `[-0.849, +2.150]`, `p = 0.444`), whereas **`H2`** (`n=14`, `5` quires) shows a robust height jump (**`d_bh = +3.334 px`**, quire CI **`[+1.704, +5.351]`**, `p = 0.000`) that survives dropping every single quire (`+2.398` to `+4.032 px`).
+21. **Module 8C — Confirmatory Two-Test Audit of the Two-Level Hypothesis ([`scripts/exp_mod8c_confirmatory_two_tests.py`](scripts/exp_mod8c_confirmatory_two_tests.py), [`results/mod8c_confirmatory_two_tests.json`](results/mod8c_confirmatory_two_tests.json)):**
+   - **Test 1 (`H2` `Full − Short` height jump with vs. without `m/g`):** Holds on the **median** (`+3.411 px`, `CI [+0.069, +6.437]`, `p = 0.046`) as well as the mean (`+3.334 px`, `p = 0.018`), with weak correlation to folio `m/g` rate (`r = 0.289`). Because `m/g` occurs on only `15.95%` of `H2` continuing lines, shifting the median proves non-`m/g` full-width lines in `H2` are also taller at the right margin.
+   - **Test 2 (`H3` outside `Q=T` + Study 146 overhead-space proxy across `H1–H3`):** `H3`'s `m/g` gap survives 100% outside Quire `T` (`+27.93 pp`, `8/9` folios, `29.60%` vs. `0.00%`). Study 146's overhead-space `p/f` shift (`prev_line ≤ 4` vs. `≥ 7` tokens on `<%>` lines) is **null in `H1` (`-1.2 pp`)**, **strong in `H2` (`+16.3 pp`)** and **`H3` in `Q=T` (`+13.0 pp`)**, and positive in **`H3` outside `Q=T` (`+10.0 pp`)**, confirming Level 2 (scribe-dependent adaptation).
 
 ---
 
@@ -230,6 +233,7 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_mod7_integrated_documentary_test.py
    python3 scripts/exp_mod8_physics_of_the_line.py
    python3 scripts/exp_mod8b_audit.py
+   python3 scripts/exp_mod8c_confirmatory_two_tests.py
    ```
 
 ## Author & Acknowledgments

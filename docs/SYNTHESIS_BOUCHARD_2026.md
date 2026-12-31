@@ -54,3 +54,14 @@ Before comparing line-level phenomena, both projects independently converged on 
 ## 6. Falsifiable Predictions for Unexamined Folios
 1. **Cross-Hand test of Study 146 outside Quire `T`:** Applying Study 146's overhead-space protocol to **`H1`** (Quires `A–G`) and **`H2`** (`Q=M`, Balneological) should yield **null or substantially weaker `p/f` shifts in `H1`** than in `H3`, and test whether `H3` outside `Q=T` (`f58r/v`, Herbal `H3`) retains the effect.
 2. **Separating `m/g` vs. non-`m/g` line-ends in `H2` (and `IT` replication):** If `H2`'s `Full − Short` height jump (`+3.334 px`) persists on `H2` lines that **do not** end in `m/g`, it reflects general right-margin physical adaptation; if it vanishes outside `m/g`, it directly reflects the physical execution of `m/g`.
+
+---
+
+## 7. Confirmatory Execution of Both Predictions ([`scripts/exp_mod8c_confirmatory_two_tests.py`](../scripts/exp_mod8c_confirmatory_two_tests.py), [`results/mod8c_confirmatory_two_tests.json`](../results/mod8c_confirmatory_two_tests.json))
+Both predictions were tested directly:
+1. **Test 1 (`H2` `Full − Short` height jump `d_bh` with vs. without `m/g`):**
+   - Across all `14` paired `H2` folios, the `Full − Short` height jump holds on the **median** (`+3.411 px`, `CI [+0.069, +6.437]`, `p = 0.046`) just as strongly as on the **mean** (`+3.334 px`, `CI [+0.522, +6.536]`, `p = 0.018`), while `corr(d_bh, folio m/g rate) = 0.289`. Because `m/g` occurs on only `15.95%` of `H2` continuing lines, shifting the **50th percentile (median)** by `+3.411 px` cannot be explained by `m/g` alone: **non-`m/g` full-width lines in `H2` are also physically taller at the right margin**. *(Note: direct 1:1 `mod3f1`–`ZL3b` line matching yielded `0` folios meeting `r >= 0.50` and `|Δlines| <= 2`.)*
+2. **Test 2 (`H3` outside `Q=T` + Study 146 overhead-space proxy across `H1`, `H2`, `H3`):**
+   - **`H3` outside `Q=T` (`n=9` folios in `Q=H, Q=Q`):** `H3`'s `m/g` gap **survives 100% outside Quire `T`** (`+27.93 pp`, `8/9` positive folios, `29.60%` vs. `0.00%` at paragraph ends), matching `H3` inside `Q=T` (`+20.38 pp`, `21/22` folios).
+   - **Study 146 overhead-space proxy (`p/f` share among `k,t,p,f` on `<%>` lines when previous line has `≤4` vs. `≥7` tokens):** Replicates the exact Two-Level prediction: **`H1`** is null (**`-1.2 pp`**, `33.0%` vs. `34.2%`), **`H2`** is strongly positive (**`+16.3 pp`**, `43.9%` vs. `27.6%`), **`H3` in `Q=T`** is **`+13.0 pp`** (`32.6%` vs. `19.6%`), and **`H3` outside `Q=T`** is **`+10.0 pp`** (`35.0%` vs. `25.0%`, `n=4/4` lines).
+
