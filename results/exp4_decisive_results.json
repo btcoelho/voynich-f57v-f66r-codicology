@@ -1,0 +1,649 @@
+{
+  "groups": {
+    "Group_A_target": [
+      {
+        "folio": "f66r",
+        "H": "5",
+        "I": "T",
+        "Q_B": "H_B1",
+        "is_multi_hand_bif": true,
+        "P1_inventory": {
+          "E1_sign_col": true,
+          "E2_word_col": true,
+          "E3_cross_hand_bridge": true,
+          "E4_extra_draw_Lx": true
+        },
+        "P1_count": 4,
+        "P2_counts": {
+          "L0_singles": 31,
+          "L0_words": 18,
+          "P_lines": 32,
+          "Lx_lines": 1
+        },
+        "P3_spatial_ratios": {
+          "singles_per_P_line": 0.969,
+          "L0_words_per_single": 0.581
+        },
+        "P4_integration": {
+          "e3_inside_L0": true,
+          "spatial_1to1_and_1to2": true
+        }
+      }
+    ],
+    "Group_B_marginal_controls": [
+      {
+        "folio": "f49v",
+        "H": "1",
+        "I": "H",
+        "Q_B": "G_B1",
+        "is_multi_hand_bif": false,
+        "P1_inventory": {
+          "E1_sign_col": true,
+          "E2_word_col": false,
+          "E3_cross_hand_bridge": false,
+          "E4_extra_draw_Lx": true
+        },
+        "P1_count": 2,
+        "P2_counts": {
+          "L0_singles": 26,
+          "L0_words": 0,
+          "P_lines": 26,
+          "Lx_lines": 0
+        },
+        "P3_spatial_ratios": {
+          "singles_per_P_line": 1.0,
+          "L0_words_per_single": null
+        },
+        "P4_integration": {
+          "e3_inside_L0": false,
+          "spatial_1to1_and_1to2": false
+        }
+      },
+      {
+        "folio": "f76r",
+        "H": "2",
+        "I": "T",
+        "Q_B": "M_B2",
+        "is_multi_hand_bif": false,
+        "P1_inventory": {
+          "E1_sign_col": true,
+          "E2_word_col": false,
+          "E3_cross_hand_bridge": false,
+          "E4_extra_draw_Lx": true
+        },
+        "P1_count": 2,
+        "P2_counts": {
+          "L0_singles": 9,
+          "L0_words": 0,
+          "P_lines": 47,
+          "Lx_lines": 0
+        },
+        "P3_spatial_ratios": {
+          "singles_per_P_line": 0.191,
+          "L0_words_per_single": null
+        },
+        "P4_integration": {
+          "e3_inside_L0": false,
+          "spatial_1to1_and_1to2": false
+        }
+      }
+    ],
+    "Group_C_other_I_equals_T": [
+      {
+        "folio": "f116v",
+        "H": "3",
+        "I": "T",
+        "Q_B": "T_B1",
+        "is_multi_hand_bif": false,
+        "P1_inventory": {
+          "E1_sign_col": false,
+          "E2_word_col": false,
+          "E3_cross_hand_bridge": false,
+          "E4_extra_draw_Lx": true
+        },
+        "P1_count": 1,
+        "P2_counts": {
+          "L0_singles": 0,
+          "L0_words": 0,
+          "P_lines": 0,
+          "Lx_lines": 1
+        },
+        "P3_spatial_ratios": {
+          "singles_per_P_line": null,
+          "L0_words_per_single": null
+        },
+        "P4_integration": {
+          "e3_inside_L0": false,
+          "spatial_1to1_and_1to2": false
+        }
+      },
+      {
+        "folio": "f1r",
+        "H": "1",
+        "I": "T",
+        "Q_B": "A_B1",
+        "is_multi_hand_bif": false,
+        "P1_inventory": {
+          "E1_sign_col": false,
+          "E2_word_col": false,
+          "E3_cross_hand_bridge": false,
+          "E4_extra_draw_Lx": true
+        },
+        "P1_count": 1,
+        "P2_counts": {
+          "L0_singles": 0,
+          "L0_words": 0,
+          "P_lines": 28,
+          "Lx_lines": 0
+        },
+        "P3_spatial_ratios": {
+          "singles_per_P_line": null,
+          "L0_words_per_single": null
+        },
+        "P4_integration": {
+          "e3_inside_L0": false,
+          "spatial_1to1_and_1to2": false
+        }
+      },
+      {
+        "folio": "f85r1",
+        "H": "2",
+        "I": "T",
+        "Q_B": "N_B1",
+        "is_multi_hand_bif": true,
+        "P1_inventory": {
+          "E1_sign_col": false,
+          "E2_word_col": false,
+          "E3_cross_hand_bridge": false,
+          "E4_extra_draw_Lx": false
+        },
+        "P1_count": 0,
+        "P2_counts": {
+          "L0_singles": 0,
+          "L0_words": 0,
+          "P_lines": 35,
+          "Lx_lines": 0
+        },
+        "P3_spatial_ratios": {
+          "singles_per_P_line": null,
+          "L0_words_per_single": null
+        },
+        "P4_integration": {
+          "e3_inside_L0": false,
+          "spatial_1to1_and_1to2": false
+        }
+      },
+      {
+        "folio": "f86v5",
+        "H": "2",
+        "I": "T",
+        "Q_B": "N_B1",
+        "is_multi_hand_bif": true,
+        "P1_inventory": {
+          "E1_sign_col": false,
+          "E2_word_col": false,
+          "E3_cross_hand_bridge": false,
+          "E4_extra_draw_Lx": false
+        },
+        "P1_count": 0,
+        "P2_counts": {
+          "L0_singles": 0,
+          "L0_words": 0,
+          "P_lines": 39,
+          "Lx_lines": 0
+        },
+        "P3_spatial_ratios": {
+          "singles_per_P_line": null,
+          "L0_words_per_single": null
+        },
+        "P4_integration": {
+          "e3_inside_L0": false,
+          "spatial_1to1_and_1to2": false
+        }
+      },
+      {
+        "folio": "f86v6",
+        "H": "2",
+        "I": "T",
+        "Q_B": "N_B1",
+        "is_multi_hand_bif": true,
+        "P1_inventory": {
+          "E1_sign_col": false,
+          "E2_word_col": false,
+          "E3_cross_hand_bridge": false,
+          "E4_extra_draw_Lx": false
+        },
+        "P1_count": 0,
+        "P2_counts": {
+          "L0_singles": 0,
+          "L0_words": 0,
+          "P_lines": 45,
+          "Lx_lines": 0
+        },
+        "P3_spatial_ratios": {
+          "singles_per_P_line": null,
+          "L0_words_per_single": null
+        },
+        "P4_integration": {
+          "e3_inside_L0": false,
+          "spatial_1to1_and_1to2": false
+        }
+      }
+    ],
+    "Group_D_diagram_or_multihand": {
+      "n_folios": 33,
+      "folios_with_any_E": [
+        {
+          "folio": "f57v",
+          "H": "1",
+          "I": "C",
+          "Q_B": "H_B1",
+          "is_multi_hand_bif": true,
+          "P1_inventory": {
+            "E1_sign_col": false,
+            "E2_word_col": false,
+            "E3_cross_hand_bridge": true,
+            "E4_extra_draw_Lx": false
+          },
+          "P1_count": 1,
+          "P2_counts": {
+            "L0_singles": 0,
+            "L0_words": 5,
+            "P_lines": 0,
+            "Lx_lines": 0
+          },
+          "P3_spatial_ratios": {
+            "singles_per_P_line": null,
+            "L0_words_per_single": null
+          },
+          "P4_integration": {
+            "e3_inside_L0": false,
+            "spatial_1to1_and_1to2": false
+          }
+        },
+        {
+          "folio": "f70v1",
+          "H": "4",
+          "I": "Z",
+          "Q_B": "J_B1",
+          "is_multi_hand_bif": false,
+          "P1_inventory": {
+            "E1_sign_col": false,
+            "E2_word_col": false,
+            "E3_cross_hand_bridge": false,
+            "E4_extra_draw_Lx": true
+          },
+          "P1_count": 1,
+          "P2_counts": {
+            "L0_singles": 0,
+            "L0_words": 0,
+            "P_lines": 0,
+            "Lx_lines": 0
+          },
+          "P3_spatial_ratios": {
+            "singles_per_P_line": null,
+            "L0_words_per_single": null
+          },
+          "P4_integration": {
+            "e3_inside_L0": false,
+            "spatial_1to1_and_1to2": false
+          }
+        },
+        {
+          "folio": "f70v2",
+          "H": "4",
+          "I": "Z",
+          "Q_B": "J_B1",
+          "is_multi_hand_bif": false,
+          "P1_inventory": {
+            "E1_sign_col": false,
+            "E2_word_col": false,
+            "E3_cross_hand_bridge": false,
+            "E4_extra_draw_Lx": true
+          },
+          "P1_count": 1,
+          "P2_counts": {
+            "L0_singles": 0,
+            "L0_words": 0,
+            "P_lines": 0,
+            "Lx_lines": 0
+          },
+          "P3_spatial_ratios": {
+            "singles_per_P_line": null,
+            "L0_words_per_single": null
+          },
+          "P4_integration": {
+            "e3_inside_L0": false,
+            "spatial_1to1_and_1to2": false
+          }
+        },
+        {
+          "folio": "f71r",
+          "H": "4",
+          "I": "Z",
+          "Q_B": "K_B1",
+          "is_multi_hand_bif": false,
+          "P1_inventory": {
+            "E1_sign_col": false,
+            "E2_word_col": false,
+            "E3_cross_hand_bridge": false,
+            "E4_extra_draw_Lx": true
+          },
+          "P1_count": 1,
+          "P2_counts": {
+            "L0_singles": 0,
+            "L0_words": 0,
+            "P_lines": 0,
+            "Lx_lines": 0
+          },
+          "P3_spatial_ratios": {
+            "singles_per_P_line": null,
+            "L0_words_per_single": null
+          },
+          "P4_integration": {
+            "e3_inside_L0": false,
+            "spatial_1to1_and_1to2": false
+          }
+        },
+        {
+          "folio": "f71v",
+          "H": "4",
+          "I": "Z",
+          "Q_B": "K_B1",
+          "is_multi_hand_bif": false,
+          "P1_inventory": {
+            "E1_sign_col": false,
+            "E2_word_col": false,
+            "E3_cross_hand_bridge": false,
+            "E4_extra_draw_Lx": true
+          },
+          "P1_count": 1,
+          "P2_counts": {
+            "L0_singles": 0,
+            "L0_words": 0,
+            "P_lines": 0,
+            "Lx_lines": 0
+          },
+          "P3_spatial_ratios": {
+            "singles_per_P_line": null,
+            "L0_words_per_single": null
+          },
+          "P4_integration": {
+            "e3_inside_L0": false,
+            "spatial_1to1_and_1to2": false
+          }
+        },
+        {
+          "folio": "f72r1",
+          "H": "4",
+          "I": "Z",
+          "Q_B": "K_B1",
+          "is_multi_hand_bif": false,
+          "P1_inventory": {
+            "E1_sign_col": false,
+            "E2_word_col": false,
+            "E3_cross_hand_bridge": false,
+            "E4_extra_draw_Lx": true
+          },
+          "P1_count": 1,
+          "P2_counts": {
+            "L0_singles": 0,
+            "L0_words": 0,
+            "P_lines": 0,
+            "Lx_lines": 0
+          },
+          "P3_spatial_ratios": {
+            "singles_per_P_line": null,
+            "L0_words_per_single": null
+          },
+          "P4_integration": {
+            "e3_inside_L0": false,
+            "spatial_1to1_and_1to2": false
+          }
+        },
+        {
+          "folio": "f72r2",
+          "H": "4",
+          "I": "Z",
+          "Q_B": "K_B1",
+          "is_multi_hand_bif": false,
+          "P1_inventory": {
+            "E1_sign_col": false,
+            "E2_word_col": false,
+            "E3_cross_hand_bridge": false,
+            "E4_extra_draw_Lx": true
+          },
+          "P1_count": 1,
+          "P2_counts": {
+            "L0_singles": 0,
+            "L0_words": 0,
+            "P_lines": 0,
+            "Lx_lines": 0
+          },
+          "P3_spatial_ratios": {
+            "singles_per_P_line": null,
+            "L0_words_per_single": null
+          },
+          "P4_integration": {
+            "e3_inside_L0": false,
+            "spatial_1to1_and_1to2": false
+          }
+        },
+        {
+          "folio": "f72r3",
+          "H": "4",
+          "I": "Z",
+          "Q_B": "K_B1",
+          "is_multi_hand_bif": false,
+          "P1_inventory": {
+            "E1_sign_col": false,
+            "E2_word_col": false,
+            "E3_cross_hand_bridge": false,
+            "E4_extra_draw_Lx": true
+          },
+          "P1_count": 1,
+          "P2_counts": {
+            "L0_singles": 0,
+            "L0_words": 0,
+            "P_lines": 0,
+            "Lx_lines": 0
+          },
+          "P3_spatial_ratios": {
+            "singles_per_P_line": null,
+            "L0_words_per_single": null
+          },
+          "P4_integration": {
+            "e3_inside_L0": false,
+            "spatial_1to1_and_1to2": false
+          }
+        },
+        {
+          "folio": "f72v1",
+          "H": "4",
+          "I": "Z",
+          "Q_B": "K_B1",
+          "is_multi_hand_bif": false,
+          "P1_inventory": {
+            "E1_sign_col": false,
+            "E2_word_col": false,
+            "E3_cross_hand_bridge": false,
+            "E4_extra_draw_Lx": true
+          },
+          "P1_count": 1,
+          "P2_counts": {
+            "L0_singles": 0,
+            "L0_words": 0,
+            "P_lines": 0,
+            "Lx_lines": 0
+          },
+          "P3_spatial_ratios": {
+            "singles_per_P_line": null,
+            "L0_words_per_single": null
+          },
+          "P4_integration": {
+            "e3_inside_L0": false,
+            "spatial_1to1_and_1to2": false
+          }
+        },
+        {
+          "folio": "f72v2",
+          "H": "4",
+          "I": "Z",
+          "Q_B": "K_B1",
+          "is_multi_hand_bif": false,
+          "P1_inventory": {
+            "E1_sign_col": false,
+            "E2_word_col": false,
+            "E3_cross_hand_bridge": false,
+            "E4_extra_draw_Lx": true
+          },
+          "P1_count": 1,
+          "P2_counts": {
+            "L0_singles": 0,
+            "L0_words": 0,
+            "P_lines": 0,
+            "Lx_lines": 0
+          },
+          "P3_spatial_ratios": {
+            "singles_per_P_line": null,
+            "L0_words_per_single": null
+          },
+          "P4_integration": {
+            "e3_inside_L0": false,
+            "spatial_1to1_and_1to2": false
+          }
+        },
+        {
+          "folio": "f72v3",
+          "H": "4",
+          "I": "Z",
+          "Q_B": "K_B1",
+          "is_multi_hand_bif": false,
+          "P1_inventory": {
+            "E1_sign_col": false,
+            "E2_word_col": false,
+            "E3_cross_hand_bridge": false,
+            "E4_extra_draw_Lx": true
+          },
+          "P1_count": 1,
+          "P2_counts": {
+            "L0_singles": 0,
+            "L0_words": 0,
+            "P_lines": 0,
+            "Lx_lines": 0
+          },
+          "P3_spatial_ratios": {
+            "singles_per_P_line": null,
+            "L0_words_per_single": null
+          },
+          "P4_integration": {
+            "e3_inside_L0": false,
+            "spatial_1to1_and_1to2": false
+          }
+        },
+        {
+          "folio": "f73r",
+          "H": "4",
+          "I": "Z",
+          "Q_B": "L_B1",
+          "is_multi_hand_bif": false,
+          "P1_inventory": {
+            "E1_sign_col": false,
+            "E2_word_col": false,
+            "E3_cross_hand_bridge": false,
+            "E4_extra_draw_Lx": true
+          },
+          "P1_count": 1,
+          "P2_counts": {
+            "L0_singles": 0,
+            "L0_words": 0,
+            "P_lines": 0,
+            "Lx_lines": 0
+          },
+          "P3_spatial_ratios": {
+            "singles_per_P_line": null,
+            "L0_words_per_single": null
+          },
+          "P4_integration": {
+            "e3_inside_L0": false,
+            "spatial_1to1_and_1to2": false
+          }
+        },
+        {
+          "folio": "f73v",
+          "H": "4",
+          "I": "Z",
+          "Q_B": "L_B1",
+          "is_multi_hand_bif": false,
+          "P1_inventory": {
+            "E1_sign_col": false,
+            "E2_word_col": false,
+            "E3_cross_hand_bridge": false,
+            "E4_extra_draw_Lx": true
+          },
+          "P1_count": 1,
+          "P2_counts": {
+            "L0_singles": 0,
+            "L0_words": 0,
+            "P_lines": 0,
+            "Lx_lines": 0
+          },
+          "P3_spatial_ratios": {
+            "singles_per_P_line": null,
+            "L0_words_per_single": null
+          },
+          "P4_integration": {
+            "e3_inside_L0": false,
+            "spatial_1to1_and_1to2": false
+          }
+        }
+      ]
+    }
+  },
+  "stratum_I_T_or_multi_hand": {
+    "n_stratum_folios": 14,
+    "stratum_folios": [
+      "f116v",
+      "f1r",
+      "f57r",
+      "f57v",
+      "f66r",
+      "f66v",
+      "f76r",
+      "f85r1",
+      "f85r2",
+      "f86v3",
+      "f86v4",
+      "f86v5",
+      "f86v6",
+      "fRos"
+    ],
+    "empirical_rates_in_stratum": {
+      "E1_sign_col": {
+        "raw": 0.1429,
+        "laplace": 0.1667
+      },
+      "E2_word_col": {
+        "raw": 0.0714,
+        "laplace": 0.1
+      },
+      "E3_cross_hand_bridge": {
+        "raw": 0.1429,
+        "laplace": 0.1667
+      },
+      "E4_extra_draw_Lx": {
+        "raw": 0.2857,
+        "laplace": 0.3
+      }
+    }
+  },
+  "decisive_simulation_H2_convention_model": {
+    "n_virtual_pages": 100000,
+    "p_page_has_3plus_elements": 0.01823,
+    "p_page_has_all4_elements": 0.00093,
+    "p_page_has_all4_AND_spatial_integration": 2e-05,
+    "n_virtual_codices_14_stratum_pages": 10000,
+    "prob_codex_produces_all4_page_by_H2": 0.011,
+    "prob_codex_produces_integrated_f66r_by_H2": 0.0003
+  }
+}

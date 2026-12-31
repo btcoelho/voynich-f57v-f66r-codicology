@@ -1,0 +1,33 @@
+{
+  "model": "Steelman H2 (correlated latent apparatus factor in N=14 favorable stratum)",
+  "n_codices_per_rho": 20000,
+  "stratum_size": 14,
+  "marginal_probs_laplace": {
+    "E1": 0.1667,
+    "E2": 0.1,
+    "E3": 0.1667,
+    "E4": 0.3
+  },
+  "results_by_correlation_rho": {
+    "rho_0.0": {
+      "prob_codex_all4_elements": 0.0117,
+      "prob_codex_all4_and_integration_generous_50pct": 0.001,
+      "prob_codex_all4_and_integration_extreme_75pct": 0.0017
+    },
+    "rho_0.3": {
+      "prob_codex_all4_elements": 0.1237,
+      "prob_codex_all4_and_integration_generous_50pct": 0.0169,
+      "prob_codex_all4_and_integration_extreme_75pct": 0.0246
+    },
+    "rho_0.5": {
+      "prob_codex_all4_elements": 0.2668,
+      "prob_codex_all4_and_integration_generous_50pct": 0.0368,
+      "prob_codex_all4_and_integration_extreme_75pct": 0.0555
+    },
+    "rho_0.7": {
+      "prob_codex_all4_elements": 0.4627,
+      "prob_codex_all4_and_integration_generous_50pct": 0.0737,
+      "prob_codex_all4_and_integration_extreme_75pct": 0.1082
+    }
+  }
+}

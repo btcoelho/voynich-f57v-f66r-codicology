@@ -59,7 +59,7 @@ Cross-tabulating Lisa Fagin Davis's hands (`$H=1..5`) against thematic sections 
 
 ---
 
-## 3. Experimental Discrimination Cycle (Experiments 1–3B)
+## 3. Experimental Discrimination Cycle (Experiments 1–5D)
 To avoid confirmation bias, we tested three competing explanations for `f57v ↔ f66r`—**H1** (coupled operational system), **H2** (local workshop contagion/shared conventions), and **H3** (exceptional/stylized apparatus)—through four preregistered quantitative checks:
 
 1. **Experiment 1 — Independent reconstruction of the 68-slot ring ([`scripts/exp1_independent_ring2_audit.py`](scripts/exp1_independent_ring2_audit.py), [`results/exp1_ring2_audit.json`](results/exp1_ring2_audit.json)):**
@@ -76,6 +76,13 @@ To avoid confirmation bias, we tested three competing explanations for `f57v ↔
 4. **Experiment 3B — Feature co-occurrence across all `227` folios ([`scripts/exp3b_f66r_rarity_test.py`](scripts/exp3b_f66r_rarity_test.py), [`results/exp3b_f66r_rarity.json`](results/exp3b_f66r_rarity.json)):**
    - Fisher's exact tests show that isolated text pages (`$I=T`, `7` folios) strongly co-occur with multi-hand bifolia (`4/7`, **`p = 9.9e-5`**), marginal/extraneous marks (`$X/Lx`, `4/7`, **`p = 0.0028`**), and detached sign columns (`2/7`, **`p = 0.0048`**).
    - However, even accounting for this syndrome, `f66r` remains the sole **`6/6` outlier** (runner-up `f76r` scores `3/6`), because it adds the `15`-word nomenclature column and the exclusive `@169;/@172;` bridge. Both **H2** (deliberate synthesis of existing workshop conventions) and **H3** (exceptional/opaque composition) remain open.
+5. **Experiment 4 & 4B — Decisive H2 vs. H3 & Steelman H2 ([`scripts/exp4_h2_vs_h3_decisive.py`](scripts/exp4_h2_vs_h3_decisive.py), [`scripts/exp4b_steelman_h2.py`](scripts/exp4b_steelman_h2.py), [`results/exp4_decisive_results.json`](results/exp4_decisive_results.json), [`results/exp4b_steelman_h2_results.json`](results/exp4b_steelman_h2_results.json)):**
+   - **Exp 4 (independent H2 conventions in `N = 14` favorable `$I=T` / multi-hand folios):** Probability of a codex producing all 4 rare elements on one page is `0.011`, and with spatial integration is **`0.0003`** (`10,000` simulated codices).
+   - **Exp 4B (Steelman H2 with latent correlation `rho = 0.0–0.7`):** Even under `rho = 0.7` and generous `50%` integration probability, a codex produces an integrated `f66r`-like page only **`7.37%`** of the time (`1.69%` at `rho = 0.3`, `3.68%` at `rho = 0.5`) → **H3** survives the strongest H2 challenge.
+6. **Experiment 5, 5C & 5D — Linguistic & Quire 8 Deep-Dive on `f66r.1–15` ([`scripts/exp5_margin15_morphology_and_q8.py`](scripts/exp5_margin15_morphology_and_q8.py), [`scripts/exp5c_morphology_deep_dive.py`](scripts/exp5c_morphology_deep_dive.py), [`scripts/exp5d_f66r_column_structure_and_context.py`](scripts/exp5d_f66r_column_structure_and_context.py)):**
+   - **Exp 5 ([`results/exp5_margin15_results.json`](results/exp5_margin15_results.json)):** `f66r.1–15` has **`0.0%` `ch/sh`** (`p = 0.0001` vs. Hand 5 prose `44.39%`) and **`40.0%` `-ary/-aly/-oly`** (`p = 0.0` in `10,000` draws).
+   - **Exp 5C ([`results/exp5c_results.json`](results/exp5c_results.json)):** Across `36` real short label lists (`8–35` tokens), none reaches `40.0%` `-ary/-aly/-oly` + `100%` no-`ch/sh` (max `30.0%` on `f80r`). Positionally, `-ary/-aly/-oly` label tokens (`n = 89`) are **never label-medial (`0/89` vs. `12.0%` for other words)** and are `76.4%` solo 1-word or `19.1%` final. Yet `f66r.1–15` is **hybrid**, mixing label suffixes with prose-like `q-` (`26.67%` vs. `0.29–0.50%` in `Lz/Lf`) and `r-` (`20.00%`), plus the Levenshtein-1 isolate `qolsa`.
+   - **Exp 5D ([`results/exp5d_results.json`](results/exp5d_results.json)):** Vertically, `r-` frames the column boundaries (`pos 1, 2, 15`) and **`6/15` (`40%`)** of the tokens are manuscript-wide *hapax legomena* (`rals`, `salf`, `fary`, `qotesy`, `qolsa`, `raral`). Lexically, `f66r.1–15` shares `0` words with adjacent herbal `f65r/v` and `f57v`, and only `1` (`saiin`) with its own verso `f66v`, but shares **`5` words** (`qokal`, `qor`, `saiin`, `ykaly`, `ykeol`) with `f58r/v` immediately preceding the lost bifolios `f59–f64`.
 
 ---
 
@@ -94,6 +101,11 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp2_functional_discrimination.py
    python3 scripts/exp3_h2_vs_h3_controls.py
    python3 scripts/exp3b_f66r_rarity_test.py
+   python3 scripts/exp4_h2_vs_h3_decisive.py
+   python3 scripts/exp4b_steelman_h2.py
+   python3 scripts/exp5_margin15_morphology_and_q8.py
+   python3 scripts/exp5c_morphology_deep_dive.py
+   python3 scripts/exp5d_f66r_column_structure_and_context.py
    ```
 
 ## Author & Acknowledgments

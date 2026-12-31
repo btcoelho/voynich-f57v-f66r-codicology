@@ -1,0 +1,202 @@
+{
+  "f66r_m15_words": [
+    "rary",
+    "rals",
+    "qor",
+    "dary",
+    "ykeol",
+    "saly",
+    "salf",
+    "fary",
+    "qotesy",
+    "ykaly",
+    "doly",
+    "saiin",
+    "qokal",
+    "qolsa",
+    "raral"
+  ],
+  "f66r_m15_profile": {
+    "n": 15,
+    "has_ch_sh_rate": 0.0,
+    "ends_y_rate": 0.4667,
+    "ends_ary_aly_oly_rate": 0.4,
+    "starts_q_rate": 0.2667,
+    "starts_rs_rate": 0.4,
+    "mean_len": 4.467
+  },
+  "comparisons_vs_labels_and_prose": {
+    "Labels_Astro_Ls_R": {
+      "profile": {
+        "n": 419,
+        "has_ch_sh_rate": 0.3675,
+        "ends_y_rate": 0.4797,
+        "ends_ary_aly_oly_rate": 0.0453,
+        "starts_q_rate": 0.043,
+        "starts_rs_rate": 0.0859,
+        "mean_len": 5.473
+      },
+      "dist_to_f66r_m15": 0.6401,
+      "p_15words_zero_ch_sh": 0.0007,
+      "p_15words_zero_ch_sh_AND_5plus_ary_aly_oly": 0.0
+    },
+    "Labels_Balneo_Ln": {
+      "profile": {
+        "n": 64,
+        "has_ch_sh_rate": 0.2344,
+        "ends_y_rate": 0.5625,
+        "ends_ary_aly_oly_rate": 0.125,
+        "starts_q_rate": 0.0312,
+        "starts_rs_rate": 0.1094,
+        "mean_len": 5.094
+      },
+      "dist_to_f66r_m15": 0.5288,
+      "p_15words_zero_ch_sh": 0.0091,
+      "p_15words_zero_ch_sh_AND_5plus_ary_aly_oly": 0.0
+    },
+    "Labels_Pharma_Lf": {
+      "profile": {
+        "n": 200,
+        "has_ch_sh_rate": 0.27,
+        "ends_y_rate": 0.38,
+        "ends_ary_aly_oly_rate": 0.105,
+        "starts_q_rate": 0.005,
+        "starts_rs_rate": 0.13,
+        "mean_len": 5.8
+      },
+      "dist_to_f66r_m15": 0.5557,
+      "p_15words_zero_ch_sh": 0.0066,
+      "p_15words_zero_ch_sh_AND_5plus_ary_aly_oly": 0.0
+    },
+    "Labels_Zodiac_Lz": {
+      "profile": {
+        "n": 342,
+        "has_ch_sh_rate": 0.1784,
+        "ends_y_rate": 0.462,
+        "ends_ary_aly_oly_rate": 0.1199,
+        "starts_q_rate": 0.0029,
+        "starts_rs_rate": 0.0351,
+        "mean_len": 5.687
+      },
+      "dist_to_f66r_m15": 0.5595,
+      "p_15words_zero_ch_sh": 0.0449,
+      "p_15words_zero_ch_sh_AND_5plus_ary_aly_oly": 0.0019
+    },
+    "Prose_Hand1": {
+      "profile": {
+        "n": 9539,
+        "has_ch_sh_rate": 0.4837,
+        "ends_y_rate": 0.3206,
+        "ends_ary_aly_oly_rate": 0.0095,
+        "starts_q_rate": 0.1056,
+        "starts_rs_rate": 0.126,
+        "mean_len": 5.21
+      },
+      "dist_to_f66r_m15": 0.7133,
+      "p_15words_zero_ch_sh": 0.0,
+      "p_15words_zero_ch_sh_AND_5plus_ary_aly_oly": 0.0
+    },
+    "Prose_Hand2": {
+      "profile": {
+        "n": 10380,
+        "has_ch_sh_rate": 0.3777,
+        "ends_y_rate": 0.4941,
+        "ends_ary_aly_oly_rate": 0.0134,
+        "starts_q_rate": 0.2021,
+        "starts_rs_rate": 0.1455,
+        "mean_len": 5.113
+      },
+      "dist_to_f66r_m15": 0.6015,
+      "p_15words_zero_ch_sh": 0.0012,
+      "p_15words_zero_ch_sh_AND_5plus_ary_aly_oly": 0.0
+    },
+    "Prose_Hand3": {
+      "profile": {
+        "n": 11370,
+        "has_ch_sh_rate": 0.3912,
+        "ends_y_rate": 0.407,
+        "ends_ary_aly_oly_rate": 0.0128,
+        "starts_q_rate": 0.1698,
+        "starts_rs_rate": 0.1091,
+        "mean_len": 5.328
+      },
+      "dist_to_f66r_m15": 0.6329,
+      "p_15words_zero_ch_sh": 0.0017,
+      "p_15words_zero_ch_sh_AND_5plus_ary_aly_oly": 0.0
+    },
+    "Prose_Hand5": {
+      "profile": {
+        "n": 820,
+        "has_ch_sh_rate": 0.4439,
+        "ends_y_rate": 0.5366,
+        "ends_ary_aly_oly_rate": 0.0244,
+        "starts_q_rate": 0.1207,
+        "starts_rs_rate": 0.1378,
+        "mean_len": 5.557
+      },
+      "dist_to_f66r_m15": 0.6581,
+      "p_15words_zero_ch_sh": 0.0001,
+      "p_15words_zero_ch_sh_AND_5plus_ary_aly_oly": 0.0
+    }
+  },
+  "q8_bifolium2_surrounding_f59_f64": {
+    "f58r": {
+      "meta": {
+        "Q": "H",
+        "P": "C",
+        "F": "b",
+        "B": "2",
+        "I": "S",
+        "L": "A",
+        "H": "3"
+      },
+      "n_lines": 41,
+      "n_words": 367,
+      "first_line": "kor cholfy shofchy otoralchy chofchol sholy otaly dal",
+      "last_line": "dchol chokal saiin dal okal alchey"
+    },
+    "f58v": {
+      "meta": {
+        "Q": "H",
+        "P": "D",
+        "F": "b",
+        "B": "2",
+        "I": "S",
+        "L": "A",
+        "H": "3"
+      },
+      "n_lines": 39,
+      "n_words": 364,
+      "first_line": "tol shokchy opaiin opaiin chofaly ypar ypal opal opaldaiin",
+      "last_line": "oshar qokain okam shear cher sarols"
+    },
+    "f65r": {
+      "meta": {
+        "Q": "H",
+        "P": "E",
+        "F": "y",
+        "B": "2",
+        "I": "H",
+        "H": "3"
+      },
+      "n_lines": 1,
+      "n_words": 3,
+      "first_line": "otaim dam alam",
+      "last_line": "otaim dam alam"
+    },
+    "f65v": {
+      "meta": {
+        "Q": "H",
+        "P": "F",
+        "F": "y",
+        "B": "2",
+        "I": "H",
+        "H": "3"
+      },
+      "n_lines": 6,
+      "n_words": 38,
+      "first_line": "cphy fchecfhy dydchepain shety qopy fol chpdy",
+      "last_line": "qo ytchey sh ckhhcphyykchedy chedy shckhdy"
+    }
+  }
+}

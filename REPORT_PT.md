@@ -57,7 +57,7 @@ Cruzando as mãos de Lisa Fagin Davis (`$H=1..5`) com secções (`$I`) e bifóli
 
 ---
 
-## 3. Ciclo Experimental de Discriminação (Experiências 1–3B)
+## 3. Ciclo Experimental de Discriminação (Experiências 1–5D)
 Para evitar viés de confirmação, testámos três explicações concorrentes para `f57v ↔ f66r` — **H1** (sistema operacional acoplado), **H2** (contágio de oficina / convenções partilhadas) e **H3** (aparato excecional/estilizado) — através de quatro experiências quantitativas:
 
 1. **Experiência 1 — Reconstrução independente do anel de 68 posições ([`scripts/exp1_independent_ring2_audit.py`](scripts/exp1_independent_ring2_audit.py), [`results/exp1_ring2_audit.json`](results/exp1_ring2_audit.json)):**
@@ -74,6 +74,13 @@ Para evitar viés de confirmação, testámos três explicações concorrentes p
 4. **Experiência 3B — Coocorrência nos `227` fólios ([`scripts/exp3b_f66r_rarity_test.py`](scripts/exp3b_f66r_rarity_test.py), [`results/exp3b_f66r_rarity.json`](results/exp3b_f66r_rarity.json)):**
    - Testes exatos de Fisher mostram que páginas `$I=T` (`7` fólios) coocorrem fortemente com bifólios multi-mão (`4/7`, **`p = 9.9e-5`**), marginalia `$X/Lx` (`4/7`, **`p = 0.0028`**) e colunas de signos (`2/7`, **`p = 0.0048`**).
    - Mesmo assim, `f66r` é o único *outlier* **`6/6`** (2.º lugar `f76r` = `3/6`), mantendo **H2** e **H3** em aberto.
+5. **Experiência 4 e 4B — Teste decisivo H2 vs. H3 e *Steelman* H2 ([`scripts/exp4_h2_vs_h3_decisive.py`](scripts/exp4_h2_vs_h3_decisive.py), [`scripts/exp4b_steelman_h2.py`](scripts/exp4b_steelman_h2.py), [`results/exp4_decisive_results.json`](results/exp4_decisive_results.json), [`results/exp4b_steelman_h2_results.json`](results/exp4b_steelman_h2_results.json)):**
+   - **Exp 4 (convenções H2 independentes em `N = 14` fólios favoráveis `$I=T` / multi-mão):** probabilidade de um códice gerar os 4 elementos numa página é `0.011` e com integração espacial é **`0.0003`** (`10 000` códices simulados).
+   - **Exp 4B (*Steelman* H2 com correlação latente `rho = 0.0–0.7`):** mesmo com `rho = 0.7` e `50%` de probabilidade de integração, um códice gera uma página integrada como `f66r` apenas em **`7.37%`** dos casos (`1.69%` em `rho = 0.3`, `3.68%` em `rho = 0.5`) → **H3** sobrevive ao modelo H2 mais forte.
+6. **Experiência 5, 5C e 5D — Morfologia e contexto do Caderno 8 em `f66r.1–15` ([`scripts/exp5_margin15_morphology_and_q8.py`](scripts/exp5_margin15_morphology_and_q8.py), [`scripts/exp5c_morphology_deep_dive.py`](scripts/exp5c_morphology_deep_dive.py), [`scripts/exp5d_f66r_column_structure_and_context.py`](scripts/exp5d_f66r_column_structure_and_context.py)):**
+   - **Exp 5 ([`results/exp5_margin15_results.json`](results/exp5_margin15_results.json)):** `f66r.1–15` tem **`0.0%` `ch/sh`** (`p = 0.0001` vs. prosa da Mão 5 `44.39%`) e **`40.0%` `-ary/-aly/-oly`** (`p = 0.0` em `10 000` amostras).
+   - **Exp 5C ([`results/exp5c_results.json`](results/exp5c_results.json)):** entre `36` listas reais de rótulos curtos (`8–35` tokens), nenhuma atinge `40.0%` `-ary/-aly/-oly` + `100%` sem `ch/sh` (máx. `30.0%` em `f80r`). Nos rótulos do códice, `-ary/-aly/-oly` (`n = 89`) **nunca é medial (`0/89` vs. `12.0%` noutras palavras)**, sendo `76.4%` isolado de 1 palavra e `19.1%` final. Ainda assim, `f66r.1–15` é **híbrido**, juntando sufixos de rótulo com `q-` (`26.67%` vs. `0.29–0.50%` em `Lz/Lf`), `r-` (`20.00%`) e o isolado `qolsa`.
+   - **Exp 5D ([`results/exp5d_results.json`](results/exp5d_results.json)):** `r-` enquadra as extremidades (`pos 1, 2, 15`) e **`6/15` (`40%`)** são *hapax legomena* (`rals`, `salf`, `fary`, `qotesy`, `qolsa`, `raral`). A coluna partilha `0` palavras com `f65r/v` e `f57v` e apenas `1` (`saiin`) com `f66v`, mas partilha **`5` palavras** (`qokal`, `qor`, `saiin`, `ykaly`, `ykeol`) com `f58r/v`, imediatamente antes dos fólios perdidos `f59–f64`.
 
 ---
 

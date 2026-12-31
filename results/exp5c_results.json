@@ -1,0 +1,1220 @@
+{
+  "5C1_distribution": {
+    "Prose_All": {
+      "n": 33037,
+      "ary_pct": 0.26,
+      "aly_pct": 0.54,
+      "oly_pct": 0.44,
+      "any_ary_aly_oly_pct": 1.24,
+      "prefix_r_pct": 1.05,
+      "prefix_s_pct": 11.61,
+      "prefix_q_pct": 15.99,
+      "no_ch_sh_pct": 58.3
+    },
+    "Prose_Hand5": {
+      "n": 820,
+      "ary_pct": 0.49,
+      "aly_pct": 1.1,
+      "oly_pct": 0.85,
+      "any_ary_aly_oly_pct": 2.44,
+      "prefix_r_pct": 0.37,
+      "prefix_s_pct": 13.41,
+      "prefix_q_pct": 12.07,
+      "no_ch_sh_pct": 55.61
+    },
+    "Labels_Astro_Ls_R": {
+      "n": 419,
+      "ary_pct": 1.91,
+      "aly_pct": 2.15,
+      "oly_pct": 0.48,
+      "any_ary_aly_oly_pct": 4.53,
+      "prefix_r_pct": 0.24,
+      "prefix_s_pct": 8.35,
+      "prefix_q_pct": 4.3,
+      "no_ch_sh_pct": 63.25
+    },
+    "f66r_m15": {
+      "n": 15,
+      "ary_pct": 20.0,
+      "aly_pct": 13.33,
+      "oly_pct": 6.67,
+      "any_ary_aly_oly_pct": 40.0,
+      "prefix_r_pct": 20.0,
+      "prefix_s_pct": 20.0,
+      "prefix_q_pct": 26.67,
+      "no_ch_sh_pct": 100.0
+    },
+    "Labels_Zodiac_Lz": {
+      "n": 342,
+      "ary_pct": 3.51,
+      "aly_pct": 6.14,
+      "oly_pct": 2.34,
+      "any_ary_aly_oly_pct": 11.99,
+      "prefix_r_pct": 0.58,
+      "prefix_s_pct": 2.92,
+      "prefix_q_pct": 0.29,
+      "no_ch_sh_pct": 82.16
+    },
+    "Labels_Balneo_Ln": {
+      "n": 64,
+      "ary_pct": 3.12,
+      "aly_pct": 1.56,
+      "oly_pct": 7.81,
+      "any_ary_aly_oly_pct": 12.5,
+      "prefix_r_pct": 1.56,
+      "prefix_s_pct": 9.38,
+      "prefix_q_pct": 3.12,
+      "no_ch_sh_pct": 76.56
+    },
+    "Labels_Pharma_Lf": {
+      "n": 200,
+      "ary_pct": 6.0,
+      "aly_pct": 2.5,
+      "oly_pct": 2.0,
+      "any_ary_aly_oly_pct": 10.5,
+      "prefix_r_pct": 0.5,
+      "prefix_s_pct": 12.5,
+      "prefix_q_pct": 0.5,
+      "no_ch_sh_pct": 73.0
+    }
+  },
+  "5C2_label_position": {
+    "target_suffix": {
+      "multi_last": 17,
+      "solo_1word": 68,
+      "multi_first": 4
+    },
+    "other_label_words": {
+      "solo_1word": 539,
+      "multi_first": 149,
+      "multi_last": 136,
+      "multi_mid": 112
+    }
+  },
+  "5C3_morphological_neighbors": {
+    "rary": [
+      {
+        "neighbor": "ary",
+        "total": 21,
+        "in_labels": 4,
+        "top_classes": [
+          [
+            "Prose_All",
+            16
+          ],
+          [
+            "Labels_Zodiac_Lz",
+            3
+          ],
+          [
+            "Prose_Hand5",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "dary",
+        "total": 20,
+        "in_labels": 5,
+        "top_classes": [
+          [
+            "Prose_All",
+            14
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            3
+          ],
+          [
+            "Prose_Hand5",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "rar",
+        "total": 16,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            16
+          ]
+        ]
+      },
+      {
+        "neighbor": "kary",
+        "total": 4,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            4
+          ]
+        ]
+      },
+      {
+        "neighbor": "sary",
+        "total": 4,
+        "in_labels": 1,
+        "top_classes": [
+          [
+            "Prose_All",
+            2
+          ],
+          [
+            "Prose_Hand5",
+            1
+          ],
+          [
+            "Labels_Pharma_Lf",
+            1
+          ]
+        ]
+      }
+    ],
+    "rals": [
+      {
+        "neighbor": "ral",
+        "total": 18,
+        "in_labels": 1,
+        "top_classes": [
+          [
+            "Prose_All",
+            17
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "dals",
+        "total": 6,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            6
+          ]
+        ]
+      },
+      {
+        "neighbor": "als",
+        "total": 4,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            4
+          ]
+        ]
+      },
+      {
+        "neighbor": "raly",
+        "total": 3,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            3
+          ]
+        ]
+      },
+      {
+        "neighbor": "ralos",
+        "total": 1,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            1
+          ]
+        ]
+      }
+    ],
+    "qor": [
+      {
+        "neighbor": "or",
+        "total": 354,
+        "in_labels": 2,
+        "top_classes": [
+          [
+            "Prose_All",
+            345
+          ],
+          [
+            "Prose_Hand5",
+            7
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "qol",
+        "total": 138,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            138
+          ]
+        ]
+      },
+      {
+        "neighbor": "dor",
+        "total": 63,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            58
+          ],
+          [
+            "Prose_Hand5",
+            5
+          ]
+        ]
+      },
+      {
+        "neighbor": "qo",
+        "total": 49,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            48
+          ],
+          [
+            "Prose_Hand5",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "sor",
+        "total": 46,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            46
+          ]
+        ]
+      }
+    ],
+    "dary": [
+      {
+        "neighbor": "dar",
+        "total": 271,
+        "in_labels": 7,
+        "top_classes": [
+          [
+            "Prose_All",
+            258
+          ],
+          [
+            "Prose_Hand5",
+            6
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            6
+          ]
+        ]
+      },
+      {
+        "neighbor": "daly",
+        "total": 26,
+        "in_labels": 1,
+        "top_classes": [
+          [
+            "Prose_All",
+            21
+          ],
+          [
+            "Prose_Hand5",
+            4
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "ary",
+        "total": 21,
+        "in_labels": 4,
+        "top_classes": [
+          [
+            "Prose_All",
+            16
+          ],
+          [
+            "Labels_Zodiac_Lz",
+            3
+          ],
+          [
+            "Prose_Hand5",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "dory",
+        "total": 4,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            4
+          ]
+        ]
+      },
+      {
+        "neighbor": "kary",
+        "total": 4,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            4
+          ]
+        ]
+      }
+    ],
+    "ykeol": [
+      {
+        "neighbor": "okeol",
+        "total": 59,
+        "in_labels": 3,
+        "top_classes": [
+          [
+            "Prose_All",
+            56
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            2
+          ],
+          [
+            "Labels_Zodiac_Lz",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "keol",
+        "total": 20,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            20
+          ]
+        ]
+      },
+      {
+        "neighbor": "ykol",
+        "total": 10,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            9
+          ],
+          [
+            "Prose_Hand5",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "ykeeol",
+        "total": 7,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            6
+          ],
+          [
+            "Prose_Hand5",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "yteol",
+        "total": 5,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            5
+          ]
+        ]
+      }
+    ],
+    "saly": [
+      {
+        "neighbor": "sal",
+        "total": 43,
+        "in_labels": 2,
+        "top_classes": [
+          [
+            "Prose_All",
+            40
+          ],
+          [
+            "Prose_Hand5",
+            1
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "daly",
+        "total": 26,
+        "in_labels": 1,
+        "top_classes": [
+          [
+            "Prose_All",
+            21
+          ],
+          [
+            "Prose_Hand5",
+            4
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "aly",
+        "total": 21,
+        "in_labels": 2,
+        "top_classes": [
+          [
+            "Prose_All",
+            17
+          ],
+          [
+            "Prose_Hand5",
+            2
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "sary",
+        "total": 4,
+        "in_labels": 1,
+        "top_classes": [
+          [
+            "Prose_All",
+            2
+          ],
+          [
+            "Prose_Hand5",
+            1
+          ],
+          [
+            "Labels_Pharma_Lf",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "saldy",
+        "total": 3,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            3
+          ]
+        ]
+      }
+    ],
+    "salf": [
+      {
+        "neighbor": "sal",
+        "total": 43,
+        "in_labels": 2,
+        "top_classes": [
+          [
+            "Prose_All",
+            40
+          ],
+          [
+            "Prose_Hand5",
+            1
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "salo",
+        "total": 2,
+        "in_labels": 1,
+        "top_classes": [
+          [
+            "Labels_Pharma_Lf",
+            1
+          ],
+          [
+            "Prose_All",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "saly",
+        "total": 2,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            2
+          ]
+        ]
+      }
+    ],
+    "fary": [
+      {
+        "neighbor": "ary",
+        "total": 21,
+        "in_labels": 4,
+        "top_classes": [
+          [
+            "Prose_All",
+            16
+          ],
+          [
+            "Labels_Zodiac_Lz",
+            3
+          ],
+          [
+            "Prose_Hand5",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "dary",
+        "total": 20,
+        "in_labels": 5,
+        "top_classes": [
+          [
+            "Prose_All",
+            14
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            3
+          ],
+          [
+            "Prose_Hand5",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "kary",
+        "total": 4,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            4
+          ]
+        ]
+      },
+      {
+        "neighbor": "sary",
+        "total": 4,
+        "in_labels": 1,
+        "top_classes": [
+          [
+            "Prose_All",
+            2
+          ],
+          [
+            "Prose_Hand5",
+            1
+          ],
+          [
+            "Labels_Pharma_Lf",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "far",
+        "total": 3,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            3
+          ]
+        ]
+      }
+    ],
+    "qotesy": [
+      {
+        "neighbor": "qotedy",
+        "total": 87,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            85
+          ],
+          [
+            "Prose_Hand5",
+            2
+          ]
+        ]
+      },
+      {
+        "neighbor": "qoteey",
+        "total": 42,
+        "in_labels": 1,
+        "top_classes": [
+          [
+            "Prose_All",
+            41
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "qotey",
+        "total": 22,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            21
+          ],
+          [
+            "Prose_Hand5",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "qotes",
+        "total": 2,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            2
+          ]
+        ]
+      },
+      {
+        "neighbor": "qoteesy",
+        "total": 1,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            1
+          ]
+        ]
+      }
+    ],
+    "ykaly": [
+      {
+        "neighbor": "okaly",
+        "total": 19,
+        "in_labels": 5,
+        "top_classes": [
+          [
+            "Prose_All",
+            14
+          ],
+          [
+            "Labels_Zodiac_Lz",
+            4
+          ],
+          [
+            "Labels_Balneo_Ln",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "ykal",
+        "total": 9,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            9
+          ]
+        ]
+      },
+      {
+        "neighbor": "ytaly",
+        "total": 5,
+        "in_labels": 1,
+        "top_classes": [
+          [
+            "Prose_All",
+            4
+          ],
+          [
+            "Labels_Zodiac_Lz",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "kaly",
+        "total": 2,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            1
+          ],
+          [
+            "Prose_Hand5",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "ykary",
+        "total": 1,
+        "in_labels": 1,
+        "top_classes": [
+          [
+            "Labels_Zodiac_Lz",
+            1
+          ]
+        ]
+      }
+    ],
+    "doly": [
+      {
+        "neighbor": "dol",
+        "total": 99,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            94
+          ],
+          [
+            "Prose_Hand5",
+            5
+          ]
+        ]
+      },
+      {
+        "neighbor": "oly",
+        "total": 48,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            45
+          ],
+          [
+            "Prose_Hand5",
+            3
+          ]
+        ]
+      },
+      {
+        "neighbor": "daly",
+        "total": 26,
+        "in_labels": 1,
+        "top_classes": [
+          [
+            "Prose_All",
+            21
+          ],
+          [
+            "Prose_Hand5",
+            4
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "loly",
+        "total": 6,
+        "in_labels": 1,
+        "top_classes": [
+          [
+            "Prose_All",
+            5
+          ],
+          [
+            "Labels_Balneo_Ln",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "qoly",
+        "total": 6,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            6
+          ]
+        ]
+      }
+    ],
+    "saiin": [
+      {
+        "neighbor": "daiin",
+        "total": 770,
+        "in_labels": 6,
+        "top_classes": [
+          [
+            "Prose_All",
+            749
+          ],
+          [
+            "Prose_Hand5",
+            15
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            4
+          ]
+        ]
+      },
+      {
+        "neighbor": "aiin",
+        "total": 452,
+        "in_labels": 1,
+        "top_classes": [
+          [
+            "Prose_All",
+            444
+          ],
+          [
+            "Prose_Hand5",
+            7
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "kaiin",
+        "total": 77,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            77
+          ]
+        ]
+      },
+      {
+        "neighbor": "raiin",
+        "total": 63,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            62
+          ],
+          [
+            "Prose_Hand5",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "sain",
+        "total": 62,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            62
+          ]
+        ]
+      }
+    ],
+    "qokal": [
+      {
+        "neighbor": "qokar",
+        "total": 153,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            151
+          ],
+          [
+            "Prose_Hand5",
+            2
+          ]
+        ]
+      },
+      {
+        "neighbor": "okal",
+        "total": 137,
+        "in_labels": 6,
+        "top_classes": [
+          [
+            "Prose_All",
+            129
+          ],
+          [
+            "Labels_Zodiac_Lz",
+            4
+          ],
+          [
+            "Prose_Hand5",
+            2
+          ]
+        ]
+      },
+      {
+        "neighbor": "qokol",
+        "total": 97,
+        "in_labels": 2,
+        "top_classes": [
+          [
+            "Prose_All",
+            92
+          ],
+          [
+            "Prose_Hand5",
+            3
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            2
+          ]
+        ]
+      },
+      {
+        "neighbor": "qotal",
+        "total": 58,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            55
+          ],
+          [
+            "Prose_Hand5",
+            3
+          ]
+        ]
+      },
+      {
+        "neighbor": "qokam",
+        "total": 25,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            25
+          ]
+        ]
+      }
+    ],
+    "qolsa": [],
+    "raral": [
+      {
+        "neighbor": "aral",
+        "total": 17,
+        "in_labels": 2,
+        "top_classes": [
+          [
+            "Prose_All",
+            15
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            1
+          ],
+          [
+            "Labels_Zodiac_Lz",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "saral",
+        "total": 4,
+        "in_labels": 2,
+        "top_classes": [
+          [
+            "Prose_All",
+            2
+          ],
+          [
+            "Labels_Astro_Ls_R",
+            1
+          ],
+          [
+            "Labels_Balneo_Ln",
+            1
+          ]
+        ]
+      },
+      {
+        "neighbor": "raram",
+        "total": 3,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            3
+          ]
+        ]
+      },
+      {
+        "neighbor": "daral",
+        "total": 3,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            3
+          ]
+        ]
+      },
+      {
+        "neighbor": "taral",
+        "total": 2,
+        "in_labels": 0,
+        "top_classes": [
+          [
+            "Prose_All",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  "5C4_short_lists_control_top12": [
+    {
+      "folio": "f80r",
+      "class": "Labels_Balneo_Ln",
+      "n": 10,
+      "no_ch_sh_pct": 80.0,
+      "ary_aly_oly_pct": 30.0
+    },
+    {
+      "folio": "f102v1",
+      "class": "Labels_Pharma_Lf",
+      "n": 8,
+      "no_ch_sh_pct": 62.5,
+      "ary_aly_oly_pct": 25.0
+    },
+    {
+      "folio": "f71r",
+      "class": "Labels_Zodiac_Lz",
+      "n": 17,
+      "no_ch_sh_pct": 82.4,
+      "ary_aly_oly_pct": 23.5
+    },
+    {
+      "folio": "f99v",
+      "class": "Labels_Pharma_Lf",
+      "n": 22,
+      "no_ch_sh_pct": 86.4,
+      "ary_aly_oly_pct": 22.7
+    },
+    {
+      "folio": "f101v",
+      "class": "Labels_Pharma_Lf",
+      "n": 18,
+      "no_ch_sh_pct": 100.0,
+      "ary_aly_oly_pct": 22.2
+    },
+    {
+      "folio": "f72v3",
+      "class": "Labels_Zodiac_Lz",
+      "n": 34,
+      "no_ch_sh_pct": 73.5,
+      "ary_aly_oly_pct": 20.6
+    },
+    {
+      "folio": "f72r2",
+      "class": "Labels_Zodiac_Lz",
+      "n": 31,
+      "no_ch_sh_pct": 83.9,
+      "ary_aly_oly_pct": 19.4
+    },
+    {
+      "folio": "f72v1",
+      "class": "Labels_Zodiac_Lz",
+      "n": 28,
+      "no_ch_sh_pct": 96.4,
+      "ary_aly_oly_pct": 17.9
+    },
+    {
+      "folio": "f84r",
+      "class": "Labels_Balneo_Ln",
+      "n": 12,
+      "no_ch_sh_pct": 66.7,
+      "ary_aly_oly_pct": 16.7
+    },
+    {
+      "folio": "f88r",
+      "class": "Labels_Pharma_Lf",
+      "n": 13,
+      "no_ch_sh_pct": 100.0,
+      "ary_aly_oly_pct": 15.4
+    },
+    {
+      "folio": "f68v2",
+      "class": "Labels_Astro_Ls_R",
+      "n": 21,
+      "no_ch_sh_pct": 52.4,
+      "ary_aly_oly_pct": 14.3
+    },
+    {
+      "folio": "f70v1",
+      "class": "Labels_Zodiac_Lz",
+      "n": 25,
+      "no_ch_sh_pct": 72.0,
+      "ary_aly_oly_pct": 12.0
+    }
+  ],
+  "5C4_total_short_lists_compared": 36
+}
