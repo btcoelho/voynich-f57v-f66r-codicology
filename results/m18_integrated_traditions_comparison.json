@@ -1,0 +1,324 @@
+{
+  "experiment": "M18_Integrated_Traditions_Comparison_v03",
+  "counts": {
+    "v03_audited_folios": 30,
+    "v03_manuscripts": 5,
+    "voynich_folios": 225
+  },
+  "tradition_summaries": {
+    "astro_cosmo": {
+      "n_folios": 12,
+      "explicit_rubric_initial_colour_pct": 100.0,
+      "mixed_prose_diagram_folio_pct": 58.3,
+      "has_circular_structure_pct": 58.3,
+      "circular_regimes": {
+        "mixed_ring_labels_and_blocks": 1,
+        "continuous_circular_text": 1,
+        "short_labels": 1,
+        "radial_and_ring_labels": 1,
+        "radial_arc_text": 1,
+        "periodic_letter_number_rings": 1,
+        "periodic_month_rings": 1
+      },
+      "body_forms": {
+        "mixed_diagram_prose": 7,
+        "recipe_formula": 1,
+        "prose": 1,
+        "label_sequence": 2,
+        "table": 1
+      }
+    },
+    "dioscorides": {
+      "n_folios": 6,
+      "explicit_rubric_initial_colour_pct": 50.0,
+      "mixed_prose_diagram_folio_pct": 0.0,
+      "has_circular_structure_pct": 0.0,
+      "circular_regimes": {},
+      "body_forms": {
+        "label_sequence": 3,
+        "list": 1,
+        "prose": 2
+      }
+    },
+    "med_diag": {
+      "n_folios": 12,
+      "explicit_rubric_initial_colour_pct": 83.3,
+      "mixed_prose_diagram_folio_pct": 41.7,
+      "has_circular_structure_pct": 0.0,
+      "circular_regimes": {},
+      "body_forms": {
+        "prose": 2,
+        "mixed_diagram_prose": 5,
+        "illustration_only": 1,
+        "label_sequence": 2,
+        "recipe_formula": 2
+      }
+    }
+  },
+  "manuscript_summaries": {
+    "BAV_PAL_LAT_1452": {
+      "n_folios": 6,
+      "explicit_rubric_initial_colour_pct": 100.0,
+      "mixed_prose_diagram_folio_pct": 33.3,
+      "has_circular_structure_pct": 50.0,
+      "circular_regimes": {
+        "radial_arc_text": 1,
+        "periodic_letter_number_rings": 1,
+        "periodic_month_rings": 1
+      },
+      "body_forms": {
+        "prose": 1,
+        "label_sequence": 2,
+        "table": 1,
+        "mixed_diagram_prose": 2
+      }
+    },
+    "CAM_CAIUS_190_223": {
+      "n_folios": 6,
+      "explicit_rubric_initial_colour_pct": 83.3,
+      "mixed_prose_diagram_folio_pct": 33.3,
+      "has_circular_structure_pct": 0.0,
+      "circular_regimes": {},
+      "body_forms": {
+        "mixed_diagram_prose": 2,
+        "label_sequence": 2,
+        "recipe_formula": 2
+      }
+    },
+    "OXF_ASHMOLE_399": {
+      "n_folios": 6,
+      "explicit_rubric_initial_colour_pct": 83.3,
+      "mixed_prose_diagram_folio_pct": 50.0,
+      "has_circular_structure_pct": 0.0,
+      "circular_regimes": {},
+      "body_forms": {
+        "prose": 2,
+        "mixed_diagram_prose": 3,
+        "illustration_only": 1
+      }
+    },
+    "OXF_ST_JOHNS_17": {
+      "n_folios": 6,
+      "explicit_rubric_initial_colour_pct": 100.0,
+      "mixed_prose_diagram_folio_pct": 83.3,
+      "has_circular_structure_pct": 66.7,
+      "circular_regimes": {
+        "mixed_ring_labels_and_blocks": 1,
+        "continuous_circular_text": 1,
+        "short_labels": 1,
+        "radial_and_ring_labels": 1
+      },
+      "body_forms": {
+        "mixed_diagram_prose": 5,
+        "recipe_formula": 1
+      }
+    },
+    "UPENN_DIOSCORIDES": {
+      "n_folios": 6,
+      "explicit_rubric_initial_colour_pct": 50.0,
+      "mixed_prose_diagram_folio_pct": 0.0,
+      "has_circular_structure_pct": 0.0,
+      "circular_regimes": {},
+      "body_forms": {
+        "label_sequence": 3,
+        "list": 1,
+        "prose": 2
+      }
+    }
+  },
+  "voynich_mixed_folio_pct": 25.8,
+  "feature_vectors": {
+    "voynich": {
+      "Voynich_Prose": [
+        0.95,
+        0.026,
+        0.911,
+        0.0,
+        0.0,
+        0.0,
+        0.846,
+        0.974
+      ],
+      "Voynich_Labels": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.573,
+        0.0
+      ],
+      "Voynich_Rings": [
+        0.0,
+        0.028,
+        0.736,
+        1.0,
+        0.0,
+        1.0,
+        0.764,
+        0.972
+      ]
+    },
+    "medieval_v03": {
+      "Dioscorides_Prose_Index": [
+        1.0,
+        0.333,
+        0.667,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.667
+      ],
+      "Dioscorides_Botanical_Plates": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "AstroCosmo_Treatise_Recipes": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "AstroCosmo_Circular_Rotae": [
+        1.0,
+        0.143,
+        0.857,
+        1.0,
+        0.143,
+        1.0,
+        1.0,
+        0.857
+      ],
+      "MedDiag_Prose_Recipes": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "MedDiag_Figures_and_Mixed": [
+        0.857,
+        0.286,
+        0.714,
+        1.0,
+        0.286,
+        0.0,
+        0.857,
+        0.714
+      ]
+    }
+  },
+  "distances_voynich_vs_v03_subregimes": {
+    "Voynich_Prose": {
+      "Dioscorides_Prose_Index": {
+        "euclidean": 0.524,
+        "manhattan": 1.062,
+        "cosine_dist": 0.041
+      },
+      "Dioscorides_Botanical_Plates": {
+        "euclidean": 2.519,
+        "manhattan": 6.655,
+        "cosine_dist": 0.9919
+      },
+      "AstroCosmo_Treatise_Recipes": {
+        "euclidean": 0.188,
+        "manhattan": 0.345,
+        "cosine_dist": 0.0015
+      },
+      "AstroCosmo_Circular_Rotae": {
+        "euclidean": 1.441,
+        "manhattan": 2.635,
+        "cosine_dist": 0.2107
+      },
+      "MedDiag_Prose_Recipes": {
+        "euclidean": 0.188,
+        "manhattan": 0.345,
+        "cosine_dist": 0.0015
+      },
+      "MedDiag_Figures_and_Mixed": {
+        "euclidean": 1.125,
+        "manhattan": 2.107,
+        "cosine_dist": 0.1788
+      }
+    },
+    "Voynich_Labels": {
+      "Dioscorides_Prose_Index": {
+        "euclidean": 2.125,
+        "manhattan": 5.428,
+        "cosine_dist": 0.7133
+      },
+      "Dioscorides_Botanical_Plates": {
+        "euclidean": 0.573,
+        "manhattan": 0.573,
+        "cosine_dist": 0.0506
+      },
+      "AstroCosmo_Treatise_Recipes": {
+        "euclidean": 2.486,
+        "manhattan": 6.427,
+        "cosine_dist": 0.843
+      },
+      "AstroCosmo_Circular_Rotae": {
+        "euclidean": 2.263,
+        "manhattan": 5.855,
+        "cosine_dist": 0.5659
+      },
+      "MedDiag_Prose_Recipes": {
+        "euclidean": 2.486,
+        "manhattan": 6.427,
+        "cosine_dist": 0.843
+      },
+      "MedDiag_Figures_and_Mixed": {
+        "euclidean": 1.689,
+        "manhattan": 3.997,
+        "cosine_dist": 0.4083
+      }
+    },
+    "Voynich_Rings": {
+      "Dioscorides_Prose_Index": {
+        "euclidean": 1.802,
+        "manhattan": 3.915,
+        "cosine_dist": 0.4528
+      },
+      "Dioscorides_Botanical_Plates": {
+        "euclidean": 2.239,
+        "manhattan": 5.444,
+        "cosine_dist": 0.7058
+      },
+      "AstroCosmo_Treatise_Recipes": {
+        "euclidean": 1.768,
+        "manhattan": 3.556,
+        "cosine_dist": 0.3874
+      },
+      "AstroCosmo_Circular_Rotae": {
+        "euclidean": 1.057,
+        "manhattan": 1.73,
+        "cosine_dist": 0.1065
+      },
+      "MedDiag_Prose_Recipes": {
+        "euclidean": 1.768,
+        "manhattan": 3.556,
+        "cosine_dist": 0.3874
+      },
+      "MedDiag_Figures_and_Mixed": {
+        "euclidean": 1.399,
+        "manhattan": 2.774,
+        "cosine_dist": 0.2525
+      }
+    }
+  }
+}

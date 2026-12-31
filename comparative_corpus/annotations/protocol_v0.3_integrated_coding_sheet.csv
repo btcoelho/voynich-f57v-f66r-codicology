@@ -1,0 +1,31 @@
+manuscript_id,tradition,folio,canvas_index,unit_type,boundary_signal,body_form,text_image_relation,mixed_prose_diagram_folio,has_circular_structure,circular_text_regime,confidence,notes
+UPENN_DIOSCORIDES,dioscorides,1r,2,plant_plate,blank_space,label_sequence,inside_figure,no,no,short_labels,certain,Full-page botanical drawings with short red/black labels; no prose
+UPENN_DIOSCORIDES,dioscorides,2r,4,plant_plate,blank_space,label_sequence,inside_figure,no,no,short_labels,certain,Botanical drawing with short labels + top note; no prose
+UPENN_DIOSCORIDES,dioscorides,10r,20,plant_plate,blank_space,label_sequence,inside_figure,no,no,short_labels,certain,Botanical drawings with short red labels; no prose
+UPENN_DIOSCORIDES,dioscorides,20r,40,index_list,rubric,list,unrelated,no,no,short_labels,certain,Numbered index list (195-219) with red numbers; no illustrations
+UPENN_DIOSCORIDES,dioscorides,39 [=50r],100,herbal_prose,initial,prose,unrelated,no,no,none,certain,Numbered herbal prose chapters (146-147) with large red initials; no figures
+UPENN_DIOSCORIDES,dioscorides,107 [=80r],160,herbal_prose,initial,prose,unrelated,no,no,none,certain,"Numbered herbal prose chapters (196, 297-300) with large red initials; no figures"
+OXF_ST_JOHNS_17,astro_cosmo,fol. 7v,24,cosmological_wheel,colour,mixed_diagram_prose,inside_figure,yes,yes,mixed_ring_labels_and_blocks,certain,Byrhtferth diagram: circular/diamond rings with multi-word labels and short prose blocks
+OXF_ST_JOHNS_17,astro_cosmo,fol. 13r,35,treatise_plus_diagram,initial,mixed_diagram_prose,integrated,yes,no,short_labels,certain,Prose treatise + connected circular schematic diagram on same page
+OXF_ST_JOHNS_17,astro_cosmo,fol. 37v,84,planetary_rota_in_prose,colour,mixed_diagram_prose,inside_figure,yes,yes,continuous_circular_text,certain,Concentric planetary rota with continuous circular text embedded in prose treatise
+OXF_ST_JOHNS_17,astro_cosmo,fol. 39r,87,treatise_plus_diagram,initial,mixed_diagram_prose,integrated,yes,yes,short_labels,certain,Prose treatise + circular spheres diagram at bottom
+OXF_ST_JOHNS_17,astro_cosmo,fol. 40v,90,wind_rota_plus_lists,colour,mixed_diagram_prose,inside_figure,yes,yes,radial_and_ring_labels,certain,12-sector circular wind rota + prose above + marginal prognostications
+OXF_ST_JOHNS_17,astro_cosmo,fol. 175r,359,medical_recipes,initial,recipe_formula,unrelated,no,no,none,certain,2-col medical recipes with red rubricated initials
+BAV_PAL_LAT_1452,astro_cosmo,3r,10,computus_treatise,initial,prose,unrelated,no,no,none,certain,Computus prose with large historiated initial and marginal glosses
+BAV_PAL_LAT_1452,astro_cosmo,55r,114,quadrant_diagram,colour,label_sequence,inside_figure,no,yes,radial_arc_text,certain,Quadrant arc diagram with curved radial scales and text labels
+BAV_PAL_LAT_1452,astro_cosmo,98v,205,kalendarium_table,colour,table,integrated,no,no,none,certain,Astronomical calendar table with red/black columns
+BAV_PAL_LAT_1452,astro_cosmo,127v,263,bloodletting_diagram,colour,label_sequence,inside_figure,no,no,numbered_callouts,certain,Aderlassmann with numbered callouts (1-29) keyed to external text
+BAV_PAL_LAT_1452,astro_cosmo,185r,380,rota_annorum,colour,mixed_diagram_prose,inside_figure,yes,yes,periodic_letter_number_rings,certain,Rota annorum concentric letter/number rings + rubricated prose/keys below
+BAV_PAL_LAT_1452,astro_cosmo,185v,381,rota_lunationum,colour,mixed_diagram_prose,inside_figure,yes,yes,periodic_month_rings,certain,Rota lunationum concentric lunar/month rings + prose below
+OXF_ASHMOLE_399,med_diag,fol. 1r,4,medical_treatise,initial,prose,unrelated,no,no,none,certain,2-col medical treatise with rubricated initials
+OXF_ASHMOLE_399,med_diag,fol. 18v,39,medical_treatise,initial,prose,unrelated,no,no,none,certain,3-col anatomical treatise text with rubricated initials
+OXF_ASHMOLE_399,med_diag,fol. 19r,40,anatomical_figure_plus_prose,initial,mixed_diagram_prose,integrated,yes,no,short_labels_and_prose,certain,Full-page anatomical figure (Nine-figure series) with prose blocks and labels
+OXF_ASHMOLE_399,med_diag,fol. 21r,44,anatomical_figure_plus_prose,initial,mixed_diagram_prose,integrated,yes,no,short_labels_and_prose,certain,Full-page anatomical figure with prose blocks and labels
+OXF_ASHMOLE_399,med_diag,fol. 24r,50,treatise_with_inline_diagrams,initial,mixed_diagram_prose,integrated,yes,no,short_labels,certain,2-col medical prose with two inline organ diagrams
+OXF_ASHMOLE_399,med_diag,fol. 33r,68,narrative_medical_scenes,blank_space,illustration_only,integrated,no,no,none,certain,Full-page medical scenes without text
+CAM_CAIUS_190_223,med_diag,2r,4,anatomical_figure_plus_prose,rubric,mixed_diagram_prose,integrated,yes,no,short_labels,certain,Anatomical figure with labels + prose blocks at top/bottom
+CAM_CAIUS_190_223,med_diag,3r,6,anatomical_figure_plus_prose,blank_space,mixed_diagram_prose,integrated,yes,no,short_labels,certain,Anatomical skeleton figure with labels + prose block at bottom
+CAM_CAIUS_190_223,med_diag,5v,11,anatomical_diagram,colour,label_sequence,inside_figure,no,no,short_labels,certain,Schematic anatomical diagram with short labels only
+CAM_CAIUS_190_223,med_diag,6r,12,anatomical_diagram,colour,label_sequence,inside_figure,no,no,short_labels,certain,Schematic anatomical diagram with short labels only
+CAM_CAIUS_190_223,med_diag,10r,20,medical_recipes,initial,recipe_formula,unrelated,no,no,none,certain,Medical recipes with large red initials and marginal Nota
+CAM_CAIUS_190_223,med_diag,43v,87,treatise_colophon_recipes,initial,recipe_formula,unrelated,no,no,none,certain,Prose/colophon + recipes with red rubricated initials
