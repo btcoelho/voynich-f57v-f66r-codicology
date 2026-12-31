@@ -1,0 +1,202 @@
+{
+  "rule_rates": {
+    "Rule1_no_q_anywhere_MultiLabel_pct": 100.0,
+    "Rule1_no_q_anywhere_ShortProse_pct": 72.6,
+    "Rule1_and_2_joint_MultiLabel_pct": 76.7,
+    "Rule1_and_2_joint_ShortProse_pct": 34.6
+  },
+  "TaskA1_MultiLabel_vs_ShortProse_2to4w": {
+    "LOQO_Leave_One_Quire_Out": {
+      "n_pos": 43,
+      "n_neg": 471,
+      "oof_AUC": 0.6175,
+      "folio_boot_ci95": [
+        0.5504,
+        0.6886
+      ],
+      "per_quire_AUC": {
+        "A": {
+          "n_pos": 1,
+          "n_neg": 43,
+          "AUC": 0.8837
+        },
+        "C": {
+          "n_pos": 1,
+          "n_neg": 38,
+          "AUC": 0.8684
+        },
+        "H": {
+          "n_pos": 2,
+          "n_neg": 5,
+          "AUC": 0.75
+        },
+        "I": {
+          "n_pos": 12,
+          "n_neg": 42,
+          "AUC": 0.5357
+        },
+        "M": {
+          "n_pos": 9,
+          "n_neg": 37,
+          "AUC": 0.8243
+        },
+        "O": {
+          "n_pos": 7,
+          "n_neg": 14,
+          "AUC": 0.8163
+        },
+        "S": {
+          "n_pos": 5,
+          "n_neg": 8,
+          "AUC": 0.5125
+        },
+        "T": {
+          "n_pos": 1,
+          "n_neg": 41,
+          "AUC": 0.8537
+        }
+      }
+    },
+    "LFO_5fold_by_Folio": {
+      "n_pos": 43,
+      "n_neg": 471,
+      "oof_AUC": 0.7196,
+      "folio_boot_ci95": [
+        0.6563,
+        0.785
+      ],
+      "per_quire_AUC": null
+    }
+  },
+  "TaskA2_MultiLabel_vs_AllProse_ge2w": {
+    "LOQO_Leave_One_Quire_Out": {
+      "n_pos": 43,
+      "n_neg": 4047,
+      "oof_AUC": 0.8049,
+      "folio_boot_ci95": [
+        0.7672,
+        0.8425
+      ],
+      "per_quire_AUC": {
+        "A": {
+          "n_pos": 1,
+          "n_neg": 220,
+          "AUC": 0.8568
+        },
+        "C": {
+          "n_pos": 1,
+          "n_neg": 218,
+          "AUC": 0.8853
+        },
+        "H": {
+          "n_pos": 2,
+          "n_neg": 142,
+          "AUC": 0.8099
+        },
+        "I": {
+          "n_pos": 12,
+          "n_neg": 66,
+          "AUC": 0.6465
+        },
+        "J": {
+          "n_pos": 3,
+          "n_neg": 18,
+          "AUC": 0.7315
+        },
+        "M": {
+          "n_pos": 9,
+          "n_neg": 779,
+          "AUC": 0.9576
+        },
+        "O": {
+          "n_pos": 7,
+          "n_neg": 155,
+          "AUC": 0.8719
+        },
+        "S": {
+          "n_pos": 5,
+          "n_neg": 135,
+          "AUC": 0.8541
+        },
+        "T": {
+          "n_pos": 1,
+          "n_neg": 1038,
+          "AUC": 0.9359
+        }
+      }
+    },
+    "LFO_5fold_by_Folio": {
+      "n_pos": 43,
+      "n_neg": 4047,
+      "oof_AUC": 0.8482,
+      "folio_boot_ci95": [
+        0.8151,
+        0.8802
+      ],
+      "per_quire_AUC": null
+    }
+  },
+  "TaskB_MultiLabel_vs_SoloLabel_with_Rule3": {
+    "LOQO_Leave_One_Quire_Out": {
+      "n_pos": 43,
+      "n_neg": 524,
+      "oof_AUC": 0.3987,
+      "folio_boot_ci95": [
+        0.3047,
+        0.4912
+      ],
+      "per_quire_AUC": {
+        "A": {
+          "n_pos": 1,
+          "n_neg": 1,
+          "AUC": 0.5
+        },
+        "H": {
+          "n_pos": 2,
+          "n_neg": 54,
+          "AUC": 0.4213
+        },
+        "I": {
+          "n_pos": 12,
+          "n_neg": 72,
+          "AUC": 0.4265
+        },
+        "J": {
+          "n_pos": 3,
+          "n_neg": 9,
+          "AUC": 0.4074
+        },
+        "K": {
+          "n_pos": 2,
+          "n_neg": 16,
+          "AUC": 0.4531
+        },
+        "M": {
+          "n_pos": 9,
+          "n_neg": 116,
+          "AUC": 0.4828
+        },
+        "O": {
+          "n_pos": 7,
+          "n_neg": 77,
+          "AUC": 0.462
+        },
+        "S": {
+          "n_pos": 5,
+          "n_neg": 145,
+          "AUC": 0.4938
+        }
+      }
+    },
+    "LFO_5fold_by_Folio": {
+      "n_pos": 43,
+      "n_neg": 524,
+      "oof_AUC": 0.3675,
+      "folio_boot_ci95": [
+        0.2882,
+        0.4552
+      ],
+      "per_quire_AUC": null
+    }
+  }
+}
