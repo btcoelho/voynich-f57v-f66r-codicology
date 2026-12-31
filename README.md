@@ -171,6 +171,10 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
    - **Blind out-of-sample prediction (trained strictly on `{f49v, f66r, f76r}`, no threshold retuning):** **Fails** both forward (`documentary layout → 1-char regime`: `AUC = 0.5385`, `n=38`; `doc_score >= 3` selects `24` folios of which `23/24` have `0` `L0` signs) and reverse (`pct_1char >= 80% → extensive prose`: `AUC = 0.6333`, precision `0.50` = `f75v` hit, `f57v` false positive).
    - **4-class function controls:** Descriptively, Marginal Apparatus (`n=3`: `97.8%` 1-char, `mean_nonp_len = 1.65`, `100%` `$X`, `pred_ord = 0.5873`) separates cleanly from Diagrammatic Rings/Labels (`n=28`: `35.1%` 1-char, `5.14`, `pred_ord = 1.3998`), Balneological Labels (`n=10`: `5.84`, `0.0%` `$X`), and Pure Extensive Prose (`n=48`: `2.1%` `$X`, `0` `nonp_12`).
    - **Spatial & sequential organization:** `f66r` (`n=30`) is a contiguous vertical block (`step1_frac = 0.862`, `mean_step = 1.14`), whereas `f49v` (`20`), `f76r` (`9`), and `f75v` (`6`) are spaced marginal entries (`step1_frac = 0.0–0.20`, `mean_step = 1.80–4.12`). None of the four sequences exhibits above-chance adjacent repeats or lag `1–3` periodicity (`p = 0.0896–0.5226`).
+20. **Module 8 — Physics of the Line: Double Dissociation Across Hand, Function & 0%-EVA Visual Ink ([`scripts/exp_mod8_physics_of_the_line.py`](scripts/exp_mod8_physics_of_the_line.py), [`results/mod8_physics_of_the_line.json`](results/mod8_physics_of_the_line.json)):**
+   - **Synthetic calibration gate (`400` simulated books):** Distinguishes `S0` (none, `100%`), `S1` (global line-space, `99%`), `S2` (hand-dependent, `100%`), and `S3` (function-dependent, `100%`) before scoring the Voynich.
+   - **Double dissociation (Round 7 `m/g` effect × Hand × Function):** Replicates `alxbouchard`'s Round 7 Currier B gap (`+16.59 pp`, `72/82` folios), but proves the paragraph-continuation gap is **hand-specific (`H2` `+11.69 pp`, `H3` `+21.01 pp`)** and **absent** in `H1` (`+0.66 pp`), `H4` (`-1.38 pp`), and `H5` (`+0.74 pp`, despite `H5` being Currier B) — `H3 − H1 = +22.00 pp` (`[13.50, 33.28]`, `p < 0.001`), `H2 − H1 = +11.87 pp` (`[1.11, 27.52]`, `p = 0.013`) in `1,000` quire-cluster bootstraps. Conversely, the drop from `Prose` to `Labels/Rings` is **transversal across all hands** (`H1` `13.36% → 8.55%`, `H2` `15.95% → 0.00%`, `H4` `23.81% → 8.06–10.83%`, `H5` `24.36% → 1.96%`).
+   - **0%-EVA physical realization (`144/148` aligned folios, median `0.863` comp/EVA char):** Paired within-folio `Full-width (≥85%) − Short (<70%)` (`n=50`) shows **no horizontal compression** (`d_bw = +0.385 px`, `p = 0.640`), but a height jump **`d_bh = +1.675 px`** (`[+0.045, +3.314]`, `p = 0.050`). By Hand: **`H1`** (`n=32`) is flat (`d_bh = +0.559 px`, `d_bw = +0.712 px`), **`H2`** (`n=14`) drives the `Full−Short` height jump (**`d_bh = +3.334 px`**, `[+0.281, +6.535]`), and **`H3`** (`n=23` full-width) shows strong horizontal narrowing (**`d_bw = -3.376 px`**, `[-4.285, -2.498]`, `d_aspect = -0.390`).
 
 ---
 
@@ -222,6 +226,7 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_mod6c_repertoire_and_context.py
    python3 scripts/exp_mod6d_robustness_checks.py
    python3 scripts/exp_mod7_integrated_documentary_test.py
+   python3 scripts/exp_mod8_physics_of_the_line.py
    ```
 
 ## Author & Acknowledgments
