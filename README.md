@@ -144,6 +144,10 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
    - **EVA Morphology (`307` loci):** Graphic Function accounts for larger unique out-of-sample $R^2$ than Hand on `start_q` (`+0.1563` vs. `+0.0708`), `has_chsh` (`+0.1075` vs. `+0.0388`), and `end_ary` (`+0.1514` vs. `-0.0111`). However, **class-exclusion sensitivity** shows this effect is **not transversal across all 4 classes**: excluding `C` or `R` preserves/increases $\Delta R^2$ (`+0.147` to `+0.212`), whereas excluding `P` (`n = 76`) or `L` (`n = 269`) collapses $\Delta R^2$ to `~0` (`-0.062` to `+0.018`), proving it is driven specifically by the **`Prose (P) ↔ Labels (L)`** polarity.
    - **Visual Glyphs (`175` folios):** Scribe Hand dominates closed loops (`hole`: unique Hand `+0.2947` LFO, `+0.1654` after `EVA+Func`) and glyph height (`bh`: `+0.0816`), while stroke `thickness` is invariant (`1.21–1.28` px, $R^2 \le 0$).
    - **No significant visual residual after `EVA + Hand`:** The apparent `+2.35%–3.15%` visual residual of Graphic Function (`4C`) **crosses zero in `1,000` folio/quire bootstraps** (`solidity`: `[-0.0351, +0.0996]`, $p = 0.187$ LFO; `LQO` $p = 0.094–0.583$) and drops by half (`0.0315 → 0.0152`) when dropping the single influential folio `f57v`. Observation levels (`307` loci, `175` folios, `18` quires, `1` folio `f57v` in Hand 1) are kept strictly distinct.
+13. **Module 5 — Manuscript Functional Map & Cross-Section Anomalies ([`scripts/exp_mod5_functional_map_and_anomalies.py`](scripts/exp_mod5_functional_map_and_anomalies.py), [`results/mod5_functional_map.json`](results/mod5_functional_map.json)):**
+   - **Cross-section functional gradient (`224` folios, zero new metrics):** Mean EVA ordinal score progresses smoothly from Prose sections (`H` `0.664`, `T` `0.752`, `B` `0.754`, `S` `0.808`) through Pharmaceutical (`P` `0.921`, `true_ord = 0.297`) to Diagrams (`C` `1.269`, `A` `1.319`, `Z` `1.480`).
+   - **Two opposite recurring anomaly families:** (a) *Label-like non-diagram pages*, led by **`f99v`** (`Q=S, H=1, I=P`, `pred = 1.701`, `resid = +0.859`) and pure-prose outliers (`f24v` `1.280`, `f48r` `1.261`, `f23v` `1.235`, `f105v` `1.195`, `f40r` `1.193`, `f84v` `1.110`); (b) *Prose-body + marginal-column apparatus pages* (`f49v` `pred = 0.451`, `L0=26, X=S`; `f76r` `0.545`, `L0=9, X=S`; `f66r` `0.766`, `L0=49, X=O`) recurring across 3 quires and 3 hands (`H1, H2, H5`).
+   - **Production seams:** While `65` special folios overall show only modest enrichment at quire boundaries (`16.9%` vs. `15.6%`) and section transitions (`23.1%` vs. `18.8%`), `6/8` key marginal-bridge folios (`f57v`, `f58r/v`, `f66r`, `f75v`, `f76r`) sit directly at section transitions.
 
 ---
 
@@ -187,6 +191,7 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_mod3f1_statistical_audit.py
    python3 scripts/exp_mod4_variance_decomposition.py
    python3 scripts/exp_mod4b_audit.py
+   python3 scripts/exp_mod5_functional_map_and_anomalies.py
    ```
 
 ## Author & Acknowledgments
