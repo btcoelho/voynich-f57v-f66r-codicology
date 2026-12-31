@@ -181,6 +181,8 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
    - **Test 1 (`H2` `Full − Short` height jump with vs. without `m/g`):** Holds on the **median** (`+3.411 px`, `CI [+0.069, +6.437]`, `p = 0.046`) as well as the mean (`+3.334 px`, `p = 0.018`), with weak correlation to folio `m/g` rate (`r = 0.289`). Because `m/g` occurs on only `15.95%` of `H2` continuing lines, shifting the median proves non-`m/g` full-width lines in `H2` are also taller at the right margin.
    - **Test 2 (`H3` outside `Q=T` + Study 146 overhead-space proxy across `H1–H3`):** `H3`'s `m/g` gap survives 100% outside Quire `T` (`+27.93 pp`, `8/9` folios, `29.60%` vs. `0.00%`). Study 146's overhead-space `p/f` shift (`prev_line ≤ 4` vs. `≥ 7` tokens on `<%>` lines) is **null in `H1` (`-1.2 pp`)**, **strong in `H2` (`+16.3 pp`)** and **`H3` in `Q=T` (`+13.0 pp`)**, and positive in **`H3` outside `Q=T` (`+10.0 pp`)**, confirming Level 2 (scribe-dependent adaptation).
    - **Direct physical line-aligned checks ([`scripts/exp_mod8e_fast_physical_checks.py`](scripts/exp_mod8e_fast_physical_checks.py), [`results/mod8e_direct_physical_checks.json`](results/mod8e_direct_physical_checks.json)):** Across `41` DP-aligned folios (`r >= 0.65`), `H2` `non-m/g` full-width lines (`n=38`, `+1.479 px`) match `m/g` lines (`n=8`, `+1.419 px`) and both paired folios (`f39v`, `f46r`) are positive (`+1.637 px`), while Study 146's `±60 px` physical test yields `+23.7 pp` in `H3_in_QT` vs. `+7.3 pp` in `H1` (`n=9` open sites; `H2` `n=3` and `H3_out_QT` `n=1` underpowered).
+22. **Hand × Function × Quire × Section Matrix ([`scripts/build_hand_function_matrix.py`](scripts/build_hand_function_matrix.py), [`results/hand_function_matrix.json`](results/hand_function_matrix.json)):**
+   - **Cross-hand functional invariance (Level 1):** Despite different prose baselines across `H1–H5`, shifting from `Prosa` to `Rotulos/Diagramas` moves in the same direction across all hands with sufficient non-prose: `q-` drops (`H1`: `10.05% → 0.40%`, `H2`: `19.70% → 2.50%`, `H4`: `6.39% → 0.87%`/`2.18%`), `-ary/-aly/-oly` rises in labels (`H1`: `0.92% → 9.27%`, `H2`: `1.32% → 10.00%`, `H4`: `2.40% → 7.83%`; `H5` annotations `f66r`: `11.11%`), `no_chsh` rises (`+3.50` to `+29.57 pp`), and `m/g` line-end drops (`H1`, `H2`, `H4`, `H5`). (`H3` has `11,739` prose tokens vs. only `3` label and `2` annotation tokens.)
 
 ---
 
@@ -237,6 +239,7 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_mod8c_confirmatory_two_tests.py
    python3 scripts/exp_mod8e_fast_physical_checks.py
    python3 scripts/reproduce_two_level_consolidation.py
+   python3 scripts/build_hand_function_matrix.py
    ```
 
 ## Author & Acknowledgments
