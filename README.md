@@ -180,6 +180,7 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
 21. **Module 8C — Confirmatory Two-Test Audit of the Two-Level Hypothesis ([`scripts/exp_mod8c_confirmatory_two_tests.py`](scripts/exp_mod8c_confirmatory_two_tests.py), [`results/mod8c_confirmatory_two_tests.json`](results/mod8c_confirmatory_two_tests.json)):**
    - **Test 1 (`H2` `Full − Short` height jump with vs. without `m/g`):** Holds on the **median** (`+3.411 px`, `CI [+0.069, +6.437]`, `p = 0.046`) as well as the mean (`+3.334 px`, `p = 0.018`), with weak correlation to folio `m/g` rate (`r = 0.289`). Because `m/g` occurs on only `15.95%` of `H2` continuing lines, shifting the median proves non-`m/g` full-width lines in `H2` are also taller at the right margin.
    - **Test 2 (`H3` outside `Q=T` + Study 146 overhead-space proxy across `H1–H3`):** `H3`'s `m/g` gap survives 100% outside Quire `T` (`+27.93 pp`, `8/9` folios, `29.60%` vs. `0.00%`). Study 146's overhead-space `p/f` shift (`prev_line ≤ 4` vs. `≥ 7` tokens on `<%>` lines) is **null in `H1` (`-1.2 pp`)**, **strong in `H2` (`+16.3 pp`)** and **`H3` in `Q=T` (`+13.0 pp`)**, and positive in **`H3` outside `Q=T` (`+10.0 pp`)**, confirming Level 2 (scribe-dependent adaptation).
+   - **Direct physical line-aligned checks ([`scripts/exp_mod8e_fast_physical_checks.py`](scripts/exp_mod8e_fast_physical_checks.py), [`results/mod8e_direct_physical_checks.json`](results/mod8e_direct_physical_checks.json)):** Across `41` DP-aligned folios (`r >= 0.65`), `H2` `non-m/g` full-width lines (`n=38`, `+1.479 px`) match `m/g` lines (`n=8`, `+1.419 px`) and both paired folios (`f39v`, `f46r`) are positive (`+1.637 px`), while Study 146's `±60 px` physical test yields `+23.7 pp` in `H3_in_QT` vs. `+7.3 pp` in `H1` (`n=9` open sites; `H2` `n=3` and `H3_out_QT` `n=1` underpowered).
 
 ---
 
@@ -234,6 +235,7 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_mod8_physics_of_the_line.py
    python3 scripts/exp_mod8b_audit.py
    python3 scripts/exp_mod8c_confirmatory_two_tests.py
+   python3 scripts/exp_mod8e_fast_physical_checks.py
    ```
 
 ## Author & Acknowledgments
