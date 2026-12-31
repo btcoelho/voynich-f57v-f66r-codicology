@@ -110,6 +110,11 @@ Para enquadrar `f57v` e `f66r` no códice completo (`226` fólios, `18` cadernos
 4. **Módulo 3 — Generalização Fora da Amostra ([`scripts/exp_mod3_grammar_generalization.py`](scripts/exp_mod3_grammar_generalization.py), [`results/mod3_generalization.json`](results/mod3_generalization.json)):**
    - ***Leave-Folios-Out* (`5-fold` por fólio):** **`93.70%`** de exatidão por *locus* (`P` vs. `L`, `n = 270`), ordenando *loci* nunca vistos ao longo de `P (-0.7252) < C (+0.0459) < R (+0.2106) < L (+0.5177)`.
    - ***Leave-One-Hand-Out* e *Leave-One-Family-Out*:** generaliza ao excluir a **Mão 4** (`P -0.3571 < C +0.0436 < R +0.2381 < L +0.7102`), a **Mão 2**, ou famílias inteiras (`Z`, `A`, `C`). Ao excluir a **Mão 1**, `f57v.Cc` dispara para `+1.7847` (extremo do polo `L`).
+5. **Auditoria Independente da Gramática Gráfica ([`scripts/audit_graphic_grammar.py`](scripts/audit_graphic_grammar.py), [`results/audit_graphic_grammar_results.json`](results/audit_graphic_grammar_results.json)):**
+   - ***Type-disjoint* (`0%` sobreposição lexical):** removendo todas as palavras vistas no treino, a exatidão por *locus* mantém-se em **`91.07%`** (`n = 224`) e `P (-0.5648) < C (+0.1336) < R (+0.3324) ≈ L (+0.3346)`.
+   - **Classificadores elementares:** apenas **`2` características (`start_q` + `has_chsh`)** atingem **`90.00%`** (`4` características: `90.74%`; NB completo de `17`: `93.70%`).
+   - **Estabilidade:** mantém-se nas variantes de leitura `ZL3b` (`92.48%–93.70%`) e em critérios mais estritos (`95.40%–97.79%`, incluindo `1` *locus* por fólio).
+   - **Validação independente `P–C–R–L`:** a ordenação relativa `P < C < R < L` mantém-se em todos os *splits* independentes (pares → ímpares `94.44%`; não-diagramas `H,B,P,S` → diagramas `A,C,Z` **`91.30%`**), mas ímpares → pares (`82.10%`) mostra que o limiar absoluto `0` depende da calibração do treino (`P -1.2181 < C -0.8107 < R -0.7552 < L -0.2538`).
 
 ---
 

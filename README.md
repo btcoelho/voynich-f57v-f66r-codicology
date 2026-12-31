@@ -113,6 +113,11 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
 4. **Module 3 — Out-of-Distribution Generalization ([`scripts/exp_mod3_grammar_generalization.py`](scripts/exp_mod3_grammar_generalization.py), [`results/mod3_generalization.json`](results/mod3_generalization.json)):**
    - **Leave-Folios-Out (5-fold by folio):** **`93.70%`** locus-level `P` vs. `L` accuracy (`n = 270`), ordering unseen loci monotonically: `P (-0.7252) < C (+0.0459) < R (+0.2106) < L (+0.5177)`.
    - **Leave-One-Hand-Out & Leave-One-Family-Out:** Generalizes when excluding **Hand 4** (`P -0.3571 < C +0.0436 < R +0.2381 < L +0.7102`), **Hand 2**, or entire diagram families (`Z`, `A`, `C`). Excluding **Hand 1** places `f57v.Cc` at `+1.7847` (extreme `L`-pole outlier).
+5. **Independent Audit of Graphic Grammar ([`scripts/audit_graphic_grammar.py`](scripts/audit_graphic_grammar.py), [`results/audit_graphic_grammar_results.json`](results/audit_graphic_grammar_results.json)):**
+   - **Type-disjoint (`0%` vocabulary overlap):** Removing all word types seen during training retains **`91.07%`** locus-level accuracy (`n = 224`) and `P (-0.5648) < C (+0.1336) < R (+0.3324) ≈ L (+0.3346)`.
+   - **Elementary baselines:** Just **`2` features (`start_q` + `has_chsh`)** already reach **`90.00%`** locus accuracy (`4` features: `90.74%`; full `17`-feature NB: `93.70%`).
+   - **Stability:** Holds across `ZL3b` reading variants (`92.48%–93.70%`) and stricter locus criteria (`95.40%–97.79%`, including `1` locus per folio).
+   - **Independent `P–C–R–L` validation:** The relative ordering `P < C < R < L` holds in all independent splits (even-to-odd quires `94.44%`; non-diagrams `H,B,P,S` → diagrams `A,C,Z` **`91.30%`**), though odd-to-even quires (`82.10%`) reveals that the absolute `0` threshold depends on training calibration (`P -1.2181 < C -0.8107 < R -0.7552 < L -0.2538`).
 
 ---
 
@@ -145,6 +150,7 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/build_diagram_catalog.py
    python3 scripts/exp_mod2b_geometry_controls.py
    python3 scripts/exp_mod3_grammar_generalization.py
+   python3 scripts/audit_graphic_grammar.py
    ```
 
 ## Author & Acknowledgments
