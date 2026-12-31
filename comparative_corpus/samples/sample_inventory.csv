@@ -1,0 +1,14 @@
+﻿manuscript_id,section,folio_or_range,target_content,known_features,planned_observation,image_status
+CUL_KK_6_33,Part 2,1:1r-1:14v,astronomical tables/calendar,single-column text and tables; one scribe,diagram/table + text,IIIF canvas selection pending
+CUL_KK_6_33,Part 3,2:1r-2:10v,recipe accumulation in opening quire,multiple hands; blank leaves filled; later additions,"recipe units, additions, spacing",IIIF canvas selection pending
+CUL_KK_6_33,Part 3,2:29r onward,numbered recipes,later numbering to aid retrieval,entry indexing / navigation,IIIF canvas selection pending
+TRIN_O_9_10,Herbal-lapidary core,89r-113r,combined herbal and lapidary,14th-century core embedded in 15th-century compilation,plant entries and images,IIIF canvas selection pending
+TRIN_O_9_10,Diagram,75v,Sphere of Apuleius / prognosticatory circle,red-ink circular diagram with French text,diagram labels / text placement,IIIF canvas selection pending
+TRIN_O_9_10,Diagram,76r,Zodiac Man,full-page diagram; signs named on body,body labels / positional structure,IIIF canvas selection pending
+TRIN_O_9_10,Herbal,89r-108r,verse herbal,"Macer Floridus, Henry of Huntingdon and other verse passages",continuous verse vs discrete entries,IIIF canvas selection pending
+BL_EGERTON_747,Tractatus de herbis,1r-106v,Latin illustrated herbal,"two columns, up to 55 lines",entry structure / plant image relation,IMAGES RESTRICTED
+BL_EGERTON_747,Plant image section,106v-109r,plant images,separate image section,image-only vs integrated text,IMAGES RESTRICTED
+CUL_EE_1_15,f.11r,canvas 28 / viewer page 29,mnemonic + zodiac man + recipe,mixed content on one leaf,diagram/text co-location,CUDL canvas/image ref known; download pending
+CUL_DD_6_9,recipe sample,folios to select after catalogue extraction,medical/cosmetic/culinary/household recipes,rubrics sometimes Greek-lettered,recipe boundaries and rubric position,IIIF canvas selection pending
+CUL_EE_6_41,recipe sample,folios to select after catalogue extraction,user-selected Curious Cures control,metadata pending,recipe boundaries and rubric position,IIIF canvas selection pending
+BNF_LAT_6823,illustrated herbal,f.1r plus stratified folios 1-179,illustrated Liber de herbis et plantis,249 folios; painted illustrations on most folios 1-179,"labels/plant-image relation, entry boundaries",OPEN IIIF

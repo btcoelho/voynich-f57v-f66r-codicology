@@ -1,0 +1,30 @@
+CORPUS TEXT SAMPLE — transcription excerpts from public catalogue records
+Version: 0.1.0
+Important: these are catalogue incipits/rubrics, not newly transcribed manuscript text. Preserve catalogue spelling and uncertainty.
+
+CUL MS Kk.6.33
+- f. 2:44r, incipit of wound treatise: "The furst for to spek of a wound in general i thynk to begyn at a newe wound made in flech..."
+- f. 2:70v, incipit of distillation recipes: "A gode watir for eche maner siknes: Take cloue de gilofre..."
+- f. 2:86r, rubric: "ffomentaciones"
+- f. 2:87v, rubric: "De maturatiuis"
+
+Trinity College MS O.9.10
+- f. 27r, rubric: "Incipit liber Antidotarij Nicholi mesue Rasis et Galieni"
+- f. 50r, rubric: "Effectus herbarum Cirurgie"
+- f. 52r, rubric: "Incipit Tabula super Auicennam"
+- f. 67r, rubric: "Incipiunt Pronosticaciones et ffortuna cuiuscumque persone secundum signa Zodiaci"
+
+Cambridge UL MS Dd.6.9
+- Catalogue description: collection of medical, cosmetic, culinary and household recipes; recipe headers often feature words written in Greek letters.
+- No incipit copied into this sample until exact catalogue item and transcription are extracted.
+
+British Library Egerton MS 747
+- Catalogue identifies ff. 1r-106v as Tractatus de herbis; no verified open diplomatic transcription has been included in this package.
+- Do not silently substitute Latin 6823 text for Egerton 747.
+
+BnF Latin 6823
+- Catalogue title: "Manfredus de Monte Imperiali, Liber de herbis et plantis; De avibus et piscibus; ... antidotarius; ... Synonyma..."
+- This is a separate manuscript and must remain a substitute/comparator, not be conflated with Egerton 747.
+
+Curious Cures IDs MS-EE-00006-00041, MS-EE-00001-00015, MS-DD-00006-00009
+- Transcription data not yet downloaded or validated in this package.

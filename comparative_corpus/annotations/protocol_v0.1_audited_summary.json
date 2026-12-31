@@ -1,0 +1,110 @@
+{
+  "n_total_coding_rows": 237,
+  "n_visually_audited_folios": 48,
+  "by_unit_type": {
+    "plant_entry": 22,
+    "diagram_label": 3,
+    "table_entry": 6,
+    "recipe": 13,
+    "continuous_treatise": 4
+  },
+  "by_boundary_signal": {
+    "initial": 20,
+    "blank_space": 10,
+    "colour": 8,
+    "rubric": 6,
+    "paragraph_break": 4
+  },
+  "by_body_form": {
+    "prose": 10,
+    "label_sequence": 9,
+    "verse": 10,
+    "table": 6,
+    "recipe_formula": 13
+  },
+  "by_text_image_relation": {
+    "integrated": 12,
+    "below": 6,
+    "inside_figure": 3,
+    "unrelated": 27
+  },
+  "by_manuscript_stratum": {
+    "BL_EGERTON_747|Plant_images_106v_109r": {
+      "n": 6,
+      "unit_type": "plant_entry",
+      "boundary_signal": "blank_space",
+      "body_form": "label_sequence",
+      "text_image_relation": "below"
+    },
+    "BL_EGERTON_747|Tractatus_de_herbis_1r_106v": {
+      "n": 6,
+      "unit_type": "plant_entry",
+      "boundary_signal": "initial",
+      "body_form": "prose",
+      "text_image_relation": "integrated"
+    },
+    "CUL_DD_6_9|Control_recipes_1r_50v": {
+      "n": 3,
+      "unit_type": "recipe",
+      "boundary_signal": "blank_space",
+      "body_form": "recipe_formula",
+      "text_image_relation": "unrelated"
+    },
+    "CUL_EE_1_15|Control_recipes_1r_50v": {
+      "n": 4,
+      "unit_type": "recipe",
+      "boundary_signal": "paragraph_break",
+      "body_form": "recipe_formula",
+      "text_image_relation": "unrelated"
+    },
+    "CUL_EE_1_15|Mixed_leaf_11r": {
+      "n": 1,
+      "unit_type": "diagram_label",
+      "boundary_signal": "blank_space",
+      "body_form": "label_sequence",
+      "text_image_relation": "inside_figure"
+    },
+    "CUL_EE_6_41|Control_medical_1r_50v": {
+      "n": 4,
+      "unit_type": "continuous_treatise",
+      "boundary_signal": "initial",
+      "body_form": "prose",
+      "text_image_relation": "unrelated"
+    },
+    "CUL_KK_6_33|Part2_astro_tables_1_1r_14v": {
+      "n": 6,
+      "unit_type": "table_entry",
+      "boundary_signal": "colour",
+      "body_form": "table",
+      "text_image_relation": "integrated"
+    },
+    "CUL_KK_6_33|Part3_numbered_recipes_2_29r_onward": {
+      "n": 3,
+      "unit_type": "recipe",
+      "boundary_signal": "rubric",
+      "body_form": "recipe_formula",
+      "text_image_relation": "unrelated"
+    },
+    "CUL_KK_6_33|Part3_recipes_2_1r_10v": {
+      "n": 3,
+      "unit_type": "recipe",
+      "boundary_signal": "rubric",
+      "body_form": "recipe_formula",
+      "text_image_relation": "unrelated"
+    },
+    "TRIN_O_9_10|Diagrams_75v_76r": {
+      "n": 2,
+      "unit_type": "diagram_label",
+      "boundary_signal": "colour",
+      "body_form": "label_sequence",
+      "text_image_relation": "inside_figure"
+    },
+    "TRIN_O_9_10|Herbal_lapidary_89r_113r": {
+      "n": 10,
+      "unit_type": "plant_entry",
+      "boundary_signal": "initial",
+      "body_form": "verse",
+      "text_image_relation": "unrelated"
+    }
+  }
+}

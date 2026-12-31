@@ -294,7 +294,18 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_m14_clean_vellum_segmentation.py
    python3 scripts/exp_m13d_rebuild_pigment_units.py
    python3 scripts/exp_m13d_m13e_audit_verdict.py
+   python3 scripts/exp_m15_cross_corpus_boundary_comparison.py
+   python3 scripts/exp_m16_external_vs_internal_matrix.py
+   python3 scripts/exp_m17_three_regime_structural_alignment.py
    ```
+
+### M15–M17 — Medieval Comparative Corpus (`48` Visually Audited Folios) & Three-Regime Alignment
+- **Audited Comparative Corpus ([`comparative_corpus/`](comparative_corpus/README.md), [`protocol_v0.1_coding_sheet.csv`](comparative_corpus/annotations/protocol_v0.1_coding_sheet.csv)):** `48` visually audited folios (`confidence == 'certain'`) across `6` medieval manuscripts (`BL Egerton 747`, `CUL Kk.6.33`, `Trinity O.9.10`, `CUL Ee.6.41`, `CUL Ee.1.15`, `CUL Dd.6.9`) indexed from `1,864` verified IIIF canvases.
+- **M15–M16 (External vs. Internal Boundary Signals & Multi-Word Label Alignment):**
+  - Medieval strata rely **100%** on explicit external boundary signals (`initial`, `rubric`, `colour`, `blank_space`, `paragraph_break`), whereas Voynich exhibits redundant encoding: `<%>` explains `61.1%` of 4-class entropy (`LFO AUC = 0.9628`), internal morphology (`gallows`, `init_o`, `no_q`, `no_chsh`) explains `59.8%` (`LFO AUC = 0.9723`, combined `0.9921`), and within prose lines internal first-token morphology predicts paragraph starts at `LFO AUC = 0.8952` (`H1–H3, H5`: `0.870–0.921`; `H4`: `0.630`).
+  - Voynich multi-word labels (`n=43`) cluster structurally with medieval isolated plant/diagram labels (`d = 0.628–0.668`) rather than medieval recipes (`2.149`) or continuous prose/verse (`2.151`), consistently across hands (`H1, H2, H4`), sections (`A–Z`), and entry lengths (`2w`, `>=3w`).
+  - Voynich diagram rings (`Cc/Cr`, `n=72`) behave as a continuous extension of the label referential register (`q_init = 2.0%` vs. `1.9%` in solo labels, `p = 0.5504`; `OOS AUC = 0.9730` vs. prose) adapted to long circular entries (`median = 32w`).
+- **M17 (Three-Regime Unification vs. Separation):** Voynich Prose aligns with medieval recipes/treatises (`d = 0.218`) and Voynich Labels with medieval botanical/diagrammatic labels (`d = 0.465`), while Voynich Rings form a hybrid third regime (`d = 1.602–1.873`) combining circular visual geometry with long continuous bodies (`>15w`). Crucially, whereas the audited medieval corpus separates these regimes across distinct codices/booklets (`0/48` mixed folios), Voynich unifies them inside the same quires (`15/18`), hands (`H1, H2, H4`), and even the same folios (`58/225`, including `4` folios with all 3 regimes: `f68r1, f68r2, f68v3, f69r`), with immediate within-hand morphological switching.
 
 ## Author & Acknowledgments
 - **Author:** Bruno Telmo Figueiredo Coelho ([@btcoelho](https://github.com/btcoelho))

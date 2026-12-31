@@ -1,0 +1,930 @@
+{
+  "experiment": "M16_External_vs_Internal_Feature_Matrix",
+  "counts": {
+    "medieval_audited_certain_folios": 48,
+    "voynich_prose_paragraphs": 765,
+    "voynich_solo_labels": 524,
+    "voynich_multiword_labels": 43,
+    "voynich_diagram_rings": 72,
+    "voynich_prose_lines": 4074
+  },
+  "Q1_external_vs_internal_boundaries": {
+    "voynich_4class_mutual_information": {
+      "ext_pct_marker_only": [
+        0.8438,
+        1.3818,
+        61.1
+      ],
+      "ext_marker_plus_layout": [
+        1.2254,
+        1.3818,
+        88.7
+      ],
+      "internal_morph_only": [
+        0.8256,
+        1.3818,
+        59.8
+      ],
+      "combined_pct_plus_internal": [
+        0.9768,
+        1.3818,
+        70.7
+      ]
+    },
+    "voynich_entry_oos_auc": {
+      "all_entries_prose_vs_nonprose": {
+        "n": 1404,
+        "ext_marker_only_LFO": 0.9628,
+        "ext_marker_only_LOQO": 0.949,
+        "internal_only_LFO": 0.9723,
+        "internal_only_LOQO": 0.9669,
+        "combined_LFO": 0.9921,
+        "combined_LOQO": 0.9878
+      },
+      "len_matched_10_50w_prose_vs_rings": {
+        "n_prose": 508,
+        "n_rings": 63,
+        "ext_marker_only_LFO": 0.9836,
+        "internal_only_LFO": 0.9539,
+        "combined_LFO": 0.9983
+      }
+    },
+    "voynich_within_prose_lines": {
+      "n_total_lines": 4074,
+      "n_para_starts": 727,
+      "n_continuations": 3347,
+      "start_has_ext_marker_pct": 100.0,
+      "start_gallows_pct": 82.8,
+      "cont_gallows_pct": 8.7,
+      "start_init_o_pct": 5.2,
+      "cont_init_o_pct": 15.6,
+      "internal_LFO_AUC": 0.8952,
+      "internal_LOQO_AUC": 0.8887,
+      "external_LFO_AUC": 1.0,
+      "by_hand": {
+        "H1": {
+          "n_lines": 1477,
+          "n_starts": 227,
+          "internal_LFO_AUC": 0.8813,
+          "start_gallows_pct": 81.9,
+          "cont_gallows_pct": 7.0
+        },
+        "H2": {
+          "n_lines": 1228,
+          "n_starts": 164,
+          "internal_LFO_AUC": 0.8804,
+          "start_gallows_pct": 81.7,
+          "cont_gallows_pct": 11.3
+        },
+        "H3": {
+          "n_lines": 1186,
+          "n_starts": 294,
+          "internal_LFO_AUC": 0.9212,
+          "start_gallows_pct": 88.4,
+          "cont_gallows_pct": 7.7
+        },
+        "H4": {
+          "n_lines": 89,
+          "n_starts": 26,
+          "internal_LFO_AUC": 0.63,
+          "start_gallows_pct": 30.8,
+          "cont_gallows_pct": 7.9
+        },
+        "H5": {
+          "n_lines": 94,
+          "n_starts": 16,
+          "internal_LFO_AUC": 0.8698,
+          "start_gallows_pct": 87.5,
+          "cont_gallows_pct": 12.8
+        }
+      }
+    },
+    "medieval_audited_boundaries": {
+      "Medieval_Astro_Tables": {
+        "n_folios": 6,
+        "manuscripts": [
+          "CUL_KK_6_33"
+        ],
+        "explicit_external_signal_pct": 100.0,
+        "rubric_initial_colour_pct": 100.0,
+        "signals": {
+          "colour": 6
+        }
+      },
+      "Medieval_Continuous_Prose_Verse": {
+        "n_folios": 20,
+        "manuscripts": [
+          "BL_EGERTON_747",
+          "CUL_EE_6_41",
+          "TRIN_O_9_10"
+        ],
+        "explicit_external_signal_pct": 100.0,
+        "rubric_initial_colour_pct": 100.0,
+        "signals": {
+          "initial": 20
+        }
+      },
+      "Medieval_Diagrams": {
+        "n_folios": 3,
+        "manuscripts": [
+          "CUL_EE_1_15",
+          "TRIN_O_9_10"
+        ],
+        "explicit_external_signal_pct": 100.0,
+        "rubric_initial_colour_pct": 66.7,
+        "signals": {
+          "colour": 2,
+          "blank_space": 1
+        }
+      },
+      "Medieval_Isolated_Plants": {
+        "n_folios": 6,
+        "manuscripts": [
+          "BL_EGERTON_747"
+        ],
+        "explicit_external_signal_pct": 100.0,
+        "rubric_initial_colour_pct": 0.0,
+        "signals": {
+          "blank_space": 6
+        }
+      },
+      "Medieval_Recipes": {
+        "n_folios": 13,
+        "manuscripts": [
+          "CUL_DD_6_9",
+          "CUL_EE_1_15",
+          "CUL_KK_6_33"
+        ],
+        "explicit_external_signal_pct": 100.0,
+        "rubric_initial_colour_pct": 46.2,
+        "signals": {
+          "rubric": 6,
+          "paragraph_break": 4,
+          "blank_space": 3
+        }
+      }
+    }
+  },
+  "Q2_multiword_labels_vs_medieval_genres": {
+    "feature_names": [
+      "ext_marker_or_rubric_initial",
+      "short_1to5w_regime",
+      "visual_unit_attached",
+      "non_prose_label_seq",
+      "conventional_opening",
+      "lacks_continuous_body"
+    ],
+    "feature_matrix": {
+      "Medieval_Diagrams": [
+        0.667,
+        1.0,
+        1.0,
+        1.0,
+        0.667,
+        1.0
+      ],
+      "Medieval_Isolated_Plants": [
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "Medieval_Recipes": [
+        0.769,
+        0.0,
+        0.0,
+        0.0,
+        0.462,
+        0.0
+      ],
+      "Medieval_Continuous_Prose_Verse": [
+        1.0,
+        0.0,
+        0.3,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "Voynich_Prose_Paragraphs": [
+        0.95,
+        0.026,
+        0.0,
+        0.0,
+        0.846,
+        0.026
+      ],
+      "Voynich_Solo_Labels": [
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.569,
+        1.0
+      ],
+      "Voynich_Multiword_Labels": [
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.628,
+        1.0
+      ],
+      "Voynich_Diagram_Rings": [
+        0.0,
+        0.028,
+        1.0,
+        0.0,
+        0.764,
+        0.028
+      ]
+    },
+    "pairwise_distances_to_medieval": {
+      "Voynich_Multiword_Labels": {
+        "Medieval_Diagrams": {
+          "euclidean": 0.668,
+          "manhattan": 0.706,
+          "cosine_dist": 0.0467
+        },
+        "Medieval_Isolated_Plants": {
+          "euclidean": 0.628,
+          "manhattan": 0.628,
+          "cosine_dist": 0.0459
+        },
+        "Medieval_Recipes": {
+          "euclidean": 2.149,
+          "manhattan": 4.935,
+          "cosine_dist": 0.8457
+        },
+        "Medieval_Continuous_Prose_Verse": {
+          "euclidean": 2.151,
+          "manhattan": 5.072,
+          "cosine_dist": 0.6938
+        }
+      },
+      "Voynich_Solo_Labels": {
+        "Medieval_Diagrams": {
+          "euclidean": 0.674,
+          "manhattan": 0.765,
+          "cosine_dist": 0.0475
+        },
+        "Medieval_Isolated_Plants": {
+          "euclidean": 0.569,
+          "manhattan": 0.569,
+          "cosine_dist": 0.0382
+        },
+        "Medieval_Recipes": {
+          "euclidean": 2.145,
+          "manhattan": 4.876,
+          "cosine_dist": 0.8591
+        },
+        "Medieval_Continuous_Prose_Verse": {
+          "euclidean": 2.162,
+          "manhattan": 5.131,
+          "cosine_dist": 0.7109
+        }
+      },
+      "Voynich_Diagram_Rings": {
+        "Medieval_Diagrams": {
+          "euclidean": 1.829,
+          "manhattan": 3.708,
+          "cosine_dist": 0.4377
+        },
+        "Medieval_Isolated_Plants": {
+          "euclidean": 1.864,
+          "manhattan": 3.708,
+          "cosine_dist": 0.5806
+        },
+        "Medieval_Recipes": {
+          "euclidean": 1.298,
+          "manhattan": 2.127,
+          "cosine_dist": 0.6875
+        },
+        "Medieval_Continuous_Prose_Verse": {
+          "euclidean": 1.244,
+          "manhattan": 1.992,
+          "cosine_dist": 0.4155
+        }
+      },
+      "Voynich_Prose_Paragraphs": {
+        "Medieval_Diagrams": {
+          "euclidean": 2.002,
+          "manhattan": 4.41,
+          "cosine_dist": 0.5558
+        },
+        "Medieval_Isolated_Plants": {
+          "euclidean": 2.349,
+          "manhattan": 5.744,
+          "cosine_dist": 0.9796
+        },
+        "Medieval_Recipes": {
+          "euclidean": 0.426,
+          "manhattan": 0.617,
+          "cosine_dist": 0.0178
+        },
+        "Medieval_Continuous_Prose_Verse": {
+          "euclidean": 0.343,
+          "manhattan": 0.556,
+          "cosine_dist": 0.0238
+        }
+      }
+    },
+    "multiword_label_controls": {
+      "by_hand": {
+        "H1_n14": {
+          "vec": [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            0.571,
+            1.0
+          ],
+          "dist_to_Med_Diagrams": 0.674,
+          "dist_to_Med_Plants": 0.571,
+          "dist_to_Med_Recipes": 2.146
+        },
+        "H2_n9": {
+          "vec": [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            0.778,
+            1.0
+          ],
+          "dist_to_Med_Diagrams": 0.676,
+          "dist_to_Med_Plants": 0.778,
+          "dist_to_Med_Recipes": 2.166
+        },
+        "H4_n17": {
+          "vec": [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            0.529,
+            1.0
+          ],
+          "dist_to_Med_Diagrams": 0.681,
+          "dist_to_Med_Plants": 0.529,
+          "dist_to_Med_Recipes": 2.144
+        }
+      },
+      "by_section": {
+        "A_n9": {
+          "vec": [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            0.444,
+            1.0
+          ],
+          "dist_to_Med_Diagrams": 0.703,
+          "dist_to_Med_Plants": 0.444,
+          "dist_to_Med_Recipes": 2.143
+        },
+        "B_n9": {
+          "vec": [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            0.778,
+            1.0
+          ],
+          "dist_to_Med_Diagrams": 0.676,
+          "dist_to_Med_Plants": 0.778,
+          "dist_to_Med_Recipes": 2.166
+        },
+        "C_n4": {
+          "vec": [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            0.5,
+            1.0
+          ],
+          "dist_to_Med_Diagrams": 0.688,
+          "dist_to_Med_Plants": 0.5,
+          "dist_to_Med_Recipes": 2.143
+        },
+        "H_n3": {
+          "vec": [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            0.667,
+            1.0
+          ],
+          "dist_to_Med_Diagrams": 0.667,
+          "dist_to_Med_Plants": 0.667,
+          "dist_to_Med_Recipes": 2.153
+        },
+        "P_n12": {
+          "vec": [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            0.583,
+            1.0
+          ],
+          "dist_to_Med_Diagrams": 0.672,
+          "dist_to_Med_Plants": 0.583,
+          "dist_to_Med_Recipes": 2.146
+        },
+        "Z_n4": {
+          "vec": [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            0.75,
+            1.0
+          ],
+          "dist_to_Med_Diagrams": 0.672,
+          "dist_to_Med_Plants": 0.75,
+          "dist_to_Med_Recipes": 2.162
+        }
+      },
+      "by_length": {
+        "2w_n35": {
+          "vec": [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            0.6,
+            1.0
+          ],
+          "dist_to_Med_Diagrams": 0.67,
+          "dist_to_Med_Plants": 0.6,
+          "dist_to_Med_Recipes": 2.147
+        },
+        "ge3w_n8": {
+          "vec": [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            0.75,
+            1.0
+          ],
+          "dist_to_Med_Diagrams": 0.672,
+          "dist_to_Med_Plants": 0.75,
+          "dist_to_Med_Recipes": 2.162
+        }
+      }
+    }
+  },
+  "Q3_diagram_rings_vs_labels_and_prose": {
+    "entry_profiles": {
+      "Diagram_Rings": {
+        "n_entries": 72,
+        "n_folios": 26,
+        "n_tokens": 2051,
+        "words_per_entry": {
+          "n": 72,
+          "min": 2,
+          "p25": 13,
+          "median": 32,
+          "p75": 38,
+          "max": 68,
+          "mean": 28.49
+        },
+        "ext_marker_pct": 0.0,
+        "init_o_pct": 72.2,
+        "init_ot_pct": 36.1,
+        "init_ok_pct": 20.8,
+        "init_gallows_pct": 4.2,
+        "no_q_all_pct": 68.1,
+        "no_chsh_init_pct": 80.6
+      },
+      "Solo_Labels": {
+        "n_entries": 524,
+        "n_folios": 52,
+        "n_tokens": 524,
+        "words_per_entry": {
+          "n": 524,
+          "min": 1,
+          "p25": 1,
+          "median": 1,
+          "p75": 1,
+          "max": 1,
+          "mean": 1.0
+        },
+        "ext_marker_pct": 0.0,
+        "init_o_pct": 51.5,
+        "init_ot_pct": 16.0,
+        "init_ok_pct": 15.5,
+        "init_gallows_pct": 5.3,
+        "no_q_all_pct": 98.1,
+        "no_chsh_init_pct": 77.9
+      },
+      "Multiword_Labels": {
+        "n_entries": 43,
+        "n_folios": 30,
+        "n_tokens": 97,
+        "words_per_entry": {
+          "n": 43,
+          "min": 2,
+          "p25": 2,
+          "median": 2,
+          "p75": 2,
+          "max": 5,
+          "mean": 2.26
+        },
+        "ext_marker_pct": 0.0,
+        "init_o_pct": 62.8,
+        "init_ot_pct": 32.6,
+        "init_ok_pct": 16.3,
+        "init_gallows_pct": 0.0,
+        "no_q_all_pct": 100.0,
+        "no_chsh_init_pct": 76.7
+      },
+      "Prose_Paragraphs": {
+        "n_entries": 765,
+        "n_folios": 205,
+        "n_tokens": 33806,
+        "words_per_entry": {
+          "n": 765,
+          "min": 3,
+          "p25": 27,
+          "median": 37,
+          "p75": 52,
+          "max": 365,
+          "mean": 44.19
+        },
+        "ext_marker_pct": 95.0,
+        "init_o_pct": 5.8,
+        "init_ot_pct": 1.0,
+        "init_ok_pct": 1.6,
+        "init_gallows_pct": 78.8,
+        "no_q_all_pct": 6.9,
+        "no_chsh_init_pct": 39.3
+      }
+    },
+    "token_profiles": {
+      "Diagram_Rings": {
+        "n_tokens": 2051,
+        "mean_tlen": 4.78,
+        "q_init_pct": 2.0,
+        "no_chsh_pct": 68.4,
+        "o_init_pct": 35.6,
+        "ot_init_pct": 17.1,
+        "ok_init_pct": 9.6,
+        "gallows_init_pct": 4.5,
+        "end_m_pct": 1.8,
+        "end_ry_ly_pct": 3.3
+      },
+      "Solo_Labels": {
+        "n_tokens": 524,
+        "mean_tlen": 5.28,
+        "q_init_pct": 1.9,
+        "no_chsh_pct": 77.9,
+        "o_init_pct": 51.5,
+        "ot_init_pct": 16.0,
+        "ok_init_pct": 15.5,
+        "gallows_init_pct": 5.3,
+        "end_m_pct": 4.0,
+        "end_ry_ly_pct": 9.5
+      },
+      "Multiword_Labels": {
+        "n_tokens": 97,
+        "mean_tlen": 4.06,
+        "q_init_pct": 0.0,
+        "no_chsh_pct": 76.3,
+        "o_init_pct": 39.2,
+        "ot_init_pct": 15.5,
+        "ok_init_pct": 9.3,
+        "gallows_init_pct": 2.1,
+        "end_m_pct": 11.3,
+        "end_ry_ly_pct": 1.0
+      },
+      "Prose_Paragraphs": {
+        "n_tokens": 33806,
+        "mean_tlen": 5.07,
+        "q_init_pct": 15.3,
+        "no_chsh_pct": 59.9,
+        "o_init_pct": 20.6,
+        "ot_init_pct": 5.3,
+        "ok_init_pct": 5.8,
+        "gallows_init_pct": 8.2,
+        "end_m_pct": 2.6,
+        "end_ry_ly_pct": 1.2
+      }
+    },
+    "tlen_matched_permutation_contrasts": {
+      "Rings_vs_Solo_Labels": {
+        "q_init": {
+          "n_matched_weight": 523,
+          "rate_a_pct": 2.3,
+          "rate_b_pct": 1.9,
+          "diff_pp": 0.4,
+          "perm_p": 0.5504
+        },
+        "no_chsh": {
+          "n_matched_weight": 523,
+          "rate_a_pct": 64.0,
+          "rate_b_pct": 77.8,
+          "diff_pp": -13.8,
+          "perm_p": 0.001
+        },
+        "o_init": {
+          "n_matched_weight": 523,
+          "rate_a_pct": 38.6,
+          "rate_b_pct": 51.4,
+          "diff_pp": -12.9,
+          "perm_p": 0.001
+        },
+        "ot_init": {
+          "n_matched_weight": 523,
+          "rate_a_pct": 18.7,
+          "rate_b_pct": 15.9,
+          "diff_pp": 2.9,
+          "perm_p": 0.1199
+        },
+        "ok_init": {
+          "n_matched_weight": 523,
+          "rate_a_pct": 10.8,
+          "rate_b_pct": 15.5,
+          "diff_pp": -4.7,
+          "perm_p": 0.003
+        },
+        "end_m": {
+          "n_matched_weight": 523,
+          "rate_a_pct": 1.6,
+          "rate_b_pct": 4.0,
+          "diff_pp": -2.4,
+          "perm_p": 0.002
+        },
+        "end_ry_ly": {
+          "n_matched_weight": 523,
+          "rate_a_pct": 3.5,
+          "rate_b_pct": 9.6,
+          "diff_pp": -6.0,
+          "perm_p": 0.001
+        }
+      },
+      "Rings_vs_Multiword_Labels": {
+        "q_init": {
+          "n_matched_weight": 97,
+          "rate_a_pct": 1.3,
+          "rate_b_pct": 0.0,
+          "diff_pp": 1.3,
+          "perm_p": 0.3866
+        },
+        "no_chsh": {
+          "n_matched_weight": 97,
+          "rate_a_pct": 74.5,
+          "rate_b_pct": 76.3,
+          "diff_pp": -1.8,
+          "perm_p": 0.6773
+        },
+        "o_init": {
+          "n_matched_weight": 97,
+          "rate_a_pct": 32.7,
+          "rate_b_pct": 39.2,
+          "diff_pp": -6.5,
+          "perm_p": 0.1878
+        },
+        "ot_init": {
+          "n_matched_weight": 97,
+          "rate_a_pct": 15.5,
+          "rate_b_pct": 15.5,
+          "diff_pp": 0.1,
+          "perm_p": 0.9491
+        },
+        "ok_init": {
+          "n_matched_weight": 97,
+          "rate_a_pct": 8.5,
+          "rate_b_pct": 9.3,
+          "diff_pp": -0.8,
+          "perm_p": 0.8092
+        },
+        "end_m": {
+          "n_matched_weight": 97,
+          "rate_a_pct": 1.9,
+          "rate_b_pct": 11.3,
+          "diff_pp": -9.4,
+          "perm_p": 0.001
+        },
+        "end_ry_ly": {
+          "n_matched_weight": 97,
+          "rate_a_pct": 2.9,
+          "rate_b_pct": 1.0,
+          "diff_pp": 1.9,
+          "perm_p": 0.3467
+        }
+      },
+      "Rings_vs_Prose_Paragraphs": {
+        "q_init": {
+          "n_matched_weight": 2051,
+          "rate_a_pct": 2.0,
+          "rate_b_pct": 13.9,
+          "diff_pp": -11.9,
+          "perm_p": 0.001
+        },
+        "no_chsh": {
+          "n_matched_weight": 2051,
+          "rate_a_pct": 68.4,
+          "rate_b_pct": 62.6,
+          "diff_pp": 5.8,
+          "perm_p": 0.001
+        },
+        "o_init": {
+          "n_matched_weight": 2051,
+          "rate_a_pct": 35.6,
+          "rate_b_pct": 20.4,
+          "diff_pp": 15.3,
+          "perm_p": 0.001
+        },
+        "ot_init": {
+          "n_matched_weight": 2051,
+          "rate_a_pct": 17.1,
+          "rate_b_pct": 4.7,
+          "diff_pp": 12.3,
+          "perm_p": 0.001
+        },
+        "ok_init": {
+          "n_matched_weight": 2051,
+          "rate_a_pct": 9.6,
+          "rate_b_pct": 5.2,
+          "diff_pp": 4.4,
+          "perm_p": 0.001
+        },
+        "end_m": {
+          "n_matched_weight": 2051,
+          "rate_a_pct": 1.8,
+          "rate_b_pct": 2.6,
+          "diff_pp": -0.8,
+          "perm_p": 0.027
+        },
+        "end_ry_ly": {
+          "n_matched_weight": 2051,
+          "rate_a_pct": 3.3,
+          "rate_b_pct": 1.2,
+          "diff_pp": 2.1,
+          "perm_p": 0.001
+        }
+      }
+    },
+    "oos_morph_only_classification": {
+      "Rings_vs_All_Labels": {
+        "n_rings": 72,
+        "n_other": 567,
+        "morph_only_LFO_AUC": 0.7107,
+        "morph_only_LOQO_AUC": 0.6883
+      },
+      "Rings_vs_Multiword_Labels": {
+        "n_rings": 72,
+        "n_other": 43,
+        "morph_only_LFO_AUC": 0.7145,
+        "morph_only_LOQO_AUC": 0.7167
+      },
+      "Rings_vs_Prose_Paragraphs": {
+        "n_rings": 72,
+        "n_other": 765,
+        "morph_only_LFO_AUC": 0.973,
+        "morph_only_LOQO_AUC": 0.854
+      }
+    },
+    "rings_by_hand_and_section": {
+      "by_hand": {
+        "H1": {
+          "n_entries": 4,
+          "n_folios": 1,
+          "n_tokens": 187,
+          "words_per_entry": {
+            "n": 4,
+            "min": 30,
+            "p25": 30,
+            "median": 35,
+            "p75": 54,
+            "max": 68,
+            "mean": 46.75
+          },
+          "ext_marker_pct": 0.0,
+          "init_o_pct": 50.0,
+          "init_ot_pct": 0.0,
+          "init_ok_pct": 0.0,
+          "init_gallows_pct": 0.0,
+          "no_q_all_pct": 75.0,
+          "no_chsh_init_pct": 100.0
+        },
+        "H2": {
+          "n_entries": 6,
+          "n_folios": 2,
+          "n_tokens": 190,
+          "words_per_entry": {
+            "n": 6,
+            "min": 13,
+            "p25": 32,
+            "median": 34,
+            "p75": 35,
+            "max": 39,
+            "mean": 31.67
+          },
+          "ext_marker_pct": 0.0,
+          "init_o_pct": 66.7,
+          "init_ot_pct": 0.0,
+          "init_ok_pct": 16.7,
+          "init_gallows_pct": 33.3,
+          "no_q_all_pct": 16.7,
+          "no_chsh_init_pct": 66.7
+        },
+        "H4": {
+          "n_entries": 62,
+          "n_folios": 23,
+          "n_tokens": 1674,
+          "words_per_entry": {
+            "n": 62,
+            "min": 2,
+            "p25": 12,
+            "median": 31,
+            "p75": 38,
+            "max": 54,
+            "mean": 27.0
+          },
+          "ext_marker_pct": 0.0,
+          "init_o_pct": 74.2,
+          "init_ot_pct": 41.9,
+          "init_ok_pct": 22.6,
+          "init_gallows_pct": 1.6,
+          "no_q_all_pct": 72.6,
+          "no_chsh_init_pct": 80.6
+        }
+      },
+      "by_section": {
+        "A": {
+          "n_entries": 11,
+          "n_folios": 6,
+          "n_tokens": 294,
+          "words_per_entry": {
+            "n": 11,
+            "min": 5,
+            "p25": 10,
+            "median": 34,
+            "p75": 38,
+            "max": 41,
+            "mean": 26.73
+          },
+          "ext_marker_pct": 0.0,
+          "init_o_pct": 54.5,
+          "init_ot_pct": 9.1,
+          "init_ok_pct": 36.4,
+          "init_gallows_pct": 0.0,
+          "no_q_all_pct": 54.5,
+          "no_chsh_init_pct": 63.6
+        },
+        "C": {
+          "n_entries": 25,
+          "n_folios": 8,
+          "n_tokens": 793,
+          "words_per_entry": {
+            "n": 25,
+            "min": 2,
+            "p25": 30,
+            "median": 34,
+            "p75": 38,
+            "max": 68,
+            "mean": 31.72
+          },
+          "ext_marker_pct": 0.0,
+          "init_o_pct": 64.0,
+          "init_ot_pct": 16.0,
+          "init_ok_pct": 20.0,
+          "init_gallows_pct": 12.0,
+          "no_q_all_pct": 64.0,
+          "no_chsh_init_pct": 84.0
+        },
+        "Z": {
+          "n_entries": 36,
+          "n_folios": 12,
+          "n_tokens": 964,
+          "words_per_entry": {
+            "n": 36,
+            "min": 7,
+            "p25": 13,
+            "median": 26,
+            "p75": 37,
+            "max": 47,
+            "mean": 26.78
+          },
+          "ext_marker_pct": 0.0,
+          "init_o_pct": 83.3,
+          "init_ot_pct": 58.3,
+          "init_ok_pct": 16.7,
+          "init_gallows_pct": 0.0,
+          "no_q_all_pct": 75.0,
+          "no_chsh_init_pct": 83.3
+        }
+      }
+    }
+  }
+}

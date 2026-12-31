@@ -1,0 +1,9 @@
+manuscript_id	resource	status	note
+BL_EGERTON_747	images	restricted	BL catalogue says access restrictions; contact staff
+IPSA_COLLECTION	image export / IIIF	blocked_unverified	No stable export or IIIF manifest verified in this build
+BNF_LAT_6823	images + IIIF	open_manifest_listed	Biblissima explicitly lists Gallica IIIF manifest
+CUL_KK_6_33	viewer + IIIF	viewer_verified_manifest_pending	CUDL viewer link verified; manifest URL inferred
+TRIN_O_9_10	viewer + IIIF	viewer_verified_manifest_pending	CUDL viewer link verified; manifest URL inferred
+CUL_EE_1_15	f.11r canvas	partial_reference_verified	Canvas index 28 and image base identified; not downloaded
+CUL_EE_6_41	manifest + text	pending	User-supplied ID; catalogue and manifest need validation
+CUL_DD_6_9	manifest + text	pending	Catalogue record found; manifest and TEI not fetched

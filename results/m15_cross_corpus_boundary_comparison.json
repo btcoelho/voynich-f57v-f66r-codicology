@@ -1,0 +1,438 @@
+{
+  "voynich_classes": {
+    "Voynich_Prose_Paragraphs": {
+      "n_entries": 765,
+      "external_graphic_marker_pct": 95.0,
+      "word_count_dist": {
+        "n": 765,
+        "min": 3,
+        "p25": 27,
+        "median": 37,
+        "p75": 52,
+        "max": 365,
+        "mean": 44.19
+      },
+      "init_o_pct": 5.8,
+      "init_gallows_tkpf_pct": 78.8,
+      "no_q_entire_entry_pct": 6.9,
+      "by_hand": {
+        "H1": {
+          "n": 251,
+          "init_o_pct": 6.4,
+          "init_gallows_pct": 74.5,
+          "no_q_all_pct": 10.0
+        },
+        "H2": {
+          "n": 178,
+          "init_o_pct": 6.7,
+          "init_gallows_pct": 75.3,
+          "no_q_all_pct": 3.9
+        },
+        "H3": {
+          "n": 294,
+          "init_o_pct": 2.4,
+          "init_gallows_pct": 88.4,
+          "no_q_all_pct": 1.4
+        },
+        "H4": {
+          "n": 26,
+          "init_o_pct": 30.8,
+          "init_gallows_pct": 30.8,
+          "no_q_all_pct": 61.5
+        },
+        "H5": {
+          "n": 16,
+          "init_o_pct": 6.2,
+          "init_gallows_pct": 87.5,
+          "no_q_all_pct": 6.2
+        }
+      },
+      "by_section": {
+        "A": {
+          "n": 18,
+          "init_o_pct": 27.8,
+          "init_gallows_pct": 22.2
+        },
+        "B": {
+          "n": 94,
+          "init_o_pct": 6.4,
+          "init_gallows_pct": 70.2
+        },
+        "C": {
+          "n": 19,
+          "init_o_pct": 26.3,
+          "init_gallows_pct": 63.2
+        },
+        "H": {
+          "n": 271,
+          "init_o_pct": 6.6,
+          "init_gallows_pct": 80.4
+        },
+        "P": {
+          "n": 44,
+          "init_o_pct": 2.3,
+          "init_gallows_pct": 68.2
+        },
+        "S": {
+          "n": 279,
+          "init_o_pct": 2.2,
+          "init_gallows_pct": 88.5
+        },
+        "T": {
+          "n": 40,
+          "init_o_pct": 7.5,
+          "init_gallows_pct": 65.0
+        }
+      }
+    },
+    "Voynich_Solo_Labels_1w": {
+      "n_entries": 524,
+      "external_graphic_marker_pct": 0.0,
+      "word_count_dist": {
+        "n": 524,
+        "min": 1,
+        "p25": 1,
+        "median": 1,
+        "p75": 1,
+        "max": 1,
+        "mean": 1.0
+      },
+      "init_o_pct": 51.5,
+      "init_gallows_tkpf_pct": 5.3,
+      "no_q_entire_entry_pct": 98.1,
+      "by_hand": {
+        "H1": {
+          "n": 255,
+          "init_o_pct": 48.2,
+          "init_gallows_pct": 6.3,
+          "no_q_all_pct": 99.6
+        },
+        "H2": {
+          "n": 116,
+          "init_o_pct": 56.9,
+          "init_gallows_pct": 1.7,
+          "no_q_all_pct": 96.6
+        },
+        "H4": {
+          "n": 103,
+          "init_o_pct": 73.8,
+          "init_gallows_pct": 1.0,
+          "no_q_all_pct": 99.0
+        },
+        "H5": {
+          "n": 50,
+          "init_o_pct": 10.0,
+          "init_gallows_pct": 18.0,
+          "no_q_all_pct": 92.0
+        }
+      },
+      "by_section": {
+        "A": {
+          "n": 67,
+          "init_o_pct": 68.7,
+          "init_gallows_pct": 1.5
+        },
+        "B": {
+          "n": 107,
+          "init_o_pct": 60.7,
+          "init_gallows_pct": 0.9
+        },
+        "C": {
+          "n": 16,
+          "init_o_pct": 62.5,
+          "init_gallows_pct": 0.0
+        },
+        "H": {
+          "n": 29,
+          "init_o_pct": 10.3,
+          "init_gallows_pct": 20.7
+        },
+        "P": {
+          "n": 222,
+          "init_o_pct": 52.3,
+          "init_gallows_pct": 5.0
+        },
+        "T": {
+          "n": 58,
+          "init_o_pct": 10.3,
+          "init_gallows_pct": 15.5
+        },
+        "Z": {
+          "n": 25,
+          "init_o_pct": 96.0,
+          "init_gallows_pct": 0.0
+        }
+      }
+    },
+    "Voynich_Multiword_Labels_ge2w": {
+      "n_entries": 43,
+      "external_graphic_marker_pct": 0.0,
+      "word_count_dist": {
+        "n": 43,
+        "min": 2,
+        "p25": 2,
+        "median": 2,
+        "p75": 2,
+        "max": 5,
+        "mean": 2.26
+      },
+      "init_o_pct": 62.8,
+      "init_gallows_tkpf_pct": 0.0,
+      "no_q_entire_entry_pct": 100.0,
+      "by_hand": {
+        "H1": {
+          "n": 14,
+          "init_o_pct": 57.1,
+          "init_gallows_pct": 0.0,
+          "no_q_all_pct": 100.0
+        },
+        "H2": {
+          "n": 9,
+          "init_o_pct": 77.8,
+          "init_gallows_pct": 0.0,
+          "no_q_all_pct": 100.0
+        },
+        "H4": {
+          "n": 17,
+          "init_o_pct": 52.9,
+          "init_gallows_pct": 0.0,
+          "no_q_all_pct": 100.0
+        }
+      },
+      "by_section": {
+        "A": {
+          "n": 9,
+          "init_o_pct": 44.4,
+          "init_gallows_pct": 0.0
+        },
+        "B": {
+          "n": 9,
+          "init_o_pct": 77.8,
+          "init_gallows_pct": 0.0
+        },
+        "C": {
+          "n": 4,
+          "init_o_pct": 50.0,
+          "init_gallows_pct": 0.0
+        },
+        "H": {
+          "n": 3,
+          "init_o_pct": 66.7,
+          "init_gallows_pct": 0.0
+        },
+        "P": {
+          "n": 12,
+          "init_o_pct": 58.3,
+          "init_gallows_pct": 0.0
+        },
+        "Z": {
+          "n": 4,
+          "init_o_pct": 75.0,
+          "init_gallows_pct": 0.0
+        }
+      }
+    },
+    "Voynich_Diagram_Rings": {
+      "n_entries": 72,
+      "external_graphic_marker_pct": 0.0,
+      "word_count_dist": {
+        "n": 72,
+        "min": 2,
+        "p25": 13,
+        "median": 32,
+        "p75": 38,
+        "max": 68,
+        "mean": 28.49
+      },
+      "init_o_pct": 72.2,
+      "init_gallows_tkpf_pct": 4.2,
+      "no_q_entire_entry_pct": 68.1,
+      "by_hand": {
+        "H1": {
+          "n": 4,
+          "init_o_pct": 50.0,
+          "init_gallows_pct": 0.0,
+          "no_q_all_pct": 75.0
+        },
+        "H2": {
+          "n": 6,
+          "init_o_pct": 66.7,
+          "init_gallows_pct": 33.3,
+          "no_q_all_pct": 16.7
+        },
+        "H4": {
+          "n": 62,
+          "init_o_pct": 74.2,
+          "init_gallows_pct": 1.6,
+          "no_q_all_pct": 72.6
+        }
+      },
+      "by_section": {
+        "A": {
+          "n": 11,
+          "init_o_pct": 54.5,
+          "init_gallows_pct": 0.0
+        },
+        "C": {
+          "n": 25,
+          "init_o_pct": 64.0,
+          "init_gallows_pct": 12.0
+        },
+        "Z": {
+          "n": 36,
+          "init_o_pct": 83.3,
+          "init_gallows_pct": 0.0
+        }
+      }
+    }
+  },
+  "medieval_audited_summary": {
+    "n_total_coding_rows": 237,
+    "n_visually_audited_folios": 48,
+    "by_unit_type": {
+      "plant_entry": 22,
+      "diagram_label": 3,
+      "table_entry": 6,
+      "recipe": 13,
+      "continuous_treatise": 4
+    },
+    "by_boundary_signal": {
+      "initial": 20,
+      "blank_space": 10,
+      "colour": 8,
+      "rubric": 6,
+      "paragraph_break": 4
+    },
+    "by_body_form": {
+      "prose": 10,
+      "label_sequence": 9,
+      "verse": 10,
+      "table": 6,
+      "recipe_formula": 13
+    },
+    "by_text_image_relation": {
+      "integrated": 12,
+      "below": 6,
+      "inside_figure": 3,
+      "unrelated": 27
+    },
+    "by_manuscript_stratum": {
+      "BL_EGERTON_747|Plant_images_106v_109r": {
+        "n": 6,
+        "unit_type": "plant_entry",
+        "boundary_signal": "blank_space",
+        "body_form": "label_sequence",
+        "text_image_relation": "below"
+      },
+      "BL_EGERTON_747|Tractatus_de_herbis_1r_106v": {
+        "n": 6,
+        "unit_type": "plant_entry",
+        "boundary_signal": "initial",
+        "body_form": "prose",
+        "text_image_relation": "integrated"
+      },
+      "CUL_DD_6_9|Control_recipes_1r_50v": {
+        "n": 3,
+        "unit_type": "recipe",
+        "boundary_signal": "blank_space",
+        "body_form": "recipe_formula",
+        "text_image_relation": "unrelated"
+      },
+      "CUL_EE_1_15|Control_recipes_1r_50v": {
+        "n": 4,
+        "unit_type": "recipe",
+        "boundary_signal": "paragraph_break",
+        "body_form": "recipe_formula",
+        "text_image_relation": "unrelated"
+      },
+      "CUL_EE_1_15|Mixed_leaf_11r": {
+        "n": 1,
+        "unit_type": "diagram_label",
+        "boundary_signal": "blank_space",
+        "body_form": "label_sequence",
+        "text_image_relation": "inside_figure"
+      },
+      "CUL_EE_6_41|Control_medical_1r_50v": {
+        "n": 4,
+        "unit_type": "continuous_treatise",
+        "boundary_signal": "initial",
+        "body_form": "prose",
+        "text_image_relation": "unrelated"
+      },
+      "CUL_KK_6_33|Part2_astro_tables_1_1r_14v": {
+        "n": 6,
+        "unit_type": "table_entry",
+        "boundary_signal": "colour",
+        "body_form": "table",
+        "text_image_relation": "integrated"
+      },
+      "CUL_KK_6_33|Part3_numbered_recipes_2_29r_onward": {
+        "n": 3,
+        "unit_type": "recipe",
+        "boundary_signal": "rubric",
+        "body_form": "recipe_formula",
+        "text_image_relation": "unrelated"
+      },
+      "CUL_KK_6_33|Part3_recipes_2_1r_10v": {
+        "n": 3,
+        "unit_type": "recipe",
+        "boundary_signal": "rubric",
+        "body_form": "recipe_formula",
+        "text_image_relation": "unrelated"
+      },
+      "TRIN_O_9_10|Diagrams_75v_76r": {
+        "n": 2,
+        "unit_type": "diagram_label",
+        "boundary_signal": "colour",
+        "body_form": "label_sequence",
+        "text_image_relation": "inside_figure"
+      },
+      "TRIN_O_9_10|Herbal_lapidary_89r_113r": {
+        "n": 10,
+        "unit_type": "plant_entry",
+        "boundary_signal": "initial",
+        "body_form": "verse",
+        "text_image_relation": "unrelated"
+      }
+    }
+  },
+  "medieval_six_variable_profiles": {
+    "Medieval_Labeled_Diagrams_O910_Ee115": {
+      "folios_audited": [
+        "TRIN_O_9_10: 75v, 76r",
+        "CUL_EE_1_15: 11r"
+      ],
+      "external_boundary_marker": "100% colour/spatial subunit enclosure (red ink circle/lines or anatomical body)",
+      "first_element_position": "directly inside or beside visual subunit (sector, body part)",
+      "conventional_opening_formula": "direct nominal sign/body-part name (no rubricated Take/Accipe)",
+      "entry_length_elements": "short labels (1-3 words per subunit)",
+      "text_visual_unit_relation": "inside_figure / direct subunit mapping",
+      "consistency_sections_hands": "consistent across O.9.10 (15th c. main hand) and Ee.1.15 (15th c. cursive)"
+    },
+    "Medieval_Recipes_Kk633_Dd69_Ee115": {
+      "folios_audited": [
+        "CUL_KK_6_33: Part 3 (n=6)",
+        "CUL_DD_6_9 (n=3)",
+        "CUL_EE_1_15 (n=4)"
+      ],
+      "external_boundary_marker": "100% explicit (red rubrics/paraphs in Kk.6.33; blank space + underlined headings in Dd.6.9; paragraph breaks in Ee.1.15)",
+      "first_element_position": "line-start / centered heading above recipe body",
+      "conventional_opening_formula": "highly conventionalized: rubricated title ('For...', 'A charme...') + imperative ('Take...', 'Accipe...')",
+      "entry_length_elements": "multi-line prose blocks (~25-80+ words per recipe)",
+      "text_visual_unit_relation": "unrelated (text-only; zero visual units)",
+      "consistency_sections_hands": "consistent in boundary existence across hands, but marker device varies by codex (rubric vs blank/underline)"
+    },
+    "Medieval_Herbals_Egerton747_O910": {
+      "folios_audited": [
+        "BL_EGERTON_747: 1r-106v (n=6) & 106v-109r (n=6)",
+        "TRIN_O_9_10: 89r-113r (n=10)"
+      ],
+      "external_boundary_marker": "100% explicit (painted blue/red initials + marginal rubrics in 1r-106v & O.9.10; blank space in 106v-109r)",
+      "first_element_position": "column-start initial (text) or immediately below/beside plant (106v-109r)",
+      "conventional_opening_formula": "conventionalized plant name / 'De ...' chapter heading + blue/red initial",
+      "entry_length_elements": "bimodal: 1-3 word plant labels (106v-109r) vs 20-100+ word chapters (1r-106v, O.9.10)",
+      "text_visual_unit_relation": "below (106v-109r) vs integrated in 2-col (1r-106v) vs unrelated verse (O.9.10)",
+      "consistency_sections_hands": "strictly uniform within each stratum; sharp shift between Egerton text+image and image-only gathering"
+    }
+  }
+}

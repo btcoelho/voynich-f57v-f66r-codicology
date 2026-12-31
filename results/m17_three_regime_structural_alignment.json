@@ -1,0 +1,527 @@
+{
+  "experiment": "M17_Three_Regime_Structural_Alignment",
+  "counts": {
+    "medieval_audited_folios": 48,
+    "voynich_prose_entries": 765,
+    "voynich_label_entries": 567,
+    "voynich_ring_entries": 72
+  },
+  "feature_names": [
+    "ext_rubric_initial_colour_or_pct",
+    "short_entry_1to5w",
+    "long_entry_gt15w",
+    "visual_figure_attached",
+    "label_sequence_form",
+    "structured_grid_or_ring_geometry",
+    "conventional_opening",
+    "continuous_body"
+  ],
+  "feature_vectors": {
+    "voynich": {
+      "Voynich_Prose": [
+        0.95,
+        0.026,
+        0.911,
+        0.0,
+        0.0,
+        0.0,
+        0.846,
+        0.974
+      ],
+      "Voynich_Labels": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.573,
+        0.0
+      ],
+      "Voynich_Rings": [
+        0.0,
+        0.028,
+        0.736,
+        1.0,
+        0.0,
+        1.0,
+        0.764,
+        0.972
+      ]
+    },
+    "medieval": {
+      "Ancient_Recipes_and_Treatises_All": [
+        0.909,
+        0.0,
+        1.0,
+        0.182,
+        0.0,
+        0.0,
+        0.788,
+        1.0
+      ],
+      "Ancient_Recipes_Only": [
+        0.769,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.462,
+        1.0
+      ],
+      "Ancient_Treatises_Prose_Verse_Only": [
+        1.0,
+        0.0,
+        1.0,
+        0.3,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "Ancient_Botanical_and_Diagram_Labels_All": [
+        0.125,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.125,
+        0.0
+      ],
+      "Ancient_Circular_and_Astro_Apparatus_All": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.143,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "Ancient_Circular_Wheel_Only_O910_75v": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "alignment_3x3_distances": {
+    "Voynich_Prose": {
+      "Ancient_Recipes_and_Treatises_All": {
+        "euclidean": 0.218,
+        "manhattan": 0.422,
+        "cosine_dist": 0.0068
+      },
+      "Ancient_Botanical_and_Diagram_Labels_All": {
+        "euclidean": 2.435,
+        "manhattan": 6.405,
+        "cosine_dist": 0.9219
+      },
+      "Ancient_Circular_and_Astro_Apparatus_All": {
+        "euclidean": 2.185,
+        "manhattan": 5.206,
+        "cosine_dist": 0.5588
+      }
+    },
+    "Voynich_Labels": {
+      "Ancient_Recipes_and_Treatises_All": {
+        "euclidean": 2.354,
+        "manhattan": 5.942,
+        "cosine_dist": 0.8139
+      },
+      "Ancient_Botanical_and_Diagram_Labels_All": {
+        "euclidean": 0.465,
+        "manhattan": 0.573,
+        "cosine_dist": 0.033
+      },
+      "Ancient_Circular_and_Astro_Apparatus_All": {
+        "euclidean": 1.708,
+        "manhattan": 3.284,
+        "cosine_dist": 0.3356
+      }
+    },
+    "Voynich_Rings": {
+      "Ancient_Recipes_and_Treatises_All": {
+        "euclidean": 1.602,
+        "manhattan": 3.071,
+        "cosine_dist": 0.3379
+      },
+      "Ancient_Botanical_and_Diagram_Labels_All": {
+        "euclidean": 2.203,
+        "manhattan": 5.444,
+        "cosine_dist": 0.6802
+      },
+      "Ancient_Circular_and_Astro_Apparatus_All": {
+        "euclidean": 1.873,
+        "manhattan": 4.059,
+        "cosine_dist": 0.3824
+      }
+    }
+  },
+  "alignment_detailed_distances": {
+    "Voynich_Prose": {
+      "Ancient_Recipes_and_Treatises_All": {
+        "euclidean": 0.218,
+        "manhattan": 0.422,
+        "cosine_dist": 0.0068
+      },
+      "Ancient_Recipes_Only": {
+        "euclidean": 0.435,
+        "manhattan": 0.706,
+        "cosine_dist": 0.0261
+      },
+      "Ancient_Treatises_Prose_Verse_Only": {
+        "euclidean": 0.354,
+        "manhattan": 0.645,
+        "cosine_dist": 0.0125
+      },
+      "Ancient_Botanical_and_Diagram_Labels_All": {
+        "euclidean": 2.435,
+        "manhattan": 6.405,
+        "cosine_dist": 0.9219
+      },
+      "Ancient_Circular_and_Astro_Apparatus_All": {
+        "euclidean": 2.185,
+        "manhattan": 5.206,
+        "cosine_dist": 0.5588
+      },
+      "Ancient_Circular_Wheel_Only_O910_75v": {
+        "euclidean": 2.399,
+        "manhattan": 6.063,
+        "cosine_dist": 0.5965
+      }
+    },
+    "Voynich_Labels": {
+      "Ancient_Recipes_and_Treatises_All": {
+        "euclidean": 2.354,
+        "manhattan": 5.942,
+        "cosine_dist": 0.8139
+      },
+      "Ancient_Recipes_Only": {
+        "euclidean": 2.367,
+        "manhattan": 5.88,
+        "cosine_dist": 0.9134
+      },
+      "Ancient_Treatises_Prose_Verse_Only": {
+        "euclidean": 2.382,
+        "manhattan": 6.127,
+        "cosine_dist": 0.7634
+      },
+      "Ancient_Botanical_and_Diagram_Labels_All": {
+        "euclidean": 0.465,
+        "manhattan": 0.573,
+        "cosine_dist": 0.033
+      },
+      "Ancient_Circular_and_Astro_Apparatus_All": {
+        "euclidean": 1.708,
+        "manhattan": 3.284,
+        "cosine_dist": 0.3356
+      },
+      "Ancient_Circular_Wheel_Only_O910_75v": {
+        "euclidean": 1.477,
+        "manhattan": 2.427,
+        "cosine_dist": 0.2005
+      }
+    },
+    "Voynich_Rings": {
+      "Ancient_Recipes_and_Treatises_All": {
+        "euclidean": 1.602,
+        "manhattan": 3.071,
+        "cosine_dist": 0.3379
+      },
+      "Ancient_Recipes_Only": {
+        "euclidean": 1.659,
+        "manhattan": 3.391,
+        "cosine_dist": 0.3901
+      },
+      "Ancient_Treatises_Prose_Verse_Only": {
+        "euclidean": 1.618,
+        "manhattan": 3.256,
+        "cosine_dist": 0.3207
+      },
+      "Ancient_Botanical_and_Diagram_Labels_All": {
+        "euclidean": 2.203,
+        "manhattan": 5.444,
+        "cosine_dist": 0.6802
+      },
+      "Ancient_Circular_and_Astro_Apparatus_All": {
+        "euclidean": 1.873,
+        "manhattan": 4.059,
+        "cosine_dist": 0.3824
+      },
+      "Ancient_Circular_Wheel_Only_O910_75v": {
+        "euclidean": 2.118,
+        "manhattan": 4.916,
+        "cosine_dist": 0.4351
+      }
+    }
+  },
+  "cohabitation_unification_index": {
+    "medieval": {
+      "n_manuscripts": 6,
+      "manuscripts_with_all_3_regimes": 1,
+      "manuscripts_with_2_regimes": 3,
+      "manuscripts_with_1_regime": 2,
+      "strata_with_ge2_regimes": 1,
+      "n_strata": 11,
+      "folios_with_ge2_regimes": 0,
+      "n_folios": 48,
+      "by_manuscript": {
+        "BL_EGERTON_747": [
+          "Ancient_Botanical_and_Diagram_Labels",
+          "Ancient_Recipes_and_Treatises"
+        ],
+        "CUL_DD_6_9": [
+          "Ancient_Recipes_and_Treatises"
+        ],
+        "CUL_EE_1_15": [
+          "Ancient_Botanical_and_Diagram_Labels",
+          "Ancient_Recipes_and_Treatises"
+        ],
+        "CUL_EE_6_41": [
+          "Ancient_Recipes_and_Treatises"
+        ],
+        "CUL_KK_6_33": [
+          "Ancient_Circular_and_Astro_Apparatus",
+          "Ancient_Recipes_and_Treatises"
+        ],
+        "TRIN_O_9_10": [
+          "Ancient_Botanical_and_Diagram_Labels",
+          "Ancient_Circular_and_Astro_Apparatus",
+          "Ancient_Recipes_and_Treatises"
+        ]
+      }
+    },
+    "voynich": {
+      "n_folios_with_any_regime": 225,
+      "folios_with_all_3_regimes": [
+        "f68r1",
+        "f68r2",
+        "f68v3",
+        "f69r"
+      ],
+      "n_folios_with_all_3_regimes": 4,
+      "n_folios_with_2_regimes": 54,
+      "n_folios_with_1_regime": 167,
+      "n_quires": 18,
+      "quires_with_all_3_regimes": [
+        "H",
+        "I",
+        "J"
+      ],
+      "n_quires_with_all_3_regimes": 3,
+      "quires_with_2_regimes": [
+        "A",
+        "B",
+        "C",
+        "F",
+        "G",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "S",
+        "T"
+      ],
+      "hands_with_all_3_regimes": [
+        "H1",
+        "H2",
+        "H4"
+      ],
+      "by_hand": {
+        "H1": [
+          "Labels",
+          "Prose",
+          "Rings"
+        ],
+        "H2": [
+          "Labels",
+          "Prose",
+          "Rings"
+        ],
+        "H3": [
+          "Labels",
+          "Prose"
+        ],
+        "H4": [
+          "Labels",
+          "Prose",
+          "Rings"
+        ],
+        "H5": [
+          "Labels",
+          "Prose"
+        ]
+      }
+    }
+  },
+  "within_hand_morphological_switching": {
+    "H1": {
+      "Prose": {
+        "n_entries": 251,
+        "n_tokens": 10051,
+        "entry_init_o_pct": 6.4,
+        "entry_init_gallows_pct": 74.5,
+        "tok_q_init_pct": 10.0,
+        "tok_o_init_pct": 16.1,
+        "tok_no_chsh_pct": 53.8
+      },
+      "Labels": {
+        "n_entries": 269,
+        "n_tokens": 285,
+        "entry_init_o_pct": 48.7,
+        "entry_init_gallows_pct": 5.9,
+        "tok_q_init_pct": 0.4,
+        "tok_o_init_pct": 47.4,
+        "tok_no_chsh_pct": 78.2
+      },
+      "Rings": {
+        "n_entries": 4,
+        "n_tokens": 187,
+        "entry_init_o_pct": 50.0,
+        "entry_init_gallows_pct": 0.0,
+        "tok_q_init_pct": 0.5,
+        "tok_o_init_pct": 14.4,
+        "tok_no_chsh_pct": 94.1
+      }
+    },
+    "H2": {
+      "Prose": {
+        "n_entries": 178,
+        "n_tokens": 10678,
+        "entry_init_o_pct": 6.7,
+        "entry_init_gallows_pct": 75.3,
+        "tok_q_init_pct": 19.7,
+        "tok_o_init_pct": 22.1,
+        "tok_no_chsh_pct": 63.3
+      },
+      "Labels": {
+        "n_entries": 125,
+        "n_tokens": 135,
+        "entry_init_o_pct": 58.4,
+        "entry_init_gallows_pct": 1.6,
+        "tok_q_init_pct": 3.0,
+        "tok_o_init_pct": 56.3,
+        "tok_no_chsh_pct": 82.2
+      },
+      "Rings": {
+        "n_entries": 6,
+        "n_tokens": 190,
+        "entry_init_o_pct": 66.7,
+        "entry_init_gallows_pct": 33.3,
+        "tok_q_init_pct": 6.3,
+        "tok_o_init_pct": 42.1,
+        "tok_no_chsh_pct": 61.1
+      }
+    },
+    "H3": {
+      "Prose": {
+        "n_entries": 294,
+        "n_tokens": 11739,
+        "entry_init_o_pct": 2.4,
+        "entry_init_gallows_pct": 88.4,
+        "tok_q_init_pct": 16.5,
+        "tok_o_init_pct": 23.4,
+        "tok_no_chsh_pct": 62.0
+      },
+      "Labels": {
+        "n_entries": 2,
+        "n_tokens": 5,
+        "entry_init_o_pct": 100.0,
+        "entry_init_gallows_pct": 0.0,
+        "tok_q_init_pct": 0.0,
+        "tok_o_init_pct": 40.0,
+        "tok_no_chsh_pct": 80.0
+      },
+      "Rings": null
+    },
+    "H4": {
+      "Prose": {
+        "n_entries": 26,
+        "n_tokens": 501,
+        "entry_init_o_pct": 30.8,
+        "entry_init_gallows_pct": 30.8,
+        "tok_q_init_pct": 6.4,
+        "tok_o_init_pct": 19.2,
+        "tok_no_chsh_pct": 62.5
+      },
+      "Labels": {
+        "n_entries": 120,
+        "n_tokens": 141,
+        "entry_init_o_pct": 70.8,
+        "entry_init_gallows_pct": 0.8,
+        "tok_q_init_pct": 0.7,
+        "tok_o_init_pct": 63.1,
+        "tok_no_chsh_pct": 66.7
+      },
+      "Rings": {
+        "n_entries": 62,
+        "n_tokens": 1674,
+        "entry_init_o_pct": 74.2,
+        "entry_init_gallows_pct": 1.6,
+        "tok_q_init_pct": 1.6,
+        "tok_o_init_pct": 37.3,
+        "tok_no_chsh_pct": 66.3
+      }
+    },
+    "H5": {
+      "Prose": {
+        "n_entries": 16,
+        "n_tokens": 837,
+        "entry_init_o_pct": 6.2,
+        "entry_init_gallows_pct": 87.5,
+        "tok_q_init_pct": 11.8,
+        "tok_o_init_pct": 17.3,
+        "tok_no_chsh_pct": 56.5
+      },
+      "Labels": {
+        "n_entries": 51,
+        "n_tokens": 55,
+        "entry_init_o_pct": 11.8,
+        "entry_init_gallows_pct": 17.6,
+        "tok_q_init_pct": 7.3,
+        "tok_o_init_pct": 10.9,
+        "tok_no_chsh_pct": 90.9
+      },
+      "Rings": null
+    }
+  },
+  "within_shared_folios_switching": {
+    "n_folios_ge2_regimes": 58,
+    "Prose": {
+      "n_entries": 175,
+      "n_tokens": 7447,
+      "entry_init_o_pct": 11.4,
+      "entry_init_gallows_pct": 50.9,
+      "tok_q_init_pct": 19.8,
+      "tok_o_init_pct": 18.3,
+      "tok_no_chsh_pct": 62.1
+    },
+    "Labels": {
+      "n_entries": 564,
+      "n_tokens": 615,
+      "entry_init_o_pct": 52.3,
+      "entry_init_gallows_pct": 5.0,
+      "tok_q_init_pct": 1.6,
+      "tok_o_init_pct": 49.8,
+      "tok_no_chsh_pct": 77.6
+    },
+    "Rings": {
+      "n_entries": 63,
+      "n_tokens": 1777,
+      "entry_init_o_pct": 77.8,
+      "entry_init_gallows_pct": 3.2,
+      "tok_q_init_pct": 2.1,
+      "tok_o_init_pct": 36.2,
+      "tok_no_chsh_pct": 68.9
+    }
+  }
+}

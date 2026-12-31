@@ -1,0 +1,238 @@
+manuscript_id,stratum,folio,canvas_index,item_id,unit_type,boundary_signal,opening_position,body_form,text_image_relation,image_unit_count,codicological_context,confidence
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.1r,8,BL_EGERTON_747_8_01,plant_entry,initial,rubricated_initial_in_col,prose,integrated,2,parchment; 2-col layout with painted plant figures,certain
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.4v,15,BL_EGERTON_747_15_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.8r,22,BL_EGERTON_747_22_01,plant_entry,initial,rubricated_initial_in_col,prose,integrated,2,parchment; 2-col layout with painted plant figures,certain
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.11v,29,BL_EGERTON_747_29_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.15r,36,BL_EGERTON_747_36_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.18v,43,BL_EGERTON_747_43_01,plant_entry,initial,rubricated_initial_in_col,prose,integrated,2,parchment; 2-col layout with painted plant figures,certain
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.22r,50,BL_EGERTON_747_50_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.25v,57,BL_EGERTON_747_57_01,plant_entry,initial,rubricated_initial_in_col,prose,integrated,2,parchment; 2-col layout with painted plant figures,certain
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.29r,64,BL_EGERTON_747_64_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.32v,71,BL_EGERTON_747_71_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.36r,78,BL_EGERTON_747_78_01,plant_entry,initial,rubricated_initial_in_col,prose,integrated,2,parchment; 2-col layout with painted plant figures,certain
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.39v,85,BL_EGERTON_747_85_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.43r,92,BL_EGERTON_747_92_01,plant_entry,initial,rubricated_initial_in_col,prose,integrated,2,parchment; 2-col layout with painted plant figures,certain
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.46v,99,BL_EGERTON_747_99_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.50r,106,BL_EGERTON_747_106_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.54r,114,BL_EGERTON_747_114_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.57v,121,BL_EGERTON_747_121_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.61r,128,BL_EGERTON_747_128_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.64v,135,BL_EGERTON_747_135_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.68r,142,BL_EGERTON_747_142_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.71v,149,BL_EGERTON_747_149_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.75r,156,BL_EGERTON_747_156_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.78v,163,BL_EGERTON_747_163_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.82r,170,BL_EGERTON_747_170_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.85v,177,BL_EGERTON_747_177_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.89r,184,BL_EGERTON_747_184_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.92v,191,BL_EGERTON_747_191_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.96r,198,BL_EGERTON_747_198_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.99v,205,BL_EGERTON_747_205_01,,,,,,,,
+BL_EGERTON_747,Tractatus_de_herbis_1r_106v,f.103r,212,BL_EGERTON_747_212_01,,,,,,,,
+BL_EGERTON_747,Plant_images_106v_109r,f.106v,219,BL_EGERTON_747_219_01,plant_entry,blank_space,below_or_beside_plant,label_sequence,below,2,parchment; separate plant-image gathering ff.106v-109r,certain
+BL_EGERTON_747,Plant_images_106v_109r,f.107r,220,BL_EGERTON_747_220_01,plant_entry,blank_space,below_or_beside_plant,label_sequence,below,2,parchment; separate plant-image gathering ff.106v-109r,certain
+BL_EGERTON_747,Plant_images_106v_109r,f.107v,221,BL_EGERTON_747_221_01,plant_entry,blank_space,below_or_beside_plant,label_sequence,below,2,parchment; separate plant-image gathering ff.106v-109r,certain
+BL_EGERTON_747,Plant_images_106v_109r,f.108r,222,BL_EGERTON_747_222_01,plant_entry,blank_space,below_or_beside_plant,label_sequence,below,2,parchment; separate plant-image gathering ff.106v-109r,certain
+BL_EGERTON_747,Plant_images_106v_109r,f.108v,223,BL_EGERTON_747_223_01,plant_entry,blank_space,below_or_beside_plant,label_sequence,below,2,parchment; separate plant-image gathering ff.106v-109r,certain
+BL_EGERTON_747,Plant_images_106v_109r,f.109r,224,BL_EGERTON_747_224_01,plant_entry,blank_space,below_or_beside_plant,label_sequence,below,2,parchment; separate plant-image gathering ff.106v-109r,certain
+TRIN_O_9_10,Diagrams_75v_76r,75v,165,TRIN_O_9_10_165_01,diagram_label,colour,sector_or_body_label,label_sequence,inside_figure,1,parchment; 75v Sphere of Apuleius / 76r Zodiac Man,certain
+TRIN_O_9_10,Diagrams_75v_76r,76r,166,TRIN_O_9_10_166_01,diagram_label,colour,sector_or_body_label,label_sequence,inside_figure,1,parchment; 75v Sphere of Apuleius / 76r Zodiac Man,certain
+TRIN_O_9_10,Herbal_lapidary_89r_113r,89r,192,TRIN_O_9_10_192_01,plant_entry,initial,blue_red_initial_plus_marginal_rubric,verse,unrelated,0,parchment; 2-col continuous verse; no plant illustrations,certain
+TRIN_O_9_10,Herbal_lapidary_89r_113r,89v,193,TRIN_O_9_10_193_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,90v,195,TRIN_O_9_10_195_01,plant_entry,initial,blue_red_initial_plus_marginal_rubric,verse,unrelated,0,parchment; 2-col continuous verse; no plant illustrations,certain
+TRIN_O_9_10,Herbal_lapidary_89r_113r,91v,197,TRIN_O_9_10_197_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,92r,198,TRIN_O_9_10_198_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,93r,200,TRIN_O_9_10_200_01,plant_entry,initial,blue_red_initial_plus_marginal_rubric,verse,unrelated,0,parchment; 2-col continuous verse; no plant illustrations,certain
+TRIN_O_9_10,Herbal_lapidary_89r_113r,94r,202,TRIN_O_9_10_202_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,94v,203,TRIN_O_9_10_203_01,plant_entry,initial,blue_red_initial_plus_marginal_rubric,verse,unrelated,0,parchment; 2-col continuous verse; no plant illustrations,certain
+TRIN_O_9_10,Herbal_lapidary_89r_113r,95v,205,TRIN_O_9_10_205_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,96v,207,TRIN_O_9_10_207_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,97r,208,TRIN_O_9_10_208_01,plant_entry,initial,blue_red_initial_plus_marginal_rubric,verse,unrelated,0,parchment; 2-col continuous verse; no plant illustrations,certain
+TRIN_O_9_10,Herbal_lapidary_89r_113r,98r,210,TRIN_O_9_10_210_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,99r,212,TRIN_O_9_10_212_01,plant_entry,initial,blue_red_initial_plus_marginal_rubric,verse,unrelated,0,parchment; 2-col continuous verse; no plant illustrations,certain
+TRIN_O_9_10,Herbal_lapidary_89r_113r,99v,213,TRIN_O_9_10_213_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,100v,215,TRIN_O_9_10_215_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,101v,217,TRIN_O_9_10_217_01,plant_entry,initial,blue_red_initial_plus_marginal_rubric,verse,unrelated,0,parchment; 2-col continuous verse; no plant illustrations,certain
+TRIN_O_9_10,Herbal_lapidary_89r_113r,102r,218,TRIN_O_9_10_218_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,103r,220,TRIN_O_9_10_220_01,plant_entry,initial,blue_red_initial_plus_marginal_rubric,verse,unrelated,0,parchment; 2-col continuous verse; no plant illustrations,certain
+TRIN_O_9_10,Herbal_lapidary_89r_113r,104r,222,TRIN_O_9_10_222_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,104v,223,TRIN_O_9_10_223_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,105v,225,TRIN_O_9_10_225_01,plant_entry,initial,blue_red_initial_plus_marginal_rubric,verse,unrelated,0,parchment; 2-col continuous verse; no plant illustrations,certain
+TRIN_O_9_10,Herbal_lapidary_89r_113r,106v,227,TRIN_O_9_10_227_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,107r,228,TRIN_O_9_10_228_01,plant_entry,initial,blue_red_initial_plus_marginal_rubric,verse,unrelated,0,parchment; 2-col continuous verse; no plant illustrations,certain
+TRIN_O_9_10,Herbal_lapidary_89r_113r,108r,230,TRIN_O_9_10_230_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,109r,232,TRIN_O_9_10_232_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,109v,233,TRIN_O_9_10_233_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,110v,235,TRIN_O_9_10_235_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,111v,237,TRIN_O_9_10_237_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,112r,238,TRIN_O_9_10_238_01,,,,,,,,
+TRIN_O_9_10,Herbal_lapidary_89r_113r,113r,240,TRIN_O_9_10_240_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:1r,20,CUL_KK_6_33_20_01,table_entry,colour,red_header_above_grid,table,integrated,1,parchment; Part 2 astronomical calendar/tables,certain
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:1v,21,CUL_KK_6_33_21_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:2r,22,CUL_KK_6_33_22_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:2v,23,CUL_KK_6_33_23_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:3r,24,CUL_KK_6_33_24_01,table_entry,colour,red_header_above_grid,table,integrated,1,parchment; Part 2 astronomical calendar/tables,certain
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:3v,25,CUL_KK_6_33_25_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:4r,26,CUL_KK_6_33_26_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:4v,27,CUL_KK_6_33_27_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:5r,28,CUL_KK_6_33_28_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:5v,29,CUL_KK_6_33_29_01,table_entry,colour,red_header_above_grid,table,integrated,1,parchment; Part 2 astronomical calendar/tables,certain
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:6r,30,CUL_KK_6_33_30_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:6v,31,CUL_KK_6_33_31_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:7r,32,CUL_KK_6_33_32_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:7v,33,CUL_KK_6_33_33_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:8r,36,CUL_KK_6_33_36_01,table_entry,colour,red_header_above_grid,table,integrated,1,parchment; Part 2 astronomical calendar/tables,certain
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:8v,37,CUL_KK_6_33_37_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:9r,40,CUL_KK_6_33_40_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:9v,41,CUL_KK_6_33_41_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:10r,42,CUL_KK_6_33_42_01,table_entry,colour,red_header_above_grid,table,integrated,1,parchment; Part 2 astronomical calendar/tables,certain
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:10v,43,CUL_KK_6_33_43_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:11r,44,CUL_KK_6_33_44_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:11v,45,CUL_KK_6_33_45_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:12r,46,CUL_KK_6_33_46_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:12v,47,CUL_KK_6_33_47_01,table_entry,colour,red_header_above_grid,table,integrated,1,parchment; Part 2 astronomical calendar/tables,certain
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:13r,48,CUL_KK_6_33_48_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:13v,49,CUL_KK_6_33_49_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:14r,50,CUL_KK_6_33_50_01,,,,,,,,
+CUL_KK_6_33,Part2_astro_tables_1_1r_14v,1:14v,51,CUL_KK_6_33_51_01,,,,,,,,
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:1r,52,CUL_KK_6_33_52_01,recipe,rubric,red_rubric_line_start,recipe_formula,unrelated,0,paper/parchment; single-col medical recipes + later numbering,certain
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:1v,53,CUL_KK_6_33_53_01,,,,,,,,
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:2r,54,CUL_KK_6_33_54_01,,,,,,,,
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:2v,55,CUL_KK_6_33_55_01,,,,,,,,
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:3r,56,CUL_KK_6_33_56_01,,,,,,,,
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:3v,57,CUL_KK_6_33_57_01,,,,,,,,
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:4r,58,CUL_KK_6_33_58_01,recipe,rubric,red_rubric_line_start,recipe_formula,unrelated,0,paper/parchment; single-col medical recipes + later numbering,certain
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:4v,59,CUL_KK_6_33_59_01,,,,,,,,
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:5r,60,CUL_KK_6_33_60_01,,,,,,,,
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:5v,61,CUL_KK_6_33_61_01,,,,,,,,
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:6r,62,CUL_KK_6_33_62_01,,,,,,,,
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:6v,63,CUL_KK_6_33_63_01,,,,,,,,
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:7r,64,CUL_KK_6_33_64_01,,,,,,,,
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:7v,65,CUL_KK_6_33_65_01,recipe,rubric,red_rubric_line_start,recipe_formula,unrelated,0,paper/parchment; single-col medical recipes + later numbering,certain
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:8r,66,CUL_KK_6_33_66_01,,,,,,,,
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:8v,67,CUL_KK_6_33_67_01,,,,,,,,
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:9r,68,CUL_KK_6_33_68_01,,,,,,,,
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:9v,69,CUL_KK_6_33_69_01,,,,,,,,
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:10r,70,CUL_KK_6_33_70_01,,,,,,,,
+CUL_KK_6_33,Part3_recipes_2_1r_10v,2:10v,71,CUL_KK_6_33_71_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:29r,92,CUL_KK_6_33_92_01,recipe,rubric,red_rubric_and_paraph,recipe_formula,unrelated,0,single-col recipes with marginal/rubricated boundaries,certain
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:31r,96,CUL_KK_6_33_96_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:34r,100,CUL_KK_6_33_100_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:36r,104,CUL_KK_6_33_104_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:38r,108,CUL_KK_6_33_108_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:40r,112,CUL_KK_6_33_112_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:42r,116,CUL_KK_6_33_116_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:44r,120,CUL_KK_6_33_120_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:46v,125,CUL_KK_6_33_125_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:48v,129,CUL_KK_6_33_129_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:50v,133,CUL_KK_6_33_133_01,recipe,rubric,red_rubric_and_paraph,recipe_formula,unrelated,0,single-col recipes with marginal/rubricated boundaries,certain
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:52v,137,CUL_KK_6_33_137_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:62v,157,CUL_KK_6_33_157_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:64v,161,CUL_KK_6_33_161_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:66v,165,CUL_KK_6_33_165_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:69r,170,CUL_KK_6_33_170_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:71r,174,CUL_KK_6_33_174_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:73r,178,CUL_KK_6_33_178_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:75r,182,CUL_KK_6_33_182_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:77r,186,CUL_KK_6_33_186_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:79r,190,CUL_KK_6_33_190_01,recipe,rubric,red_rubric_and_paraph,recipe_formula,unrelated,0,single-col recipes with marginal/rubricated boundaries,certain
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:81r,194,CUL_KK_6_33_194_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:83r,198,CUL_KK_6_33_198_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:85v,203,CUL_KK_6_33_203_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:87v,207,CUL_KK_6_33_207_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:89v,211,CUL_KK_6_33_211_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:91v,215,CUL_KK_6_33_215_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:93v,219,CUL_KK_6_33_219_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:95v,223,CUL_KK_6_33_223_01,,,,,,,,
+CUL_KK_6_33,Part3_numbered_recipes_2_29r_onward,2:97v,227,CUL_KK_6_33_227_01,,,,,,,,
+CUL_EE_1_15,Mixed_leaf_11r,11r,28,CUL_EE_1_15_28_01,diagram_label,blank_space,body_label_around_zodiac_man,label_sequence,inside_figure,1,paper; f.11r zodiac man + mnemonic verse + recipe,certain
+CUL_EE_1_15,Control_recipes_1r_50v,1r,8,CUL_EE_1_15_8_01,recipe,paragraph_break,indented_or_headed_entry,recipe_formula,unrelated,0,paper; cursive medical recipes and index list,certain
+CUL_EE_1_15,Control_recipes_1r_50v,2v,11,CUL_EE_1_15_11_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,4r,14,CUL_EE_1_15_14_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,5v,17,CUL_EE_1_15_17_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,7v,21,CUL_EE_1_15_21_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,9r,24,CUL_EE_1_15_24_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,10v,27,CUL_EE_1_15_27_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,12r,30,CUL_EE_1_15_30_01,recipe,paragraph_break,indented_or_headed_entry,recipe_formula,unrelated,0,paper; cursive medical recipes and index list,certain
+CUL_EE_1_15,Control_recipes_1r_50v,14r,34,CUL_EE_1_15_34_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,15v,37,CUL_EE_1_15_37_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,17r,40,CUL_EE_1_15_40_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,18v,43,CUL_EE_1_15_43_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,21v,49,CUL_EE_1_15_49_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,23r,52,CUL_EE_1_15_52_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,24v,55,CUL_EE_1_15_55_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,26v,59,CUL_EE_1_15_59_01,recipe,paragraph_break,indented_or_headed_entry,recipe_formula,unrelated,0,paper; cursive medical recipes and index list,certain
+CUL_EE_1_15,Control_recipes_1r_50v,28r,62,CUL_EE_1_15_62_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,29v,65,CUL_EE_1_15_65_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,31r,68,CUL_EE_1_15_68_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,33r,72,CUL_EE_1_15_72_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,34v,75,CUL_EE_1_15_75_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,36r,78,CUL_EE_1_15_78_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,37v,81,CUL_EE_1_15_81_01,recipe,paragraph_break,indented_or_headed_entry,recipe_formula,unrelated,0,paper; cursive medical recipes and index list,certain
+CUL_EE_1_15,Control_recipes_1r_50v,39v,85,CUL_EE_1_15_85_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,41r,88,CUL_EE_1_15_88_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,42v,91,CUL_EE_1_15_91_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,44r,94,CUL_EE_1_15_94_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,46r,98,CUL_EE_1_15_98_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,47v,101,CUL_EE_1_15_101_01,,,,,,,,
+CUL_EE_1_15,Control_recipes_1r_50v,49r,104,CUL_EE_1_15_104_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,1r,6,CUL_EE_6_41_6_01,continuous_treatise,initial,blue_red_flourished_initial,prose,unrelated,0,parchment; 1-col/2-col scholastic treatise + marginal notes,certain
+CUL_EE_6_41,Control_medical_1r_50v,2v,9,CUL_EE_6_41_9_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,4r,12,CUL_EE_6_41_12_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,6r,16,CUL_EE_6_41_16_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,7v,19,CUL_EE_6_41_19_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,9r,22,CUL_EE_6_41_22_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,11r,26,CUL_EE_6_41_26_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,12v,29,CUL_EE_6_41_29_01,continuous_treatise,initial,blue_red_flourished_initial,prose,unrelated,0,parchment; 1-col/2-col scholastic treatise + marginal notes,certain
+CUL_EE_6_41,Control_medical_1r_50v,14r,32,CUL_EE_6_41_32_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,16r,36,CUL_EE_6_41_36_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,17v,39,CUL_EE_6_41_39_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,19r,42,CUL_EE_6_41_42_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,21r,46,CUL_EE_6_41_46_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,22v,49,CUL_EE_6_41_49_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,24r,52,CUL_EE_6_41_52_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,26r,56,CUL_EE_6_41_56_01,continuous_treatise,initial,blue_red_flourished_initial,prose,unrelated,0,parchment; 1-col/2-col scholastic treatise + marginal notes,certain
+CUL_EE_6_41,Control_medical_1r_50v,27v,59,CUL_EE_6_41_59_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,29r,62,CUL_EE_6_41_62_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,31r,66,CUL_EE_6_41_66_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,32v,69,CUL_EE_6_41_69_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,34r,72,CUL_EE_6_41_72_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,36r,76,CUL_EE_6_41_76_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,37v,79,CUL_EE_6_41_79_01,continuous_treatise,initial,blue_red_flourished_initial,prose,unrelated,0,parchment; 1-col/2-col scholastic treatise + marginal notes,certain
+CUL_EE_6_41,Control_medical_1r_50v,39r,82,CUL_EE_6_41_82_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,41r,86,CUL_EE_6_41_86_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,42v,89,CUL_EE_6_41_89_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,44r,92,CUL_EE_6_41_92_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,46r,96,CUL_EE_6_41_96_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,47v,99,CUL_EE_6_41_99_01,,,,,,,,
+CUL_EE_6_41,Control_medical_1r_50v,49r,102,CUL_EE_6_41_102_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,1r,0,CUL_DD_6_9_0_01,recipe,blank_space,centered_or_underlined_heading,recipe_formula,unrelated,0,paper; household/medical recipes with blank-space separation,certain
+CUL_DD_6_9,Control_recipes_1r_50v,5v,7,CUL_DD_6_9_7_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,7r,10,CUL_DD_6_9_10_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,8v,13,CUL_DD_6_9_13_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,10r,16,CUL_DD_6_9_16_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,11v,19,CUL_DD_6_9_19_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,13r,22,CUL_DD_6_9_22_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,14v,25,CUL_DD_6_9_25_01,recipe,blank_space,centered_or_underlined_heading,recipe_formula,unrelated,0,paper; household/medical recipes with blank-space separation,certain
+CUL_DD_6_9,Control_recipes_1r_50v,16r,28,CUL_DD_6_9_28_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,17v,31,CUL_DD_6_9_31_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,19r,34,CUL_DD_6_9_34_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,20v,37,CUL_DD_6_9_37_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,22r,40,CUL_DD_6_9_40_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,23v,43,CUL_DD_6_9_43_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,26r,48,CUL_DD_6_9_48_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,28r,52,CUL_DD_6_9_52_01,recipe,blank_space,centered_or_underlined_heading,recipe_formula,unrelated,0,paper; household/medical recipes with blank-space separation,certain
+CUL_DD_6_9,Control_recipes_1r_50v,29v,55,CUL_DD_6_9_55_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,31r,58,CUL_DD_6_9_58_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,32v,61,CUL_DD_6_9_61_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,34r,64,CUL_DD_6_9_64_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,35v,67,CUL_DD_6_9_67_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,37r,70,CUL_DD_6_9_70_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,38v,73,CUL_DD_6_9_73_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,40r,76,CUL_DD_6_9_76_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,41v,79,CUL_DD_6_9_79_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,43r,82,CUL_DD_6_9_82_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,44v,85,CUL_DD_6_9_85_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,46r,88,CUL_DD_6_9_88_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,47v,91,CUL_DD_6_9_91_01,,,,,,,,
+CUL_DD_6_9,Control_recipes_1r_50v,49r,94,CUL_DD_6_9_94_01,,,,,,,,
