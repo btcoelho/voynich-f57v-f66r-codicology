@@ -118,6 +118,10 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
    - **Elementary baselines:** Just **`2` features (`start_q` + `has_chsh`)** already reach **`90.00%`** locus accuracy (`4` features: `90.74%`; full `17`-feature NB: `93.70%`).
    - **Stability:** Holds across `ZL3b` reading variants (`92.48%–93.70%`) and stricter locus criteria (`95.40%–97.79%`, including `1` locus per folio).
    - **Independent `P–C–R–L` validation:** The relative ordering `P < C < R < L` holds in all independent splits (even-to-odd quires `94.44%`; non-diagrams `H,B,P,S` → diagrams `A,C,Z` **`91.30%`**), though odd-to-even quires (`82.10%`) reveals that the absolute `0` threshold depends on training calibration (`P -1.2181 < C -0.8107 < R -0.7552 < L -0.2538`).
+6. **Module 3B — Ordering, Calibration & Ordinal Ridge ([`scripts/exp_mod3b_ordinal_and_calibration.py`](scripts/exp_mod3b_ordinal_and_calibration.py), [`results/mod3b_ordinal_calibration.json`](results/mod3b_ordinal_calibration.json)):**
+   - **Ordering consistency:** Across all `8` independent splits, Spearman $\rho$ (`+0.4707` to `+0.7195`, $p \le 0.0020$), Kendall $\tau_b$ (`+0.3782` to `+0.5891`), and `C-index` (`0.7686–0.9742`) confirm `P–C–R–L`.
+   - **Calibration (intercept vs. slope):** In `Odd → Even Quires`, both intercept (`alpha = -0.5444`) and slope (`beta = 0.4966`, $R^2 = 0.9958$) shift due to fewer `L` loci in odd quires.
+   - **Ordinal Ridge (`y ∈ {0,1,2,3}`):** Eliminates fixed-threshold sensitivity and raises `Odd → Even Quires` from `rho = +0.4707` (`AUC = 0.8123`) to **`rho = +0.6171`** (**`AUC = 0.9117`**, `C = 0.8623`), with `P < {C, R} < L` across all `8` splits (`AUC = 0.8058–1.0000`).
 
 ---
 
@@ -151,6 +155,7 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_mod2b_geometry_controls.py
    python3 scripts/exp_mod3_grammar_generalization.py
    python3 scripts/audit_graphic_grammar.py
+   python3 scripts/exp_mod3b_ordinal_and_calibration.py
    ```
 
 ## Author & Acknowledgments

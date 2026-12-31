@@ -115,6 +115,10 @@ Para enquadrar `f57v` e `f66r` no códice completo (`226` fólios, `18` cadernos
    - **Classificadores elementares:** apenas **`2` características (`start_q` + `has_chsh`)** atingem **`90.00%`** (`4` características: `90.74%`; NB completo de `17`: `93.70%`).
    - **Estabilidade:** mantém-se nas variantes de leitura `ZL3b` (`92.48%–93.70%`) e em critérios mais estritos (`95.40%–97.79%`, incluindo `1` *locus* por fólio).
    - **Validação independente `P–C–R–L`:** a ordenação relativa `P < C < R < L` mantém-se em todos os *splits* independentes (pares → ímpares `94.44%`; não-diagramas `H,B,P,S` → diagramas `A,C,Z` **`91.30%`**), mas ímpares → pares (`82.10%`) mostra que o limiar absoluto `0` depende da calibração do treino (`P -1.2181 < C -0.8107 < R -0.7552 < L -0.2538`).
+6. **Módulo 3B — Ordenação, Calibração e *Ordinal Ridge* ([`scripts/exp_mod3b_ordinal_and_calibration.py`](scripts/exp_mod3b_ordinal_and_calibration.py), [`results/mod3b_ordinal_calibration.json`](results/mod3b_ordinal_calibration.json)):**
+   - **Consistência ordinal:** em todos os `8` *splits* independentes, Spearman $\rho$ (`+0.4707` a `+0.7195`, $p \le 0.0020$), Kendall $\tau_b$ (`+0.3782` a `+0.5891`) e `C-index` (`0.7686–0.9742`) confirmam `P–C–R–L`.
+   - **Calibração (intercepto vs. inclinação):** em `Odd → Even Quires`, alteram-se tanto o intercepto ($\alpha = -0.5444$) como a inclinação ($\beta = 0.4966$, $R^2 = 0.9958$), devido ao menor número de rótulos `L` nos cadernos ímpares.
+   - ***Ordinal Ridge* (`y ∈ {0,1,2,3}`):** elimina a dependência do limiar `0` e sobe `Odd → Even Quires` de $\rho = +0.4707$ (`AUC = 0.8123`) para **$\rho = +0.6171$** (**`AUC = 0.9117`**, `C = 0.8623`), mantendo `P < {C, R} < L` nos `8` *splits* (`AUC = 0.8058–1.0000`).
 
 ---
 
