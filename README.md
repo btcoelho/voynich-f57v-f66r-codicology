@@ -130,7 +130,7 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
    - **Paired folio-bootstrap of class differences (`1,000` resamples):** `C - P = +0.7187` (`[0.5799, 0.8675]`, $p = 0.0000$), `L - C = +0.5032` (`[0.2725, 0.7171]`, $p = 0.0000$), and `L - P = +1.2219` (`[1.0133, 1.4211]`, $p = 0.0000$) are all strictly positive, whereas `R - C = +0.2118` (`[-0.1155, +0.5158]`, $p = 0.1030$) is not statistically separated (`P < C < L` is confirmed; `R` overlaps between `C` and `L`).
    - **Dependence structure control (`GroupKFold`):** Performance holds when excluding entire bifolia (`52` groups: $\rho = 0.6761$, `AUC = 0.9588`) and entire quires (`18` groups: $\rho = 0.6616$, $C = 0.9229$, `AUC = 0.9564`).
    - **Whole-folio audit (`N = 224`):** Class counts `{0: 162, 1: 40, 2: 22, 3: 0}`; 4-class exact accuracy `70.98%`, **within-1 class accuracy `100.00%`** (`0/162` pure-prose folios confused with diagrams; `0/22` diagram folios confused with pure prose).
-   - **Image-based glyph extraction:** Explicitly blocked in the local environment (only `3` HD folio scans locally vs. full 226-folio Beinecke corpus).
+   - **Image-based glyph extraction (0% EVA, `176` Beinecke high-res folio scans) ([`scripts/exp_mod3d_visual_image_audit.py`](scripts/exp_mod3d_visual_image_audit.py), [`results/mod3d_visual_image_results.json`](results/mod3d_visual_image_results.json)):** Script-scale connected ink components (`5–38 × 3–60 px`, shape-only without ink density) separate diagram folios from pure-prose folios at **`AUC = 0.7770`** (`Leave-Folios-Out`) and **`AUC = 0.7378`** (`Leave-Quires-Out`), though raw-pixel components without prior text-box segmentation do not recover the fine ordinal correlation ($\rho = 0.0794–0.1078$; $\rho$ vs. EVA $= 0.0515–0.0685$).
 
 ---
 
@@ -167,6 +167,7 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_mod3b_ordinal_and_calibration.py
    python3 scripts/exp_mod3c_proper_ordinal_and_folio_boot.py
    python3 scripts/exp_mod3d_final_audit.py
+   python3 scripts/exp_mod3d_visual_image_audit.py
    ```
 
 ## Author & Acknowledgments

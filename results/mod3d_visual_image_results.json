@@ -1,0 +1,30 @@
+{
+  "n_mapped_single_folios": 176,
+  "Leave_Folios_Out_all_visual": {
+    "n_folios": 176,
+    "spearman_vs_true_ord": 0.0794,
+    "spearman_vs_eva_pred": 0.0515,
+    "AUC_diagram_vs_pure_prose": 0.777,
+    "mean_class0_pure_prose": 0.3163,
+    "mean_class1_mixed": 0.311,
+    "mean_class2_diagram": 0.5676
+  },
+  "Leave_Quires_Out_all_visual": {
+    "n_folios": 176,
+    "spearman_vs_true_ord": 0.1042,
+    "spearman_vs_eva_pred": 0.0473,
+    "AUC_diagram_vs_pure_prose": 0.7378,
+    "mean_class0_pure_prose": 0.3894,
+    "mean_class1_mixed": 0.4095,
+    "mean_class2_diagram": 0.5309
+  },
+  "Leave_Folios_Out_shape_only_no_density": {
+    "n_folios": 176,
+    "spearman_vs_true_ord": 0.1078,
+    "spearman_vs_eva_pred": 0.0685,
+    "AUC_diagram_vs_pure_prose": 0.777,
+    "mean_class0_pure_prose": 0.3131,
+    "mean_class1_mixed": 0.3204,
+    "mean_class2_diagram": 0.5665
+  }
+}
