@@ -123,6 +123,11 @@ Para enquadrar `f57v` e `f66r` no códice completo (`226` fólios, `18` cadernos
    - ***Cumulative Logit* vs. *Ordinal Ridge*:** o modelo ordinal de *odds* proporcionais supera o *Ordinal Ridge* em todos os *splits* (`5-fold LFO`: $\rho = 0.6797$, $C = 0.9339$, $\text{AUC} = 0.9555$; `Odd → Even`: $\rho = 0.6305$, $\text{AUC} = 0.9150$).
    - ***Bootstrap* por fólios (`1 000` reamostragens):** $\rho = 0.6762$ (`IC95% [0.6023, 0.7387]`), $\tau_b = 0.5538$ (`[0.4927, 0.6048]`), $C = 0.9336$ (`[0.9014, 0.9621]`), com intervalos a 95% sem sobreposição entre `P` (`[0.7114, 0.7934]`), `C` (`[1.3316, 1.5986]`) e `L` (`[1.7667, 2.1632]`).
    - **Codificações e fólios inteiros:** a codificação por classes de traços/glifos (sem letras EVA) obtém $\rho = 0.6836$ (`C = 0.9274`, `AUC = 0.9547`). A predição ordinal de fólios inteiros obtém `AUC = 0.9910` (`224` fólios, $\rho = 0.4668$) e **`AUC = 1.0000`** ao excluir todas as famílias diagramáticas (`A, C, Z`) do treino.
+8. **Módulo 3D — Auditoria Final: Diferenças Emparelhadas, Dependência por Caderno/Bifólio e Matriz de Fólios ([`scripts/exp_mod3d_final_audit.py`](scripts/exp_mod3d_final_audit.py), [`results/mod3d_final_audit.json`](results/mod3d_final_audit.json)):**
+   - ***Bootstrap* emparelhado das diferenças (`1 000` reamostragens de fólios):** `C − P = +0.7187` (`[0.5799, 0.8675]`, $p = 0.0000$), `L − C = +0.5032` (`[0.2725, 0.7171]`, $p = 0.0000$) e `L − P = +1.2219` (`[1.0133, 1.4211]`, $p = 0.0000$) são estritamente positivos, mas `R − C = +0.2118` (`[-0.1155, +0.5158]`, $p = 0.1030$) não separa `R` de `C` (`P < C < L` confirmado; `R` sobrepõe-se entre `C` e `L`).
+   - **Controlo da estrutura de dependência (`GroupKFold`):** mantém-se ao excluir bifólios inteiros (`52` grupos: $\rho = 0.6761$, `AUC = 0.9588`) e cadernos inteiros (`18` grupos: $\rho = 0.6616$, $C = 0.9229$, `AUC = 0.9564`).
+   - **Auditoria de fólios inteiros (`N = 224`):** contagens `{0: 162, 1: 40, 2: 22, 3: 0}`; exatidão exata `70.98%`, **exatidão a ±1 classe `100.00%`** (`0/162` fólios de prosa pura confundidos com diagrama; `0/22` diagramas confundidos com prosa pura).
+   - **Extração visual em imagens:** bloqueada no ambiente local por falta do *corpus* completo de imagens (apenas `3` digitalizações HD locais).
 
 ---
 

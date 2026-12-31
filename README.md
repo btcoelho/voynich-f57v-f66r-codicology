@@ -126,6 +126,11 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
    - **Cumulative Logit vs. Ordinal Ridge:** Proportional-odds Cumulative Logit outperforms Ordinal Ridge on every split (`5-fold LFO`: $\rho = 0.6797$, $C = 0.9339$, $\text{AUC} = 0.9555$; `Odd → Even`: $\rho = 0.6305$, $\text{AUC} = 0.9150$).
    - **Folio-cluster bootstrap (`1,000` folio resamples):** $\rho = 0.6762$ (`95% CI [0.6023, 0.7387]`), $\tau_b = 0.5538$ (`[0.4927, 0.6048]`), $C = 0.9336$ (`[0.9014, 0.9621]`), with non-overlapping 95% folio CIs for `P` (`[0.7114, 0.7934]`), `C` (`[1.3316, 1.5986]`), and `L` (`[1.7667, 2.1632]`).
    - **Encodings & Whole-folio prediction:** Stroke/glyph-class encoding (no EVA letters) yields $\rho = 0.6836$ (`C = 0.9274`, `AUC = 0.9547`). Whole-folio ordinal prediction achieves `AUC = 0.9910` (`224` folios, $\rho = 0.4668$) and **`AUC = 1.0000`** when excluding all diagram families (`A, C, Z`) from training.
+8. **Module 3D — Final Audit: Paired Differences, Quire/Bifolium Dependence & Whole-Folio Confusion Matrix ([`scripts/exp_mod3d_final_audit.py`](scripts/exp_mod3d_final_audit.py), [`results/mod3d_final_audit.json`](results/mod3d_final_audit.json)):**
+   - **Paired folio-bootstrap of class differences (`1,000` resamples):** `C - P = +0.7187` (`[0.5799, 0.8675]`, $p = 0.0000$), `L - C = +0.5032` (`[0.2725, 0.7171]`, $p = 0.0000$), and `L - P = +1.2219` (`[1.0133, 1.4211]`, $p = 0.0000$) are all strictly positive, whereas `R - C = +0.2118` (`[-0.1155, +0.5158]`, $p = 0.1030$) is not statistically separated (`P < C < L` is confirmed; `R` overlaps between `C` and `L`).
+   - **Dependence structure control (`GroupKFold`):** Performance holds when excluding entire bifolia (`52` groups: $\rho = 0.6761$, `AUC = 0.9588`) and entire quires (`18` groups: $\rho = 0.6616$, $C = 0.9229$, `AUC = 0.9564`).
+   - **Whole-folio audit (`N = 224`):** Class counts `{0: 162, 1: 40, 2: 22, 3: 0}`; 4-class exact accuracy `70.98%`, **within-1 class accuracy `100.00%`** (`0/162` pure-prose folios confused with diagrams; `0/22` diagram folios confused with pure prose).
+   - **Image-based glyph extraction:** Explicitly blocked in the local environment (only `3` HD folio scans locally vs. full 226-folio Beinecke corpus).
 
 ---
 
@@ -161,6 +166,7 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/audit_graphic_grammar.py
    python3 scripts/exp_mod3b_ordinal_and_calibration.py
    python3 scripts/exp_mod3c_proper_ordinal_and_folio_boot.py
+   python3 scripts/exp_mod3d_final_audit.py
    ```
 
 ## Author & Acknowledgments
