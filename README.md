@@ -211,6 +211,9 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
 29. **M13 & M13B — Visual-Unit Invariance & Blind 21-Case Falsification Audit ([`scripts/exp_m13_visual_unit_invariance.py`](scripts/exp_m13_visual_unit_invariance.py), [`scripts/exp_m13b_audit_21_prepare.py`](scripts/exp_m13b_audit_21_prepare.py), [`scripts/exp_m13b_21_units_audit.py`](scripts/exp_m13b_21_units_audit.py), [`results/m13_visual_unit_invariance.json`](results/m13_visual_unit_invariance.json), [`results/m13b_21_units_audit.json`](results/m13b_21_units_audit.json)):**
    - **Raw `M13` test (before visual audit):** On the `21` image-segmented `discrete_unit` cases vs. `208` `large_body` cases, `ot-/ok-` yielded `LFO AUC = 0.6655` `[0.5701, 0.7668]`, `+46.67 pp` length-matched (`p = 0.001`), and multivariable strata-permuted `w = +0.9383` (`p = 0.0133`). On the independent `ZL` typology (`n=567`), `ZL_Discrete (Lz/Ls/Ln)` exceeded `Lf` in `ot-/ok-` (`43.95%` vs. `32.46%`, `+11.49 pp`, `p = 0.011`) and `L0` in `o-` (`+40.96 pp`, `p = 0.001`), but `ZL_Discrete` vs. `Lf` failed OOS generalization (`LFO = 0.4658`).
    - **Blind visual audit `M13B` (`0 / 21` valid cases — FALSIFIED):** Manual blind inspection of all `21` cropped `discrete_unit` detections revealed that **`21/21` (`100%`)** were **PDF scan-border and `"Image ID:"` header artifacts** (blue box = outer black scan border, `area = 0.021–0.039`; green box = Beinecke PDF `"Image ID:"` header or upper parchment edge). With `n = 0/21` unambiguous discrete visual units remaining, the image-based `discrete_unit` signal of `M12B`/`M13` is **formally retracted**; only the `ZL3b-n.txt` codicological findings (`M11A–E`, `M12` ZL locus typology) stand prior to re-segmenting strictly inside the vellum mask.
+30. **M14 & M13D–M13E — Clean Vellum-Masked Segmentation & Formal Untestability Verdict ([`scripts/exp_m14_clean_vellum_segmentation.py`](scripts/exp_m14_clean_vellum_segmentation.py), [`scripts/exp_m13d_rebuild_pigment_units.py`](scripts/exp_m13d_rebuild_pigment_units.py), [`scripts/exp_m13d_m13e_audit_verdict.py`](scripts/exp_m13d_m13e_audit_verdict.py), [`results/m14_clean_visual_correspondence.json`](results/m14_clean_visual_correspondence.json), [`results/m13d_m13e_audit_verdict.json`](results/m13d_m13e_audit_verdict.json)):**
+   - **Strict vellum-masked segmentation (`M14`, `323/567` aligned labels across `34` folios; `270` non-marginal):** Excluding the outer PDF margin and black scan border eliminates the `discrete_unit` difference completely (`o-`: `23.53%` vs. `29.00%`, `p = 0.3816`; `ot-/ok-`: `26.55%` vs. `29.00%`, `p = 0.7712`; `57.97%` `discrete` vs. `64.68%` `large_body`).
+   - **Pigment-only rebuild & blind sample audit (`M13D`–`M13E`, `n = 12` random sample):** Even when restricting visual units to pigmented regions strictly inside the parchment, blind visual inspection of `12` random `discrete_unit` detections found **`0/12` clean discrete units** (`10/12` aged-vellum saturation patches over prose blocks, bookbinding gutters, or multi-figure merges; `2/12` merged figures/text). Accordingly, **M13E** formally declares the automated image-based discrete-unit hypothesis **`NOT_TESTABLE_WITH_AVAILABLE_DATA`** without human-curated bounding boxes.
 
 ---
 
@@ -288,6 +291,9 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_m13_visual_unit_invariance.py
    python3 scripts/exp_m13b_audit_21_prepare.py
    python3 scripts/exp_m13b_21_units_audit.py
+   python3 scripts/exp_m14_clean_vellum_segmentation.py
+   python3 scripts/exp_m13d_rebuild_pigment_units.py
+   python3 scripts/exp_m13d_m13e_audit_verdict.py
    ```
 
 ## Author & Acknowledgments
