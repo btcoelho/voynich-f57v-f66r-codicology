@@ -59,9 +59,29 @@ Cross-tabulating Lisa Fagin Davis's hands (`$H=1..5`) against thematic sections 
 
 ---
 
-## 3. Reproducing the Analysis
+## 3. Experimental Discrimination Cycle (Experiments 1–3B)
+To avoid confirmation bias, we tested three competing explanations for `f57v ↔ f66r`—**H1** (coupled operational system), **H2** (local workshop contagion/shared conventions), and **H3** (exceptional/stylized apparatus)—through four preregistered quantitative checks:
+
+1. **Experiment 1 — Independent reconstruction of the 68-slot ring ([`scripts/exp1_independent_ring2_audit.py`](scripts/exp1_independent_ring2_audit.py), [`results/exp1_ring2_audit.json`](results/exp1_ring2_audit.json)):**
+   - Cross-checked 4 independent historical readings (`ZL3b`, John Grove `V`, Jorge Stolfi `U` from Beinecke negative `z3610554.jpg`, and Takahashi `H`) plus direct inspection of the `f57v` facsimile.
+   - `ZL3b`, `V`, and `U` unanimously yield `N = 68` (`4 × 17`), `MaxAC = 0.9118–0.9412` at `lag = 17`, `62/68` (`91.2%`) exact slot agreement (6 purely notational differences), and `4/4` agreement across all transcriptions (including `H`) on the `f, f, p, p` shift at slot `#9`. (`H` yields `N=69` only due to a spurious trailing `.n.` absent from the vellum.) **Result:** The `4 × 17` structure is physically real.
+2. **Experiment 2 — Functional discrimination between `f57v` and `f66r` ([`scripts/exp2_functional_discrimination.py`](scripts/exp2_functional_discrimination.py), [`results/exp2_discrimination_results.json`](results/exp2_discrimination_results.json)):**
+   - **2A (Block partition by `@169;` / `@172;`):** Mean inter-block cosine `0.1601` (`p = 0.0004` vs. shuffled lines), but **`99/299` (`33.1%`)** of contiguous cuts match or exceed this contrast → **abandoned** (artifact of topic contiguity, not the rare signs).
+   - **2B (`1:2` alignment of `f66r.1–15` with `f66r.16–49` and adjacent body lines):** `7` glyph hits (`p = 0.3382`) and bigram cosine `0.1223` (`p = 0.7167`) → **abandoned**.
+   - **2C (`f66r.16–49` distributional signature):** Cosine to `f57v` Ring 2 (`0.6485`) ties with Hand 5 initial characters (`0.6461`).
+   - **Result:** No positional or sequential functional coupling between `f57v` and `f66r` is demonstrated; **H1** (in its direct positional form) is weakened.
+3. **Experiment 3 — Discriminating H2 vs. H3 ([`scripts/exp3_h2_vs_h3_controls.py`](scripts/exp3_h2_vs_h3_controls.py), [`results/exp3_h2_vs_h3_results.json`](results/exp3_h2_vs_h3_results.json)):**
+   - **Internal control (`87` `@NNN;` signs):** Hand 5 has only `4` `@NNN;` occurrences codex-wide (`3` on `f66r`), and `@169;`/`@172;` (`f57v ↔ f66r`) is the **only** cross-hand `@NNN;` bridge within the same bifolium or quire in the entire manuscript (even `f85–f86 / fRos` has `0`).
+   - **Graphic control (`L0 ≥ 4`):** Detached single-glyph marginal columns are not unique to `f66r`; `f49v` (Hand 1, no diagram in bifolium) has the exact same statistical profile (`TTR = 0.4615`, `H_norm = 0.7126` vs. `f66r` `0.4516`, `0.7111`), and `f76r` (Hand 2, no diagram) has `9` detached glyphs.
+4. **Experiment 3B — Feature co-occurrence across all `227` folios ([`scripts/exp3b_f66r_rarity_test.py`](scripts/exp3b_f66r_rarity_test.py), [`results/exp3b_f66r_rarity.json`](results/exp3b_f66r_rarity.json)):**
+   - Fisher's exact tests show that isolated text pages (`$I=T`, `7` folios) strongly co-occur with multi-hand bifolia (`4/7`, **`p = 9.9e-5`**), marginal/extraneous marks (`$X/Lx`, `4/7`, **`p = 0.0028`**), and detached sign columns (`2/7`, **`p = 0.0048`**).
+   - However, even accounting for this syndrome, `f66r` remains the sole **`6/6` outlier** (runner-up `f76r` scores `3/6`), because it adds the `15`-word nomenclature column and the exclusive `@169;/@172;` bridge. Both **H2** (deliberate synthesis of existing workshop conventions) and **H3** (exceptional/opaque composition) remain open.
+
+---
+
+## 4. Reproducing the Analysis
 All precomputed JSON outputs are stored in [`results/`](results/). To re-run the Python scripts from scratch:
-1. Download the official Zandbergen–Landini transliteration (`ZL3b-n.txt`) from [voynich.nu](https://www.voynich.nu/transcr.html) and place it in `scripts/` alongside copies of `results/reference_rings.json` and `results/f57v_all_rings.json`.
+1. Download the official Zandbergen–Landini transliteration (`ZL3b-n.txt`) from [voynich.nu](https://www.voynich.nu/transcr.html) and place it in `scripts/` alongside copies of `results/reference_rings.json`, `results/f57v_all_rings.json`, and `results/stolfi_f57v_R2.txt`.
 2. Run any script with Python 3.10+ (standard library only, no external dependencies):
    ```bash
    python3 scripts/analyze_rings.py
@@ -70,6 +90,10 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/test_triangle_and_roots.py
    python3 scripts/trace_hand5.py
    python3 scripts/analyze_workshop_seams_and_bridges.py
+   python3 scripts/exp1_independent_ring2_audit.py
+   python3 scripts/exp2_functional_discrimination.py
+   python3 scripts/exp3_h2_vs_h3_controls.py
+   python3 scripts/exp3b_f66r_rarity_test.py
    ```
 
 ## Author & Acknowledgments

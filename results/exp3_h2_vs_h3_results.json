@@ -1,0 +1,610 @@
+{
+  "line1_internal_control_rare_signs": {
+    "total_distinct_rare_signs_atNNN": 87,
+    "single_folio_only_count": 55,
+    "cross_folio_count": 32,
+    "global_occurrences_by_hand": {
+      "1": 105,
+      "2": 28,
+      "4": 21,
+      "3": 20,
+      "5": 4,
+      "@": 1
+    },
+    "global_occurrences_by_locus_type": {
+      "P": 131,
+      "L": 15,
+      "C/R": 33
+    },
+    "same_bifolium_cross_hand_bridges": [
+      [
+        "@169;",
+        "f57v",
+        "1",
+        "f66r",
+        "5",
+        "H",
+        "1"
+      ],
+      [
+        "@172;",
+        "f57v",
+        "1",
+        "f66r",
+        "5",
+        "H",
+        "1"
+      ]
+    ],
+    "same_quire_cross_hand_bridges": [],
+    "target_f57v_f66r_signs": {
+      "@169;": {
+        "count": 5,
+        "folios": [
+          "f57v",
+          "f66r"
+        ],
+        "hands": [
+          "1",
+          "5"
+        ],
+        "sections": [
+          "C",
+          "T"
+        ],
+        "locus_types": {
+          "C/R": 4,
+          "L": 1
+        },
+        "occurrences": [
+          {
+            "folio": "f57v",
+            "line": 3,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          },
+          {
+            "folio": "f57v",
+            "line": 3,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          },
+          {
+            "folio": "f57v",
+            "line": 3,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          },
+          {
+            "folio": "f57v",
+            "line": 3,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          },
+          {
+            "folio": "f66r",
+            "line": 24,
+            "loc": "+L0",
+            "ltype": "L",
+            "H": "5",
+            "I": "T",
+            "Q": "H",
+            "B": "1"
+          }
+        ]
+      },
+      "@170;": {
+        "count": 5,
+        "folios": [
+          "f57v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "sections": [
+          "C"
+        ],
+        "locus_types": {
+          "C/R": 5
+        },
+        "occurrences": [
+          {
+            "folio": "f57v",
+            "line": 3,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          },
+          {
+            "folio": "f57v",
+            "line": 3,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          },
+          {
+            "folio": "f57v",
+            "line": 3,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          },
+          {
+            "folio": "f57v",
+            "line": 3,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          },
+          {
+            "folio": "f57v",
+            "line": 5,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          }
+        ]
+      },
+      "@171;": {
+        "count": 5,
+        "folios": [
+          "f57v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "sections": [
+          "C"
+        ],
+        "locus_types": {
+          "C/R": 5
+        },
+        "occurrences": [
+          {
+            "folio": "f57v",
+            "line": 3,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          },
+          {
+            "folio": "f57v",
+            "line": 3,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          },
+          {
+            "folio": "f57v",
+            "line": 3,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          },
+          {
+            "folio": "f57v",
+            "line": 3,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          },
+          {
+            "folio": "f57v",
+            "line": 5,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          }
+        ]
+      },
+      "@172;": {
+        "count": 6,
+        "folios": [
+          "f57v",
+          "f66r"
+        ],
+        "hands": [
+          "1",
+          "5"
+        ],
+        "sections": [
+          "C",
+          "T"
+        ],
+        "locus_types": {
+          "C/R": 5,
+          "L": 1
+        },
+        "occurrences": [
+          {
+            "folio": "f57v",
+            "line": 3,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          },
+          {
+            "folio": "f57v",
+            "line": 3,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          },
+          {
+            "folio": "f57v",
+            "line": 3,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          },
+          {
+            "folio": "f57v",
+            "line": 3,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          },
+          {
+            "folio": "f57v",
+            "line": 4,
+            "loc": "+Cc",
+            "ltype": "C/R",
+            "H": "1",
+            "I": "C",
+            "Q": "H",
+            "B": "1"
+          },
+          {
+            "folio": "f66r",
+            "line": 38,
+            "loc": "+L0",
+            "ltype": "L",
+            "H": "5",
+            "I": "T",
+            "Q": "H",
+            "B": "1"
+          }
+        ]
+      },
+      "@195;": {
+        "count": 1,
+        "folios": [
+          "f66r"
+        ],
+        "hands": [
+          "5"
+        ],
+        "sections": [
+          "T"
+        ],
+        "locus_types": {
+          "L": 1
+        },
+        "occurrences": [
+          {
+            "folio": "f66r",
+            "line": 42,
+            "loc": "+L0",
+            "ltype": "L",
+            "H": "5",
+            "I": "T",
+            "Q": "H",
+            "B": "1"
+          }
+        ]
+      }
+    }
+  },
+  "line2_graphic_control_L0_pages": {
+    "n_folios_with_4plus_L0_lines": 8,
+    "pages": [
+      {
+        "folio": "f49v",
+        "H": "1",
+        "I": "H",
+        "L": "A",
+        "Q_B": "G_B1",
+        "n_L0_lines": 26,
+        "n_single_tokens": 26,
+        "n_multi_words": 0,
+        "single_TTR": 0.4615,
+        "single_H_norm": 0.7126,
+        "diagram_in_same_bifolium": [],
+        "hands_in_same_bifolium": [
+          "1"
+        ],
+        "sample_tokens": [
+          "f",
+          "o",
+          "r",
+          "y",
+          "e",
+          "@140;",
+          "k",
+          "s",
+          "p",
+          "o"
+        ]
+      },
+      {
+        "folio": "f57v",
+        "H": "1",
+        "I": "C",
+        "L": "?",
+        "Q_B": "H_B1",
+        "n_L0_lines": 5,
+        "n_single_tokens": 0,
+        "n_multi_words": 5,
+        "single_TTR": null,
+        "single_H_norm": null,
+        "diagram_in_same_bifolium": [
+          "f57v"
+        ],
+        "hands_in_same_bifolium": [
+          "1",
+          "5"
+        ],
+        "sample_tokens": [
+          "dairal",
+          "otodarag",
+          "oparairdly",
+          "olkeedal",
+          "otardaly"
+        ]
+      },
+      {
+        "folio": "f66r",
+        "H": "5",
+        "I": "T",
+        "L": "B",
+        "Q_B": "H_B1",
+        "n_L0_lines": 49,
+        "n_single_tokens": 31,
+        "n_multi_words": 18,
+        "single_TTR": 0.4516,
+        "single_H_norm": 0.7111,
+        "diagram_in_same_bifolium": [
+          "f57v"
+        ],
+        "hands_in_same_bifolium": [
+          "1",
+          "5"
+        ],
+        "sample_tokens": [
+          "rary",
+          "rals",
+          "qor",
+          "dary",
+          "ykeol",
+          "saly",
+          "salf",
+          "fary",
+          "qotesy",
+          "ykaly"
+        ]
+      },
+      {
+        "folio": "f67r2",
+        "H": "4",
+        "I": "A",
+        "L": "?",
+        "Q_B": "I_B1",
+        "n_L0_lines": 27,
+        "n_single_tokens": 3,
+        "n_multi_words": 44,
+        "single_TTR": 0.3333,
+        "single_H_norm": -0.0,
+        "diagram_in_same_bifolium": [
+          "f67r1",
+          "f67r2",
+          "f67v1",
+          "f67v2",
+          "f68r1",
+          "f68r2",
+          "f68r3",
+          "f68v1",
+          "f68v2",
+          "f68v3"
+        ],
+        "hands_in_same_bifolium": [
+          "4"
+        ],
+        "sample_tokens": [
+          "ykshy",
+          "s",
+          "aram",
+          "ykecho",
+          "ols",
+          "eesydy",
+          "c'ey",
+          "shs",
+          "okar",
+          "shekchy"
+        ]
+      },
+      {
+        "folio": "f67v1",
+        "H": "4",
+        "I": "A",
+        "L": "?",
+        "Q_B": "I_B1",
+        "n_L0_lines": 12,
+        "n_single_tokens": 0,
+        "n_multi_words": 16,
+        "single_TTR": null,
+        "single_H_norm": null,
+        "diagram_in_same_bifolium": [
+          "f67r1",
+          "f67r2",
+          "f67v1",
+          "f67v2",
+          "f68r1",
+          "f68r2",
+          "f68r3",
+          "f68v1",
+          "f68v2",
+          "f68v3"
+        ],
+        "hands_in_same_bifolium": [
+          "4"
+        ],
+        "sample_tokens": [
+          "damamm",
+          "dairkal",
+          "okal",
+          "ary",
+          "dar",
+          "echkalal",
+          "okol",
+          "aldy",
+          "dchesykchy",
+          "ykeodar"
+        ]
+      },
+      {
+        "folio": "f69r",
+        "H": "4",
+        "I": "C",
+        "L": "?",
+        "Q_B": "J_B1",
+        "n_L0_lines": 22,
+        "n_single_tokens": 5,
+        "n_multi_words": 42,
+        "single_TTR": 1.0,
+        "single_H_norm": 1.0,
+        "diagram_in_same_bifolium": [
+          "f69r",
+          "f69v",
+          "f70r1",
+          "f70r2",
+          "f70v1",
+          "f70v2"
+        ],
+        "hands_in_same_bifolium": [
+          "4"
+        ],
+        "sample_tokens": [
+          "oteos",
+          "chop",
+          "otaike",
+          "ar",
+          "odair",
+          "chtaly",
+          "oto",
+          "dar",
+          "archol",
+          "okeey"
+        ]
+      },
+      {
+        "folio": "f75v",
+        "H": "2",
+        "I": "B",
+        "L": "B",
+        "Q_B": "M_B1",
+        "n_L0_lines": 6,
+        "n_single_tokens": 6,
+        "n_multi_words": 0,
+        "single_TTR": 0.6667,
+        "single_H_norm": 0.7421,
+        "diagram_in_same_bifolium": [],
+        "hands_in_same_bifolium": [
+          "2"
+        ],
+        "sample_tokens": [
+          "s",
+          "l",
+          "l",
+          "o",
+          "r",
+          "s"
+        ]
+      },
+      {
+        "folio": "f76r",
+        "H": "2",
+        "I": "T",
+        "L": "B",
+        "Q_B": "M_B2",
+        "n_L0_lines": 9,
+        "n_single_tokens": 9,
+        "n_multi_words": 0,
+        "single_TTR": 0.7778,
+        "single_H_norm": 0.8333,
+        "diagram_in_same_bifolium": [],
+        "hands_in_same_bifolium": [
+          "2"
+        ],
+        "sample_tokens": [
+          "s",
+          "d",
+          "q",
+          "s",
+          "o",
+          "l",
+          "k",
+          "r",
+          "s"
+        ]
+      }
+    ]
+  }
+}

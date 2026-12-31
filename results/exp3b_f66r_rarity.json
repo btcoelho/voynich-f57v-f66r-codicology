@@ -1,0 +1,138 @@
+{
+  "n_folios_total": 227,
+  "feature_counts": {
+    "F1_I_equals_T": 7,
+    "F2_L0_sign_col_6plus": 4,
+    "F3_L0_word_col_nonAZC": 1,
+    "F4_multi_hand_bifolium": 11,
+    "F5_cross_hand_rare_sign_in_bif": 2,
+    "F6_extraneous_or_Lx": 24
+  },
+  "feature_probs": {
+    "F1_I_equals_T": 0.0308,
+    "F2_L0_sign_col_6plus": 0.0176,
+    "F3_L0_word_col_nonAZC": 0.0044,
+    "F4_multi_hand_bifolium": 0.0485,
+    "F5_cross_hand_rare_sign_in_bif": 0.0088,
+    "F6_extraneous_or_Lx": 0.1057
+  },
+  "expected_prob_if_independent_F1_to_F4": 1.1599714166622562e-07,
+  "expected_count_if_independent_F1_to_F4_in_226": 2.6e-05,
+  "expected_prob_if_independent_all6": 1.0805299540023734e-10,
+  "pairwise_fisher_tests": {
+    "F1_I_equals_T x F2_L0_sign_col_6plus": {
+      "both": 2,
+      "only_A": 5,
+      "only_B": 2,
+      "neither": 218,
+      "fisher_p_upper": 0.004768
+    },
+    "F1_I_equals_T x F4_multi_hand_bifolium": {
+      "both": 4,
+      "only_A": 3,
+      "only_B": 7,
+      "neither": 213,
+      "fisher_p_upper": 9.9e-05
+    },
+    "F1_I_equals_T x F6_extraneous_or_Lx": {
+      "both": 4,
+      "only_A": 3,
+      "only_B": 20,
+      "neither": 200,
+      "fisher_p_upper": 0.002761
+    },
+    "F2_L0_sign_col_6plus x F6_extraneous_or_Lx": {
+      "both": 3,
+      "only_A": 1,
+      "only_B": 21,
+      "neither": 202,
+      "fisher_p_upper": 0.003912
+    },
+    "F2_L0_sign_col_6plus x F4_multi_hand_bifolium": {
+      "both": 1,
+      "only_A": 3,
+      "only_B": 10,
+      "neither": 213,
+      "fisher_p_upper": 0.181308
+    }
+  },
+  "folios_with_score_ge_2": [
+    {
+      "folio": "f66r",
+      "score": 6,
+      "features": [
+        "F1_I_equals_T",
+        "F2_L0_sign_col_6plus",
+        "F3_L0_word_col_nonAZC",
+        "F4_multi_hand_bifolium",
+        "F5_cross_hand_rare_sign_in_bif",
+        "F6_extraneous_or_Lx"
+      ]
+    },
+    {
+      "folio": "f76r",
+      "score": 3,
+      "features": [
+        "F1_I_equals_T",
+        "F2_L0_sign_col_6plus",
+        "F6_extraneous_or_Lx"
+      ]
+    },
+    {
+      "folio": "f116v",
+      "score": 2,
+      "features": [
+        "F1_I_equals_T",
+        "F6_extraneous_or_Lx"
+      ]
+    },
+    {
+      "folio": "f1r",
+      "score": 2,
+      "features": [
+        "F1_I_equals_T",
+        "F6_extraneous_or_Lx"
+      ]
+    },
+    {
+      "folio": "f49v",
+      "score": 2,
+      "features": [
+        "F2_L0_sign_col_6plus",
+        "F6_extraneous_or_Lx"
+      ]
+    },
+    {
+      "folio": "f57v",
+      "score": 2,
+      "features": [
+        "F4_multi_hand_bifolium",
+        "F5_cross_hand_rare_sign_in_bif"
+      ]
+    },
+    {
+      "folio": "f85r1",
+      "score": 2,
+      "features": [
+        "F1_I_equals_T",
+        "F4_multi_hand_bifolium"
+      ]
+    },
+    {
+      "folio": "f86v5",
+      "score": 2,
+      "features": [
+        "F1_I_equals_T",
+        "F4_multi_hand_bifolium"
+      ]
+    },
+    {
+      "folio": "f86v6",
+      "score": 2,
+      "features": [
+        "F1_I_equals_T",
+        "F4_multi_hand_bifolium"
+      ]
+    }
+  ]
+}

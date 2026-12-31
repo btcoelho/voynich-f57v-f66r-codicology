@@ -1,0 +1,127 @@
+{
+  "test_2A_partition_by_169_172": {
+    "blocks_lines": [
+      "50-57 (8L)",
+      "58-71 (14L)",
+      "72-81 (10L)"
+    ],
+    "observed_mean_cosine_between_blocks": 0.1601,
+    "random_perm_mean": 0.2445,
+    "p_value_lower_similarity_vs_random_lines": 0.0004,
+    "contiguous_cuts_more_distinct": "99/299 (0.3311)"
+  },
+  "test_2B_1to2_alignment_m15": {
+    "m15_vs_m34_pair_char_hits": 7,
+    "p_value_m15_vs_m34": 0.3382,
+    "m15_vs_body_pair_bigram_cosine": 0.1223,
+    "p_value_m15_vs_body_pair": 0.7167
+  },
+  "test_2C_m34_signature_H1_vs_H2": {
+    "cosine_m34_vs_f57v_Ring2_all": 0.6105,
+    "cosine_m34_vs_f57v_Ring2_basicEVA": 0.6485,
+    "cosine_m34_vs_Hand5_initial_chars": 0.6461,
+    "cosine_m34_vs_Hand5_all_chars": 0.6145,
+    "m34_top8": [
+      [
+        "o",
+        5
+      ],
+      [
+        "y",
+        4
+      ],
+      [
+        "d",
+        4
+      ],
+      [
+        "f",
+        4
+      ],
+      [
+        "x",
+        3
+      ],
+      [
+        "s",
+        2
+      ],
+      [
+        "sh",
+        2
+      ],
+      [
+        "t",
+        2
+      ]
+    ],
+    "ring2_top8": [
+      [
+        "r",
+        8
+      ],
+      [
+        "o",
+        4
+      ],
+      [
+        "l",
+        4
+      ],
+      [
+        "d",
+        4
+      ],
+      [
+        "v",
+        4
+      ],
+      [
+        "x",
+        4
+      ],
+      [
+        "k",
+        4
+      ],
+      [
+        "m",
+        4
+      ]
+    ],
+    "h5_init_top8": [
+      [
+        "c",
+        156
+      ],
+      [
+        "o",
+        146
+      ],
+      [
+        "s",
+        114
+      ],
+      [
+        "d",
+        101
+      ],
+      [
+        "q",
+        99
+      ],
+      [
+        "y",
+        63
+      ],
+      [
+        "k",
+        40
+      ],
+      [
+        "a",
+        35
+      ]
+    ]
+  }
+}

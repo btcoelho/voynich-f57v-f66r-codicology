@@ -1,0 +1,112 @@
+{
+  "transcriptions_tested": [
+    "ZL3b",
+    "H",
+    "V",
+    "U"
+  ],
+  "metrics_by_transcription": {
+    "ZL3b": {
+      "N": 68,
+      "V": 18,
+      "best_lag": 17,
+      "MaxAC": 0.9412,
+      "AC_lag17": 0.9412,
+      "slot9_across_Q1_Q4": [
+        "f",
+        "f",
+        "p",
+        "p"
+      ],
+      "positions_with_inter_quadrant_variation": {
+        "9": [
+          "f",
+          "f",
+          "p",
+          "p"
+        ],
+        "16": [
+          "I",
+          "c",
+          "c",
+          "c"
+        ]
+      }
+    },
+    "H": {
+      "N": 69,
+      "V": 18,
+      "best_lag": 17,
+      "MaxAC": 0.6812,
+      "AC_lag17": 0.6812,
+      "slot9_across_Q1_Q4": [],
+      "positions_with_inter_quadrant_variation": {}
+    },
+    "V": {
+      "N": 68,
+      "V": 18,
+      "best_lag": 17,
+      "MaxAC": 0.9412,
+      "AC_lag17": 0.9412,
+      "slot9_across_Q1_Q4": [
+        "f",
+        "f",
+        "p",
+        "p"
+      ],
+      "positions_with_inter_quadrant_variation": {
+        "9": [
+          "f",
+          "f",
+          "p",
+          "p"
+        ],
+        "16": [
+          "@I;",
+          "c",
+          "c",
+          "c"
+        ]
+      }
+    },
+    "U": {
+      "N": 68,
+      "V": 19,
+      "best_lag": 17,
+      "MaxAC": 0.9118,
+      "AC_lag17": 0.9118,
+      "slot9_across_Q1_Q4": [
+        "f",
+        "f",
+        "p",
+        "p"
+      ],
+      "positions_with_inter_quadrant_variation": {
+        "3": [
+          "j",
+          "d",
+          "d",
+          "d"
+        ],
+        "9": [
+          "f",
+          "f",
+          "p",
+          "p"
+        ],
+        "16": [
+          "@I;",
+          "c",
+          "c",
+          "c"
+        ]
+      }
+    }
+  },
+  "inter_transcription_agreement": {
+    "total_positions": 68,
+    "unanimous_4_of_4": 0,
+    "majority_3_plus_of_4": 0,
+    "disagreements": []
+  }
+}

@@ -57,6 +57,26 @@ Cruzando as mãos de Lisa Fagin Davis (`$H=1..5`) com secções (`$I`) e bifóli
 
 ---
 
-## 3. Autoria e Créditos
+## 3. Ciclo Experimental de Discriminação (Experiências 1–3B)
+Para evitar viés de confirmação, testámos três explicações concorrentes para `f57v ↔ f66r` — **H1** (sistema operacional acoplado), **H2** (contágio de oficina / convenções partilhadas) e **H3** (aparato excecional/estilizado) — através de quatro experiências quantitativas:
+
+1. **Experiência 1 — Reconstrução independente do anel de 68 posições ([`scripts/exp1_independent_ring2_audit.py`](scripts/exp1_independent_ring2_audit.py), [`results/exp1_ring2_audit.json`](results/exp1_ring2_audit.json)):**
+   - Cruzamento de 4 leituras históricas independentes (`ZL3b`, John Grove `V`, Jorge Stolfi `U` do negativo Beinecke `z3610554.jpg`, e Takahashi `H`) + inspeção visual do fac-símile `f57v`.
+   - `ZL3b`, `V` e `U` dão unanimemente `N = 68` (`4 × 17`), `MaxAC = 0.9118–0.9412` em `lag = 17`, `62/68` (`91.2%`) de consenso exato e `4/4` na mutação `f, f, p, p` na posição `#9`. **Resultado:** a estrutura `4 × 17` é fisicamente real.
+2. **Experiência 2 — Teste funcional discriminante (`f57v ↔ f66r`) ([`scripts/exp2_functional_discrimination.py`](scripts/exp2_functional_discrimination.py), [`results/exp2_discrimination_results.json`](results/exp2_discrimination_results.json)):**
+   - **2A (Corte do corpo por `@169;` / `@172;`):** cosseno `0.1601` (`p = 0.0004` vs. linhas baralhadas), mas **`99/299` (`33.1%`)** dos cortes contíguos igualam ou superam o contraste → **abandonada** (efeito de contiguidade).
+   - **2B (Alinhamento `1:2` `f66r.1–15` ↔ `f66r.16–49` e corpo):** `7` acertos (`p = 0.3382`) e cosseno `0.1223` (`p = 0.7167`) → **abandonada**.
+   - **2C (Assinatura de `f66r.16–49`):** cosseno para o Anel 2 (`0.6485`) empata com iniciais da Mão 5 (`0.6461`).
+   - **Resultado:** não há prova de acoplamento funcional posicional entre `f57v` e `f66r` (**H1** enfraquecida nessa versão).
+3. **Experiência 3 — Discriminação H2 vs. H3 ([`scripts/exp3_h2_vs_h3_controls.py`](scripts/exp3_h2_vs_h3_controls.py), [`results/exp3_h2_vs_h3_results.json`](results/exp3_h2_vs_h3_results.json)):**
+   - **Controlo interno (`87` `@NNN;`):** a Mão 5 tem apenas `4` ocorrências `@NNN;` no códice (`3` em `f66r`), e `@169;/@172;` é a **única** ponte `@NNN;` entre mãos diferentes no mesmo bifólio ou caderno em todo o livro.
+   - **Controlo gráfico (`L0 ≥ 4`):** a coluna de signos isolados não é única de `f66r`; `f49v` (Mão 1, sem diagrama) tem o mesmo perfil (`TTR = 0.4615`, `H_norm = 0.7126` vs. `f66r` `0.4516`, `0.7111`), e `f76r` (Mão 2, sem diagrama) tem `9` signos.
+4. **Experiência 3B — Coocorrência nos `227` fólios ([`scripts/exp3b_f66r_rarity_test.py`](scripts/exp3b_f66r_rarity_test.py), [`results/exp3b_f66r_rarity.json`](results/exp3b_f66r_rarity.json)):**
+   - Testes exatos de Fisher mostram que páginas `$I=T` (`7` fólios) coocorrem fortemente com bifólios multi-mão (`4/7`, **`p = 9.9e-5`**), marginalia `$X/Lx` (`4/7`, **`p = 0.0028`**) e colunas de signos (`2/7`, **`p = 0.0048`**).
+   - Mesmo assim, `f66r` é o único *outlier* **`6/6`** (2.º lugar `f76r` = `3/6`), mantendo **H2** e **H3** em aberto.
+
+---
+
+## 4. Autoria e Créditos
 - **Autor:** Bruno Telmo Figueiredo Coelho ([@btcoelho](https://github.com/btcoelho))
 - **Assistência Técnica e de Investigação (IA):** Antigravity (Google DeepMind) — desenvolvimento dos scripts estatísticos, controlos de permutação de Monte Carlo, levantamento comparativo e redação técnica.
