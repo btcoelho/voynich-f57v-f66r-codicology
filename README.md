@@ -122,6 +122,10 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
    - **Ordering consistency:** Across all `8` independent splits, Spearman $\rho$ (`+0.4707` to `+0.7195`, $p \le 0.0020$), Kendall $\tau_b$ (`+0.3782` to `+0.5891`), and `C-index` (`0.7686–0.9742`) confirm `P–C–R–L`.
    - **Calibration (intercept vs. slope):** In `Odd → Even Quires`, both intercept (`alpha = -0.5444`) and slope (`beta = 0.4966`, $R^2 = 0.9958$) shift due to fewer `L` loci in odd quires.
    - **Ordinal Ridge (`y ∈ {0,1,2,3}`):** Eliminates fixed-threshold sensitivity and raises `Odd → Even Quires` from `rho = +0.4707` (`AUC = 0.8123`) to **`rho = +0.6171`** (**`AUC = 0.9117`**, `C = 0.8623`), with `P < {C, R} < L` across all `8` splits (`AUC = 0.8058–1.0000`).
+7. **Module 3C — Cumulative Logit, Folio-Cluster Bootstrap & Whole-Folio Prediction ([`scripts/exp_mod3c_proper_ordinal_and_folio_boot.py`](scripts/exp_mod3c_proper_ordinal_and_folio_boot.py), [`results/mod3c_results.json`](results/mod3c_results.json)):**
+   - **Cumulative Logit vs. Ordinal Ridge:** Proportional-odds Cumulative Logit outperforms Ordinal Ridge on every split (`5-fold LFO`: $\rho = 0.6797$, $C = 0.9339$, $\text{AUC} = 0.9555$; `Odd → Even`: $\rho = 0.6305$, $\text{AUC} = 0.9150$).
+   - **Folio-cluster bootstrap (`1,000` folio resamples):** $\rho = 0.6762$ (`95% CI [0.6023, 0.7387]`), $\tau_b = 0.5538$ (`[0.4927, 0.6048]`), $C = 0.9336$ (`[0.9014, 0.9621]`), with non-overlapping 95% folio CIs for `P` (`[0.7114, 0.7934]`), `C` (`[1.3316, 1.5986]`), and `L` (`[1.7667, 2.1632]`).
+   - **Encodings & Whole-folio prediction:** Stroke/glyph-class encoding (no EVA letters) yields $\rho = 0.6836$ (`C = 0.9274`, `AUC = 0.9547`). Whole-folio ordinal prediction achieves `AUC = 0.9910` (`224` folios, $\rho = 0.4668$) and **`AUC = 1.0000`** when excluding all diagram families (`A, C, Z`) from training.
 
 ---
 
@@ -156,6 +160,7 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_mod3_grammar_generalization.py
    python3 scripts/audit_graphic_grammar.py
    python3 scripts/exp_mod3b_ordinal_and_calibration.py
+   python3 scripts/exp_mod3c_proper_ordinal_and_folio_boot.py
    ```
 
 ## Author & Acknowledgments

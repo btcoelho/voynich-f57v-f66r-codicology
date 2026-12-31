@@ -119,6 +119,10 @@ Para enquadrar `f57v` e `f66r` no códice completo (`226` fólios, `18` cadernos
    - **Consistência ordinal:** em todos os `8` *splits* independentes, Spearman $\rho$ (`+0.4707` a `+0.7195`, $p \le 0.0020$), Kendall $\tau_b$ (`+0.3782` a `+0.5891`) e `C-index` (`0.7686–0.9742`) confirmam `P–C–R–L`.
    - **Calibração (intercepto vs. inclinação):** em `Odd → Even Quires`, alteram-se tanto o intercepto ($\alpha = -0.5444$) como a inclinação ($\beta = 0.4966$, $R^2 = 0.9958$), devido ao menor número de rótulos `L` nos cadernos ímpares.
    - ***Ordinal Ridge* (`y ∈ {0,1,2,3}`):** elimina a dependência do limiar `0` e sobe `Odd → Even Quires` de $\rho = +0.4707$ (`AUC = 0.8123`) para **$\rho = +0.6171$** (**`AUC = 0.9117`**, `C = 0.8623`), mantendo `P < {C, R} < L` nos `8` *splits* (`AUC = 0.8058–1.0000`).
+7. **Módulo 3C — *Cumulative Logit*, *Bootstrap* por Fólios e Predição de Fólios Inteiros ([`scripts/exp_mod3c_proper_ordinal_and_folio_boot.py`](scripts/exp_mod3c_proper_ordinal_and_folio_boot.py), [`results/mod3c_results.json`](results/mod3c_results.json)):**
+   - ***Cumulative Logit* vs. *Ordinal Ridge*:** o modelo ordinal de *odds* proporcionais supera o *Ordinal Ridge* em todos os *splits* (`5-fold LFO`: $\rho = 0.6797$, $C = 0.9339$, $\text{AUC} = 0.9555$; `Odd → Even`: $\rho = 0.6305$, $\text{AUC} = 0.9150$).
+   - ***Bootstrap* por fólios (`1 000` reamostragens):** $\rho = 0.6762$ (`IC95% [0.6023, 0.7387]`), $\tau_b = 0.5538$ (`[0.4927, 0.6048]`), $C = 0.9336$ (`[0.9014, 0.9621]`), com intervalos a 95% sem sobreposição entre `P` (`[0.7114, 0.7934]`), `C` (`[1.3316, 1.5986]`) e `L` (`[1.7667, 2.1632]`).
+   - **Codificações e fólios inteiros:** a codificação por classes de traços/glifos (sem letras EVA) obtém $\rho = 0.6836$ (`C = 0.9274`, `AUC = 0.9547`). A predição ordinal de fólios inteiros obtém `AUC = 0.9910` (`224` fólios, $\rho = 0.4668$) e **`AUC = 1.0000`** ao excluir todas as famílias diagramáticas (`A, C, Z`) do treino.
 
 ---
 

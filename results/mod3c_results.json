@@ -1,0 +1,254 @@
+{
+  "task1_ridge_vs_cumulative_logit": {
+    "5fold_LFO": {
+      "Ordinal_Ridge": {
+        "n": 308,
+        "rho": 0.6414,
+        "tau_b": 0.5216,
+        "C": 0.9073,
+        "AUC_PL": 0.9289,
+        "MAE": 1.2513
+      },
+      "Cumulative_Logit": {
+        "n": 308,
+        "rho": 0.6797,
+        "tau_b": 0.5558,
+        "C": 0.9339,
+        "AUC_PL": 0.9555,
+        "MAE": 0.751
+      }
+    },
+    "Leave_Hand_4": {
+      "Ordinal_Ridge": {
+        "n": 52,
+        "rho": 0.5604,
+        "tau_b": 0.4402,
+        "C": 0.7611,
+        "AUC_PL": 0.961,
+        "MAE": 0.7762
+      },
+      "Cumulative_Logit": {
+        "n": 52,
+        "rho": 0.5987,
+        "tau_b": 0.4814,
+        "C": 0.7856,
+        "AUC_PL": 0.961,
+        "MAE": 0.6298
+      }
+    },
+    "Even_to_Odd": {
+      "Ordinal_Ridge": {
+        "n": 123,
+        "rho": 0.4869,
+        "tau_b": 0.3979,
+        "C": 0.8692,
+        "AUC_PL": 0.8058,
+        "MAE": 1.2521
+      },
+      "Cumulative_Logit": {
+        "n": 123,
+        "rho": 0.5247,
+        "tau_b": 0.4301,
+        "C": 0.899,
+        "AUC_PL": 0.835,
+        "MAE": 0.7509
+      }
+    },
+    "Odd_to_Even": {
+      "Ordinal_Ridge": {
+        "n": 185,
+        "rho": 0.6171,
+        "tau_b": 0.4999,
+        "C": 0.8623,
+        "AUC_PL": 0.9117,
+        "MAE": 1.2633
+      },
+      "Cumulative_Logit": {
+        "n": 185,
+        "rho": 0.6305,
+        "tau_b": 0.5108,
+        "C": 0.8702,
+        "AUC_PL": 0.915,
+        "MAE": 0.8555
+      }
+    },
+    "NonDiag_to_Diag": {
+      "Ordinal_Ridge": {
+        "n": 61,
+        "rho": 0.6213,
+        "tau_b": 0.489,
+        "C": 0.7894,
+        "AUC_PL": 0.975,
+        "MAE": 0.825
+      },
+      "Cumulative_Logit": {
+        "n": 61,
+        "rho": 0.6573,
+        "tau_b": 0.5252,
+        "C": 0.8109,
+        "AUC_PL": 0.9833,
+        "MAE": 0.6829
+      }
+    }
+  },
+  "task2_folio_bootstrap_ci95": {
+    "CV5_Cumulative_Logit": {
+      "n_folios": 224,
+      "rho_ci95": [
+        0.6023,
+        0.6762,
+        0.7387
+      ],
+      "tau_b_ci95": [
+        0.4927,
+        0.5538,
+        0.6048
+      ],
+      "C_ci95": [
+        0.9014,
+        0.9336,
+        0.9621
+      ],
+      "AUC_PL_ci95": [
+        0.901,
+        0.9553,
+        0.9946
+      ],
+      "class_means_ci95": {
+        "P": [
+          0.7114,
+          0.751,
+          0.7934
+        ],
+        "C": [
+          1.3316,
+          1.4697,
+          1.5986
+        ],
+        "R": [
+          1.3738,
+          1.6814,
+          1.9923
+        ],
+        "L": [
+          1.7667,
+          1.9726,
+          2.1632
+        ]
+      }
+    },
+    "CV5_Ordinal_Ridge": {
+      "n_folios": 224,
+      "rho_ci95": [
+        0.5622,
+        0.6391,
+        0.7054
+      ],
+      "tau_b_ci95": [
+        0.4587,
+        0.5208,
+        0.5749
+      ],
+      "C_ci95": [
+        0.8638,
+        0.908,
+        0.9445
+      ],
+      "AUC_PL_ci95": [
+        0.8605,
+        0.9292,
+        0.9857
+      ],
+      "class_means_ci95": {
+        "P": [
+          1.3384,
+          1.3492,
+          1.3592
+        ],
+        "C": [
+          1.4661,
+          1.4943,
+          1.5244
+        ],
+        "R": [
+          1.4567,
+          1.5201,
+          1.5842
+        ],
+        "L": [
+          1.5366,
+          1.5834,
+          1.6325
+        ]
+      }
+    }
+  },
+  "task3_encodings_and_readings": {
+    "EVA_first_reading": {
+      "n": 308,
+      "rho": 0.6797,
+      "tau_b": 0.5558,
+      "C": 0.9339,
+      "AUC_PL": 0.9555,
+      "MAE": 0.751
+    },
+    "EVA_second_reading": {
+      "n": 308,
+      "rho": 0.6788,
+      "tau_b": 0.5546,
+      "C": 0.9331,
+      "AUC_PL": 0.9547,
+      "MAE": 0.7547
+    },
+    "EVA_exclude_uncertain": {
+      "n": 302,
+      "rho": 0.6567,
+      "tau_b": 0.5366,
+      "C": 0.9271,
+      "AUC_PL": 0.9466,
+      "MAE": 0.7682
+    },
+    "Glyph_Class_encoding": {
+      "n": 308,
+      "rho": 0.6836,
+      "tau_b": 0.5474,
+      "C": 0.9274,
+      "AUC_PL": 0.9547,
+      "MAE": 0.8767
+    }
+  },
+  "task4_whole_folio_ordinal_prediction": {
+    "5fold_all_folios": {
+      "n_folios": 224,
+      "folio_spearman_rho": 0.4668,
+      "folio_kendall_tau_b": 0.3626,
+      "mean_pred_pure_prose": 0.6999,
+      "mean_pred_diagram_ge0.8": 1.4616,
+      "AUC_pure_prose_vs_diagram_folios": 0.991
+    },
+    "exclude_Family_A_Astro": {
+      "n_folios": 8,
+      "folio_spearman_rho": 0.5714,
+      "folio_kendall_tau_b": 0.4286,
+      "mean_pred_pure_prose": null,
+      "mean_pred_diagram_ge0.8": 1.2849,
+      "AUC_pure_prose_vs_diagram_folios": null
+    },
+    "exclude_Family_C_Cosmo": {
+      "n_folios": 10,
+      "folio_spearman_rho": 0.6727,
+      "folio_kendall_tau_b": 0.4667,
+      "mean_pred_pure_prose": 0.8516,
+      "mean_pred_diagram_ge0.8": 1.5086,
+      "AUC_pure_prose_vs_diagram_folios": 1.0
+    },
+    "exclude_ALL_Diagrams_A_C_Z": {
+      "n_folios": 30,
+      "folio_spearman_rho": 0.3291,
+      "folio_kendall_tau_b": 0.2025,
+      "mean_pred_pure_prose": 0.4605,
+      "mean_pred_diagram_ge0.8": 1.7102,
+      "AUC_pure_prose_vs_diagram_folios": 1.0
+    }
+  }
+}
