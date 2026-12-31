@@ -158,6 +158,10 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
 16. **Module 6B — Isolated-Sign Organization Across All `100` Codex Openings ([`scripts/exp_mod6b_opening_organization.py`](scripts/exp_mod6b_opening_organization.py), [`results/mod6b_opening_organization.json`](results/mod6b_opening_organization.json)):**
    - **Co-occurrence across facing pages:** Across all `100` consecutive `(verso–recto)` openings (`83` same-quire, `17` cross-quire), `L0_single >= 5` appears on both sides only on `f75v–f76r` (`p = 0.0623` codex-wide; `p = 1/9 = 0.1111` within `Q=M`), whereas any non-prose isolated signs (`nonp_single >= 5`) co-occur on `6` openings (`p = 0.0000`: `5` Astronomical/Zodiac openings + `f75v–f76r`).
    - **Two contrasting opening regimes:** On **`f75v–f76r`**, `L0_single` repertoires are strongly aligned (`cosine = 0.8165`, `Jaccard = 0.5714` vs. global `nonp_single >= 5` baseline `0.4174`) and prose is continuous (`cosine = 0.5697` vs. `H=2` controls `0.4812–0.5680`), yet the columns are **not** vertically aligned (`f75v` `y = 0.029–0.157` vs. `f76r` `y = 0.071–0.661`, overlap `0.086`). Conversely, **`f49v–f50r`** (`G/G, H1/H2`) marks a sharp **codicological discontinuity** (`prose cosine = 0.0548` vs. `H1/H2` controls `0.2254`, `pred_ord` jump `0.4511 → 0.8688`), similar to **`f65v–f66r`** (`H3/H5`, `prose cosine = 0.1304`). The Quire 8 outer diptych **`f57v–f66r`** shares a high isolated-sign repertoire cosine (`0.7468`) without positional alignment.
+17. **Module 6C — Comparative Repertoires & Documentary Context ([`scripts/exp_mod6c_repertoire_and_context.py`](scripts/exp_mod6c_repertoire_and_context.py), [`results/mod6c_repertoire_and_context.json`](results/mod6c_repertoire_and_context.json)):**
+   - **`f75v–f76r` `L0` vs. prose:** No line-level or character-rate association (`line_initial` `1/6` `p = 0.4992` on `f75v`, `1/9` `p = 0.7948` on `f76r`; shared `['l','o','r','s']` prose rates match `18` `Q=M, H=2` controls: `43.45–45.99%` vs. `43.93%` initial, `25.04–28.21%` vs. `25.81%` char).
+   - **`f57v–f66r` vs. all `27` diagram folios:** **`f57v` ranks `#1`** in cosine similarity to `f66r` (`0.7468` vs. Cosmological `I=C` mean `0.2611`, Astronomical `I=A` `0.3430`, Zodiac `I=Z` `0.2368`)—specific to this bifolium rather than a general `I=C` family property.
+   - **Extensive-prose core (`f49v, f76r, f66r`) vs. `24` low-prose/diagram folios:** Within-group cosines (`0.4624` and `0.4930`) exceed between-group cosine (`0.2710`), driven by a **1-char vs. 2-char polarity**: extensive-prose margins are enriched in single glyphs **`d`** (`9.81%` vs. `1.69%`, `p = 0.006`), **`k`** (`7.04%` vs. `0.28%`, `p = 0.013`), **`f`** (`6.11%` vs. `0.16%`, `p = 0.011`), **`p`** (`4.44%` vs. `0.08%`, `p = 0.012`) alongside core `d, o, r, s`, whereas diagrams use 2-char labels **`ar`** (`19.47%` vs. `0.0%`, `p = 0.0105`), **`al`** (`14.84%` vs. `0.0%`, `p = 0.046`), `dy`, `ol`, `am`, `or`.
 
 ---
 
@@ -206,6 +210,7 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_mod6_marginal_conventions.py
    python3 scripts/exp_mod6b_all_marginal_loci_and_X.py
    python3 scripts/exp_mod6b_opening_organization.py
+   python3 scripts/exp_mod6c_repertoire_and_context.py
    ```
 
 ## Author & Acknowledgments
