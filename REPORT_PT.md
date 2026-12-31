@@ -57,7 +57,7 @@ Cruzando as mãos de Lisa Fagin Davis (`$H=1..5`) com secções (`$I`) e bifóli
 
 ---
 
-## 3. Ciclo Experimental de Discriminação (Experiências 1–5D)
+## 3. Ciclo Experimental de Discriminação (Experiências 1–9)
 Para evitar viés de confirmação, testámos três explicações concorrentes para `f57v ↔ f66r` — **H1** (sistema operacional acoplado), **H2** (contágio de oficina / convenções partilhadas) e **H3** (aparato excecional/estilizado) — através de quatro experiências quantitativas:
 
 1. **Experiência 1 — Reconstrução independente do anel de 68 posições ([`scripts/exp1_independent_ring2_audit.py`](scripts/exp1_independent_ring2_audit.py), [`results/exp1_ring2_audit.json`](results/exp1_ring2_audit.json)):**
@@ -81,6 +81,16 @@ Para evitar viés de confirmação, testámos três explicações concorrentes p
    - **Exp 5 ([`results/exp5_margin15_results.json`](results/exp5_margin15_results.json)):** `f66r.1–15` tem **`0.0%` `ch/sh`** (`p = 0.0001` vs. prosa da Mão 5 `44.39%`) e **`40.0%` `-ary/-aly/-oly`** (`p = 0.0` em `10 000` amostras).
    - **Exp 5C ([`results/exp5c_results.json`](results/exp5c_results.json)):** entre `36` listas reais de rótulos curtos (`8–35` tokens), nenhuma atinge `40.0%` `-ary/-aly/-oly` + `100%` sem `ch/sh` (máx. `30.0%` em `f80r`). Nos rótulos do códice, `-ary/-aly/-oly` (`n = 89`) **nunca é medial (`0/89` vs. `12.0%` noutras palavras)**, sendo `76.4%` isolado de 1 palavra e `19.1%` final. Ainda assim, `f66r.1–15` é **híbrido**, juntando sufixos de rótulo com `q-` (`26.67%` vs. `0.29–0.50%` em `Lz/Lf`), `r-` (`20.00%`) e o isolado `qolsa`.
    - **Exp 5D ([`results/exp5d_results.json`](results/exp5d_results.json)):** `r-` enquadra as extremidades (`pos 1, 2, 15`) e **`6/15` (`40%`)** são *hapax legomena* (`rals`, `salf`, `fary`, `qotesy`, `qolsa`, `raral`). A coluna partilha `0` palavras com `f65r/v` e `f57v` e apenas `1` (`saiin`) com `f66v`, mas partilha **`5` palavras** (`qokal`, `qor`, `saiin`, `ykaly`, `ykeol`) com `f58r/v`, imediatamente antes dos fólios perdidos `f59–f64`.
+7. **Experiência 6 e 6B (6A–6D) — Afinidade lexical com `f58r/v` vs. controlos globais ([`scripts/exp6_f58_vs_stars_control.py`](scripts/exp6_f58_vs_stars_control.py), [`scripts/exp6b_6A_to_6D_protocol.py`](scripts/exp6b_6A_to_6D_protocol.py), [`results/exp6_results.json`](results/exp6_results.json), [`results/exp6b_results.json`](results/exp6b_results.json)):**
+   - **Exp 6 e 6A:** Entre `218` fólios (`n ≥ 50`), **`f58r` é 1.º** em sobreposição ponderada por IDF (**`12.164`**, 2.º `f80v = 9.443`) e normalizada (**`2.050`**, 2.º `f45r = 1.872`); `f58r` (`8.99%`) e `f58v` (`7.47%`) são os únicos fólios de prosa contínua com densidade zodiacal de `-ary/-aly/-oly` (`p = 0.0000` em `10 000` blocos de `$I=S` ou Mão 3).
+   - **Exp 6B e 6C (nulo/misto):** a vizinhança Levenshtein-1 das `10` palavras não partilhadas em `f58r` (`6/10`) não supera fólios comparáveis (`média = 5.33/10`, `p = 0.4750`), e `f58r/v` não tem `r-` (`0.00%–0.26%`).
+   - **Exp 6D:** `0/36` listas curtas reais e apenas **`9/500` (`1.8%`)** de listas aleatórias atingem simultaneamente Caderno `H` + `ary ≥ 7%` + `idf ≥ 12.164`.
+8. **Experiência 7 (7A–7D) — Hábito da Mão 5 vs. exceção local ([`scripts/exp7_scribe_vs_source.py`](scripts/exp7_scribe_vs_source.py), [`results/exp7_results.json`](results/exp7_results.json)):**
+   - **7A:** Nos `7` fólios da Mão 5 (`837` tokens de prosa, `40` outros rótulos, **`823` janelas de 15 palavras**), **`0/823`** igualam `f66r.1–15` (máx. `-ary/-aly/-oly` = `20.0%`; outros rótulos Mão 5 = `0.0%`). **Resultado:** não é um hábito da Mão 5.
+   - **7B–7D:** Transformações simples (`7/10` em `f58r/v`) não são específicas (`3–8/10` noutros pares `$I=S`), e **`0/250`** fatias reais de 15 palavras (`50` por cada Mão 1–5) reproduzem o padrão intra-caderno entre mãos diferentes.
+9. **Experiência 8 e 9 — Hipóteses funcionais (H8a–H8c) e correspondências cruzadas ([`scripts/exp8_functional_hypotheses.py`](scripts/exp8_functional_hypotheses.py), [`scripts/exp9_cross_correspondence_test.py`](scripts/exp9_cross_correspondence_test.py), [`results/exp8_results.json`](results/exp8_results.json), [`results/exp9_results.json`](results/exp9_results.json)):**
+   - **Exp 8:** Indexação sequencial fraca (`Spearman rho = 0.50`, **H8a**); `95.0%` (`362/381`) das ocorrências externas das `9` palavras repetidas estão em **prosa (`P`)** e só `1.6%` em rótulos (contradizendo **H8b** como nomenclatura de rótulos).
+   - **Exp 9 (falsifica correspondência `f57v ↔ f58r/v`):** Embora `f66r.1–15` tenha `5/15` vizinhos Lev-1 em `f57v`, **`342/500` (`68.4%`)** da prosa aleatória e **`350/500` (`70.0%`)** das listas aleatórias também atingem `≥ 5` em `f57v` (via `dar`, `sal`, `daiin`, `okal`), e as `3` palavras em `r-` têm `0` vizinhos em `f57v`. **H8c** como correspondência lexical `f57v ↔ f58r/v` é **rejeitada**, restando uma anomalia exclusiva da Mão 5 em `f66r` com ligação lexical específica por raridade a `f58r` (`2/500` na prosa) junto à lacuna `f59–f64`.
 
 ---
 

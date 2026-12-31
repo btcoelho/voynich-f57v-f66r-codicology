@@ -1,0 +1,1270 @@
+{
+  "n_all_folios": 226,
+  "n_stars_folios": 25,
+  "top15_all_folios_by_m15_shared_types": [
+    {
+      "folio": "f58r",
+      "I": "S",
+      "H": "3",
+      "L": "A",
+      "Q": "H",
+      "n_tokens": 378,
+      "shared_types_n": 5,
+      "shared_types": [
+        "qokal",
+        "qor",
+        "saiin",
+        "ykaly",
+        "ykeol"
+      ],
+      "shared_tokens": 6,
+      "shared_rate_per_100": 1.587,
+      "ary_aly_oly_pct": 8.99,
+      "q_pct": 7.41,
+      "r_pct": 0.26,
+      "no_chsh_pct": 59.52
+    },
+    {
+      "folio": "f77r",
+      "I": "B",
+      "H": "2",
+      "L": "B",
+      "Q": "M",
+      "n_tokens": 332,
+      "shared_types_n": 4,
+      "shared_types": [
+        "dary",
+        "qokal",
+        "qor",
+        "saiin"
+      ],
+      "shared_tokens": 7,
+      "shared_rate_per_100": 2.108,
+      "ary_aly_oly_pct": 2.11,
+      "q_pct": 34.04,
+      "r_pct": 1.51,
+      "no_chsh_pct": 61.75
+    },
+    {
+      "folio": "f51v",
+      "I": "H",
+      "H": "1",
+      "L": "A",
+      "Q": "G",
+      "n_tokens": 75,
+      "shared_types_n": 3,
+      "shared_types": [
+        "qokal",
+        "saiin",
+        "ykeol"
+      ],
+      "shared_tokens": 5,
+      "shared_rate_per_100": 6.667,
+      "ary_aly_oly_pct": 0.0,
+      "q_pct": 20.0,
+      "r_pct": 1.33,
+      "no_chsh_pct": 64.0
+    },
+    {
+      "folio": "f77v",
+      "I": "B",
+      "H": "2",
+      "L": "B",
+      "Q": "M",
+      "n_tokens": 332,
+      "shared_types_n": 3,
+      "shared_types": [
+        "dary",
+        "qokal",
+        "saiin"
+      ],
+      "shared_tokens": 20,
+      "shared_rate_per_100": 6.024,
+      "ary_aly_oly_pct": 1.2,
+      "q_pct": 30.42,
+      "r_pct": 4.52,
+      "no_chsh_pct": 58.43
+    },
+    {
+      "folio": "f45r",
+      "I": "H",
+      "H": "1",
+      "L": "A",
+      "Q": "F",
+      "n_tokens": 89,
+      "shared_types_n": 3,
+      "shared_types": [
+        "dary",
+        "qor",
+        "ykeol"
+      ],
+      "shared_tokens": 4,
+      "shared_rate_per_100": 4.494,
+      "ary_aly_oly_pct": 1.12,
+      "q_pct": 11.24,
+      "r_pct": 0.0,
+      "no_chsh_pct": 66.29
+    },
+    {
+      "folio": "f80v",
+      "I": "B",
+      "H": "2",
+      "L": "B",
+      "Q": "M",
+      "n_tokens": 376,
+      "shared_types_n": 3,
+      "shared_types": [
+        "doly",
+        "qokal",
+        "saly"
+      ],
+      "shared_tokens": 10,
+      "shared_rate_per_100": 2.66,
+      "ary_aly_oly_pct": 1.86,
+      "q_pct": 25.0,
+      "r_pct": 2.13,
+      "no_chsh_pct": 65.16
+    },
+    {
+      "folio": "f75v",
+      "I": "B",
+      "H": "2",
+      "L": "B",
+      "Q": "M",
+      "n_tokens": 349,
+      "shared_types_n": 3,
+      "shared_types": [
+        "dary",
+        "qokal",
+        "qor"
+      ],
+      "shared_tokens": 9,
+      "shared_rate_per_100": 2.579,
+      "ary_aly_oly_pct": 2.01,
+      "q_pct": 26.65,
+      "r_pct": 1.15,
+      "no_chsh_pct": 68.48
+    },
+    {
+      "folio": "f89r2",
+      "I": "P",
+      "H": "1",
+      "L": "A",
+      "Q": "O",
+      "n_tokens": 234,
+      "shared_types_n": 3,
+      "shared_types": [
+        "doly",
+        "qokal",
+        "saiin"
+      ],
+      "shared_tokens": 5,
+      "shared_rate_per_100": 2.137,
+      "ary_aly_oly_pct": 0.85,
+      "q_pct": 11.54,
+      "r_pct": 0.43,
+      "no_chsh_pct": 63.25
+    },
+    {
+      "folio": "f84r",
+      "I": "B",
+      "H": "2",
+      "L": "B",
+      "Q": "M",
+      "n_tokens": 368,
+      "shared_types_n": 3,
+      "shared_types": [
+        "qokal",
+        "qor",
+        "saiin"
+      ],
+      "shared_tokens": 7,
+      "shared_rate_per_100": 1.902,
+      "ary_aly_oly_pct": 2.72,
+      "q_pct": 19.57,
+      "r_pct": 1.9,
+      "no_chsh_pct": 66.85
+    },
+    {
+      "folio": "f112v",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 419,
+      "shared_types_n": 3,
+      "shared_types": [
+        "qokal",
+        "qor",
+        "saiin"
+      ],
+      "shared_tokens": 7,
+      "shared_rate_per_100": 1.671,
+      "ary_aly_oly_pct": 0.95,
+      "q_pct": 16.95,
+      "r_pct": 0.48,
+      "no_chsh_pct": 65.63
+    },
+    {
+      "folio": "f111r",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 624,
+      "shared_types_n": 3,
+      "shared_types": [
+        "dary",
+        "qokal",
+        "saiin"
+      ],
+      "shared_tokens": 9,
+      "shared_rate_per_100": 1.442,
+      "ary_aly_oly_pct": 0.16,
+      "q_pct": 16.19,
+      "r_pct": 1.12,
+      "no_chsh_pct": 62.34
+    },
+    {
+      "folio": "f108r",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 494,
+      "shared_types_n": 3,
+      "shared_types": [
+        "qokal",
+        "saiin",
+        "ykeol"
+      ],
+      "shared_tokens": 7,
+      "shared_rate_per_100": 1.417,
+      "ary_aly_oly_pct": 0.61,
+      "q_pct": 20.24,
+      "r_pct": 1.01,
+      "no_chsh_pct": 67.61
+    },
+    {
+      "folio": "f107v",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 462,
+      "shared_types_n": 3,
+      "shared_types": [
+        "qokal",
+        "rary",
+        "saiin"
+      ],
+      "shared_tokens": 6,
+      "shared_rate_per_100": 1.299,
+      "ary_aly_oly_pct": 1.73,
+      "q_pct": 19.91,
+      "r_pct": 2.38,
+      "no_chsh_pct": 73.59
+    },
+    {
+      "folio": "f112r",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 401,
+      "shared_types_n": 3,
+      "shared_types": [
+        "qokal",
+        "qor",
+        "saiin"
+      ],
+      "shared_tokens": 5,
+      "shared_rate_per_100": 1.247,
+      "ary_aly_oly_pct": 0.75,
+      "q_pct": 15.71,
+      "r_pct": 1.75,
+      "no_chsh_pct": 74.31
+    },
+    {
+      "folio": "f107r",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 487,
+      "shared_types_n": 3,
+      "shared_types": [
+        "qokal",
+        "qor",
+        "rary"
+      ],
+      "shared_tokens": 6,
+      "shared_rate_per_100": 1.232,
+      "ary_aly_oly_pct": 0.41,
+      "q_pct": 13.14,
+      "r_pct": 2.05,
+      "no_chsh_pct": 66.53
+    }
+  ],
+  "all_stars_folios_by_m15_shared_types": [
+    {
+      "folio": "f58r",
+      "I": "S",
+      "H": "3",
+      "L": "A",
+      "Q": "H",
+      "n_tokens": 378,
+      "shared_types_n": 5,
+      "shared_types": [
+        "qokal",
+        "qor",
+        "saiin",
+        "ykaly",
+        "ykeol"
+      ],
+      "shared_tokens": 6,
+      "shared_rate_per_100": 1.587,
+      "ary_aly_oly_pct": 8.99,
+      "q_pct": 7.41,
+      "r_pct": 0.26,
+      "no_chsh_pct": 59.52
+    },
+    {
+      "folio": "f112v",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 419,
+      "shared_types_n": 3,
+      "shared_types": [
+        "qokal",
+        "qor",
+        "saiin"
+      ],
+      "shared_tokens": 7,
+      "shared_rate_per_100": 1.671,
+      "ary_aly_oly_pct": 0.95,
+      "q_pct": 16.95,
+      "r_pct": 0.48,
+      "no_chsh_pct": 65.63
+    },
+    {
+      "folio": "f111r",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 624,
+      "shared_types_n": 3,
+      "shared_types": [
+        "dary",
+        "qokal",
+        "saiin"
+      ],
+      "shared_tokens": 9,
+      "shared_rate_per_100": 1.442,
+      "ary_aly_oly_pct": 0.16,
+      "q_pct": 16.19,
+      "r_pct": 1.12,
+      "no_chsh_pct": 62.34
+    },
+    {
+      "folio": "f108r",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 494,
+      "shared_types_n": 3,
+      "shared_types": [
+        "qokal",
+        "saiin",
+        "ykeol"
+      ],
+      "shared_tokens": 7,
+      "shared_rate_per_100": 1.417,
+      "ary_aly_oly_pct": 0.61,
+      "q_pct": 20.24,
+      "r_pct": 1.01,
+      "no_chsh_pct": 67.61
+    },
+    {
+      "folio": "f107v",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 462,
+      "shared_types_n": 3,
+      "shared_types": [
+        "qokal",
+        "rary",
+        "saiin"
+      ],
+      "shared_tokens": 6,
+      "shared_rate_per_100": 1.299,
+      "ary_aly_oly_pct": 1.73,
+      "q_pct": 19.91,
+      "r_pct": 2.38,
+      "no_chsh_pct": 73.59
+    },
+    {
+      "folio": "f112r",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 401,
+      "shared_types_n": 3,
+      "shared_types": [
+        "qokal",
+        "qor",
+        "saiin"
+      ],
+      "shared_tokens": 5,
+      "shared_rate_per_100": 1.247,
+      "ary_aly_oly_pct": 0.75,
+      "q_pct": 15.71,
+      "r_pct": 1.75,
+      "no_chsh_pct": 74.31
+    },
+    {
+      "folio": "f107r",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 487,
+      "shared_types_n": 3,
+      "shared_types": [
+        "qokal",
+        "qor",
+        "rary"
+      ],
+      "shared_tokens": 6,
+      "shared_rate_per_100": 1.232,
+      "ary_aly_oly_pct": 0.41,
+      "q_pct": 13.14,
+      "r_pct": 2.05,
+      "no_chsh_pct": 66.53
+    },
+    {
+      "folio": "f115v",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 410,
+      "shared_types_n": 3,
+      "shared_types": [
+        "dary",
+        "qor",
+        "saiin"
+      ],
+      "shared_tokens": 4,
+      "shared_rate_per_100": 0.976,
+      "ary_aly_oly_pct": 0.49,
+      "q_pct": 18.29,
+      "r_pct": 6.34,
+      "no_chsh_pct": 46.59
+    },
+    {
+      "folio": "f116r",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 553,
+      "shared_types_n": 3,
+      "shared_types": [
+        "qokal",
+        "qor",
+        "saly"
+      ],
+      "shared_tokens": 4,
+      "shared_rate_per_100": 0.723,
+      "ary_aly_oly_pct": 1.45,
+      "q_pct": 15.37,
+      "r_pct": 4.34,
+      "no_chsh_pct": 65.64
+    },
+    {
+      "folio": "f114r",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 460,
+      "shared_types_n": 3,
+      "shared_types": [
+        "dary",
+        "qokal",
+        "saiin"
+      ],
+      "shared_tokens": 3,
+      "shared_rate_per_100": 0.652,
+      "ary_aly_oly_pct": 0.65,
+      "q_pct": 15.87,
+      "r_pct": 1.09,
+      "no_chsh_pct": 63.26
+    },
+    {
+      "folio": "f58v",
+      "I": "S",
+      "H": "3",
+      "L": "A",
+      "Q": "H",
+      "n_tokens": 375,
+      "shared_types_n": 2,
+      "shared_types": [
+        "qokal",
+        "ykaly"
+      ],
+      "shared_tokens": 11,
+      "shared_rate_per_100": 2.933,
+      "ary_aly_oly_pct": 7.47,
+      "q_pct": 19.2,
+      "r_pct": 0.0,
+      "no_chsh_pct": 77.07
+    },
+    {
+      "folio": "f103r",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 531,
+      "shared_types_n": 2,
+      "shared_types": [
+        "qokal",
+        "saiin"
+      ],
+      "shared_tokens": 10,
+      "shared_rate_per_100": 1.883,
+      "ary_aly_oly_pct": 0.94,
+      "q_pct": 21.47,
+      "r_pct": 0.56,
+      "no_chsh_pct": 57.82
+    },
+    {
+      "folio": "f104r",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 448,
+      "shared_types_n": 2,
+      "shared_types": [
+        "qokal",
+        "saiin"
+      ],
+      "shared_tokens": 5,
+      "shared_rate_per_100": 1.116,
+      "ary_aly_oly_pct": 1.12,
+      "q_pct": 20.76,
+      "r_pct": 1.12,
+      "no_chsh_pct": 59.6
+    },
+    {
+      "folio": "f105r",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 379,
+      "shared_types_n": 2,
+      "shared_types": [
+        "qokal",
+        "saiin"
+      ],
+      "shared_tokens": 4,
+      "shared_rate_per_100": 1.055,
+      "ary_aly_oly_pct": 0.53,
+      "q_pct": 12.93,
+      "r_pct": 2.11,
+      "no_chsh_pct": 73.88
+    },
+    {
+      "folio": "f111v",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 567,
+      "shared_types_n": 2,
+      "shared_types": [
+        "qokal",
+        "saiin"
+      ],
+      "shared_tokens": 5,
+      "shared_rate_per_100": 0.882,
+      "ary_aly_oly_pct": 0.18,
+      "q_pct": 17.11,
+      "r_pct": 0.88,
+      "no_chsh_pct": 57.67
+    },
+    {
+      "folio": "f103v",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 454,
+      "shared_types_n": 2,
+      "shared_types": [
+        "qokal",
+        "saiin"
+      ],
+      "shared_tokens": 4,
+      "shared_rate_per_100": 0.881,
+      "ary_aly_oly_pct": 1.76,
+      "q_pct": 17.18,
+      "r_pct": 1.98,
+      "no_chsh_pct": 59.69
+    },
+    {
+      "folio": "f108v",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 581,
+      "shared_types_n": 2,
+      "shared_types": [
+        "qokal",
+        "saiin"
+      ],
+      "shared_tokens": 5,
+      "shared_rate_per_100": 0.861,
+      "ary_aly_oly_pct": 0.0,
+      "q_pct": 21.0,
+      "r_pct": 2.93,
+      "no_chsh_pct": 66.95
+    },
+    {
+      "folio": "f106r",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 432,
+      "shared_types_n": 2,
+      "shared_types": [
+        "qokal",
+        "saiin"
+      ],
+      "shared_tokens": 2,
+      "shared_rate_per_100": 0.463,
+      "ary_aly_oly_pct": 0.93,
+      "q_pct": 15.97,
+      "r_pct": 2.78,
+      "no_chsh_pct": 50.69
+    },
+    {
+      "folio": "f115r",
+      "I": "S",
+      "H": "@",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 461,
+      "shared_types_n": 1,
+      "shared_types": [
+        "saiin"
+      ],
+      "shared_tokens": 2,
+      "shared_rate_per_100": 0.434,
+      "ary_aly_oly_pct": 0.43,
+      "q_pct": 24.73,
+      "r_pct": 3.47,
+      "no_chsh_pct": 47.51
+    },
+    {
+      "folio": "f114v",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 376,
+      "shared_types_n": 1,
+      "shared_types": [
+        "dary"
+      ],
+      "shared_tokens": 1,
+      "shared_rate_per_100": 0.266,
+      "ary_aly_oly_pct": 1.33,
+      "q_pct": 22.61,
+      "r_pct": 0.8,
+      "no_chsh_pct": 55.32
+    },
+    {
+      "folio": "f105v",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 399,
+      "shared_types_n": 1,
+      "shared_types": [
+        "saiin"
+      ],
+      "shared_tokens": 1,
+      "shared_rate_per_100": 0.251,
+      "ary_aly_oly_pct": 0.0,
+      "q_pct": 7.77,
+      "r_pct": 1.75,
+      "no_chsh_pct": 72.18
+    },
+    {
+      "folio": "f106v",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 444,
+      "shared_types_n": 1,
+      "shared_types": [
+        "qokal"
+      ],
+      "shared_tokens": 1,
+      "shared_rate_per_100": 0.225,
+      "ary_aly_oly_pct": 0.9,
+      "q_pct": 15.09,
+      "r_pct": 2.03,
+      "no_chsh_pct": 53.38
+    },
+    {
+      "folio": "f113r",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 529,
+      "shared_types_n": 1,
+      "shared_types": [
+        "qokal"
+      ],
+      "shared_tokens": 1,
+      "shared_rate_per_100": 0.189,
+      "ary_aly_oly_pct": 0.57,
+      "q_pct": 12.67,
+      "r_pct": 2.46,
+      "no_chsh_pct": 47.07
+    },
+    {
+      "folio": "f104v",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 477,
+      "shared_types_n": 0,
+      "shared_types": [],
+      "shared_tokens": 0,
+      "shared_rate_per_100": 0.0,
+      "ary_aly_oly_pct": 0.63,
+      "q_pct": 22.22,
+      "r_pct": 0.84,
+      "no_chsh_pct": 51.36
+    },
+    {
+      "folio": "f113v",
+      "I": "S",
+      "H": "3",
+      "L": "B",
+      "Q": "T",
+      "n_tokens": 502,
+      "shared_types_n": 0,
+      "shared_types": [],
+      "shared_tokens": 0,
+      "shared_rate_per_100": 0.0,
+      "ary_aly_oly_pct": 0.6,
+      "q_pct": 11.95,
+      "r_pct": 1.99,
+      "no_chsh_pct": 70.32
+    }
+  ],
+  "top15_folios_ge50_by_ary_aly_oly_pct": [
+    {
+      "folio": "f72r2",
+      "I": "Z",
+      "H": "4",
+      "L": "?",
+      "Q": "K",
+      "n_tokens": 113,
+      "shared_types_n": 1,
+      "shared_types": [
+        "saiin"
+      ],
+      "shared_tokens": 1,
+      "shared_rate_per_100": 0.885,
+      "ary_aly_oly_pct": 10.62,
+      "q_pct": 2.65,
+      "r_pct": 1.77,
+      "no_chsh_pct": 77.88
+    },
+    {
+      "folio": "f72v1",
+      "I": "Z",
+      "H": "4",
+      "L": "?",
+      "Q": "K",
+      "n_tokens": 104,
+      "shared_types_n": 1,
+      "shared_types": [
+        "saiin"
+      ],
+      "shared_tokens": 1,
+      "shared_rate_per_100": 0.962,
+      "ary_aly_oly_pct": 10.58,
+      "q_pct": 0.0,
+      "r_pct": 0.96,
+      "no_chsh_pct": 76.92
+    },
+    {
+      "folio": "f73v",
+      "I": "Z",
+      "H": "4",
+      "L": "?",
+      "Q": "L",
+      "n_tokens": 99,
+      "shared_types_n": 1,
+      "shared_types": [
+        "saly"
+      ],
+      "shared_tokens": 1,
+      "shared_rate_per_100": 1.01,
+      "ary_aly_oly_pct": 10.1,
+      "q_pct": 7.07,
+      "r_pct": 0.0,
+      "no_chsh_pct": 76.77
+    },
+    {
+      "folio": "f58r",
+      "I": "S",
+      "H": "3",
+      "L": "A",
+      "Q": "H",
+      "n_tokens": 378,
+      "shared_types_n": 5,
+      "shared_types": [
+        "qokal",
+        "qor",
+        "saiin",
+        "ykaly",
+        "ykeol"
+      ],
+      "shared_tokens": 6,
+      "shared_rate_per_100": 1.587,
+      "ary_aly_oly_pct": 8.99,
+      "q_pct": 7.41,
+      "r_pct": 0.26,
+      "no_chsh_pct": 59.52
+    },
+    {
+      "folio": "f72v3",
+      "I": "Z",
+      "H": "4",
+      "L": "?",
+      "Q": "K",
+      "n_tokens": 118,
+      "shared_types_n": 0,
+      "shared_types": [],
+      "shared_tokens": 0,
+      "shared_rate_per_100": 0.0,
+      "ary_aly_oly_pct": 8.47,
+      "q_pct": 0.0,
+      "r_pct": 0.85,
+      "no_chsh_pct": 64.41
+    },
+    {
+      "folio": "f67v2",
+      "I": "C",
+      "H": "4",
+      "L": "?",
+      "Q": "I",
+      "n_tokens": 62,
+      "shared_types_n": 1,
+      "shared_types": [
+        "ykaly"
+      ],
+      "shared_tokens": 1,
+      "shared_rate_per_100": 1.613,
+      "ary_aly_oly_pct": 8.06,
+      "q_pct": 1.61,
+      "r_pct": 0.0,
+      "no_chsh_pct": 88.71
+    },
+    {
+      "folio": "f58v",
+      "I": "S",
+      "H": "3",
+      "L": "A",
+      "Q": "H",
+      "n_tokens": 375,
+      "shared_types_n": 2,
+      "shared_types": [
+        "qokal",
+        "ykaly"
+      ],
+      "shared_tokens": 11,
+      "shared_rate_per_100": 2.933,
+      "ary_aly_oly_pct": 7.47,
+      "q_pct": 19.2,
+      "r_pct": 0.0,
+      "no_chsh_pct": 77.07
+    },
+    {
+      "folio": "f72v2",
+      "I": "Z",
+      "H": "4",
+      "L": "?",
+      "Q": "K",
+      "n_tokens": 108,
+      "shared_types_n": 1,
+      "shared_types": [
+        "rary"
+      ],
+      "shared_tokens": 1,
+      "shared_rate_per_100": 0.926,
+      "ary_aly_oly_pct": 7.41,
+      "q_pct": 0.93,
+      "r_pct": 1.85,
+      "no_chsh_pct": 65.74
+    },
+    {
+      "folio": "f73r",
+      "I": "Z",
+      "H": "4",
+      "L": "?",
+      "Q": "L",
+      "n_tokens": 96,
+      "shared_types_n": 0,
+      "shared_types": [],
+      "shared_tokens": 0,
+      "shared_rate_per_100": 0.0,
+      "ary_aly_oly_pct": 7.29,
+      "q_pct": 1.04,
+      "r_pct": 0.0,
+      "no_chsh_pct": 64.58
+    },
+    {
+      "folio": "f71r",
+      "I": "Z",
+      "H": "4",
+      "L": "?",
+      "Q": "K",
+      "n_tokens": 90,
+      "shared_types_n": 1,
+      "shared_types": [
+        "rary"
+      ],
+      "shared_tokens": 1,
+      "shared_rate_per_100": 1.111,
+      "ary_aly_oly_pct": 6.67,
+      "q_pct": 0.0,
+      "r_pct": 1.11,
+      "no_chsh_pct": 74.44
+    },
+    {
+      "folio": "f68r1",
+      "I": "A",
+      "H": "4",
+      "L": "?",
+      "Q": "I",
+      "n_tokens": 64,
+      "shared_types_n": 1,
+      "shared_types": [
+        "dary"
+      ],
+      "shared_tokens": 1,
+      "shared_rate_per_100": 1.562,
+      "ary_aly_oly_pct": 6.25,
+      "q_pct": 4.69,
+      "r_pct": 1.56,
+      "no_chsh_pct": 50.0
+    },
+    {
+      "folio": "f72r3",
+      "I": "Z",
+      "H": "4",
+      "L": "?",
+      "Q": "K",
+      "n_tokens": 164,
+      "shared_types_n": 0,
+      "shared_types": [],
+      "shared_tokens": 0,
+      "shared_rate_per_100": 0.0,
+      "ary_aly_oly_pct": 6.1,
+      "q_pct": 0.0,
+      "r_pct": 0.0,
+      "no_chsh_pct": 70.73
+    },
+    {
+      "folio": "f71v",
+      "I": "Z",
+      "H": "4",
+      "L": "?",
+      "Q": "K",
+      "n_tokens": 100,
+      "shared_types_n": 0,
+      "shared_types": [],
+      "shared_tokens": 0,
+      "shared_rate_per_100": 0.0,
+      "ary_aly_oly_pct": 6.0,
+      "q_pct": 0.0,
+      "r_pct": 0.0,
+      "no_chsh_pct": 68.0
+    },
+    {
+      "folio": "f70v1",
+      "I": "Z",
+      "H": "4",
+      "L": "?",
+      "Q": "J",
+      "n_tokens": 86,
+      "shared_types_n": 1,
+      "shared_types": [
+        "saiin"
+      ],
+      "shared_tokens": 1,
+      "shared_rate_per_100": 1.163,
+      "ary_aly_oly_pct": 5.81,
+      "q_pct": 1.16,
+      "r_pct": 1.16,
+      "no_chsh_pct": 63.95
+    },
+    {
+      "folio": "f99v",
+      "I": "P",
+      "H": "1",
+      "L": "A",
+      "Q": "S",
+      "n_tokens": 163,
+      "shared_types_n": 0,
+      "shared_types": [],
+      "shared_tokens": 0,
+      "shared_rate_per_100": 0.0,
+      "ary_aly_oly_pct": 5.52,
+      "q_pct": 16.56,
+      "r_pct": 0.0,
+      "no_chsh_pct": 82.21
+    }
+  ],
+  "mc_controls": {
+    "f58r_vs_other_I_S": {
+      "pool_size": 10890,
+      "n_draw": 378,
+      "obs_types": 5,
+      "obs_ary_pct": 8.99,
+      "iid_p_types": 0.0033,
+      "iid_p_ary": 0.0,
+      "iid_p_both": 0.0,
+      "block_p_types": 0.0,
+      "block_p_ary": 0.0,
+      "block_p_both": 0.0
+    },
+    "f58rv_vs_other_I_S": {
+      "pool_size": 10890,
+      "n_draw": 753,
+      "obs_types": 5,
+      "obs_ary_pct": 8.23,
+      "iid_p_types": 0.0395,
+      "iid_p_ary": 0.0,
+      "iid_p_both": 0.0,
+      "block_p_types": 0.0214,
+      "block_p_ary": 0.0,
+      "block_p_both": 0.0
+    },
+    "f58r_vs_other_Hand3": {
+      "pool_size": 10991,
+      "n_draw": 378,
+      "obs_types": 5,
+      "obs_ary_pct": 8.99,
+      "iid_p_types": 0.0054,
+      "iid_p_ary": 0.0,
+      "iid_p_both": 0.0,
+      "block_p_types": 0.0,
+      "block_p_ary": 0.0,
+      "block_p_both": 0.0
+    },
+    "f58rv_vs_other_Hand3": {
+      "pool_size": 10991,
+      "n_draw": 753,
+      "obs_types": 5,
+      "obs_ary_pct": 8.23,
+      "iid_p_types": 0.053,
+      "iid_p_ary": 0.0,
+      "iid_p_both": 0.0,
+      "block_p_types": 0.0213,
+      "block_p_ary": 0.0,
+      "block_p_both": 0.0
+    }
+  },
+  "f58_positional_details": {
+    "f58r": {
+      "m15_hits": [
+        {
+          "line": 5,
+          "word": "qor",
+          "pos_in_line": "line_first",
+          "idx": 1,
+          "line_len": 13,
+          "para_start": false
+        },
+        {
+          "line": 7,
+          "word": "saiin",
+          "pos_in_line": "line_first",
+          "idx": 1,
+          "line_len": 10,
+          "para_start": false
+        },
+        {
+          "line": 13,
+          "word": "ykeol",
+          "pos_in_line": "line_mid",
+          "idx": 4,
+          "line_len": 10,
+          "para_start": false
+        },
+        {
+          "line": 31,
+          "word": "qokal",
+          "pos_in_line": "line_last",
+          "idx": 11,
+          "line_len": 11,
+          "para_start": false
+        },
+        {
+          "line": 40,
+          "word": "ykaly",
+          "pos_in_line": "line_mid",
+          "idx": 7,
+          "line_len": 9,
+          "para_start": false
+        },
+        {
+          "line": 41,
+          "word": "saiin",
+          "pos_in_line": "line_mid",
+          "idx": 3,
+          "line_len": 7,
+          "para_start": false
+        }
+      ],
+      "ary_aly_oly_line_pos": {
+        "line_mid": 29,
+        "line_last": 3,
+        "line_first": 2
+      },
+      "other_line_pos": {
+        "line_first": 39,
+        "line_mid": 267,
+        "line_last": 38
+      }
+    },
+    "f58v": {
+      "m15_hits": [
+        {
+          "line": 4,
+          "word": "qokal",
+          "pos_in_line": "line_mid",
+          "idx": 7,
+          "line_len": 12,
+          "para_start": false
+        },
+        {
+          "line": 8,
+          "word": "ykaly",
+          "pos_in_line": "line_mid",
+          "idx": 10,
+          "line_len": 11,
+          "para_start": false
+        },
+        {
+          "line": 16,
+          "word": "qokal",
+          "pos_in_line": "line_mid",
+          "idx": 4,
+          "line_len": 9,
+          "para_start": false
+        },
+        {
+          "line": 21,
+          "word": "qokal",
+          "pos_in_line": "line_mid",
+          "idx": 6,
+          "line_len": 9,
+          "para_start": false
+        },
+        {
+          "line": 24,
+          "word": "qokal",
+          "pos_in_line": "line_first",
+          "idx": 1,
+          "line_len": 12,
+          "para_start": false
+        },
+        {
+          "line": 24,
+          "word": "qokal",
+          "pos_in_line": "line_mid",
+          "idx": 3,
+          "line_len": 12,
+          "para_start": false
+        },
+        {
+          "line": 26,
+          "word": "ykaly",
+          "pos_in_line": "line_first",
+          "idx": 1,
+          "line_len": 12,
+          "para_start": false
+        },
+        {
+          "line": 26,
+          "word": "qokal",
+          "pos_in_line": "line_mid",
+          "idx": 2,
+          "line_len": 12,
+          "para_start": false
+        },
+        {
+          "line": 30,
+          "word": "qokal",
+          "pos_in_line": "line_mid",
+          "idx": 5,
+          "line_len": 10,
+          "para_start": false
+        },
+        {
+          "line": 31,
+          "word": "qokal",
+          "pos_in_line": "line_mid",
+          "idx": 6,
+          "line_len": 10,
+          "para_start": false
+        },
+        {
+          "line": 36,
+          "word": "qokal",
+          "pos_in_line": "line_mid",
+          "idx": 4,
+          "line_len": 8,
+          "para_start": false
+        }
+      ],
+      "ary_aly_oly_line_pos": {
+        "line_mid": 22,
+        "line_last": 5,
+        "line_first": 1
+      },
+      "other_line_pos": {
+        "line_first": 38,
+        "line_mid": 275,
+        "line_last": 34
+      }
+    }
+  }
+}

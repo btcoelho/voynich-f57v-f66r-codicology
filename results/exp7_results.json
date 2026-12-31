@@ -1,0 +1,492 @@
+{
+  "7A_hand5_signature": {
+    "f66r_m15_profile": {
+      "n": 15,
+      "no_chsh_pct": 100.0,
+      "ary_aly_oly_pct": 40.0,
+      "r_pct": 20.0,
+      "q_pct": 26.67,
+      "hapax_pct": 40.0
+    },
+    "h5_n_folios": 7,
+    "h5_folios_list": [
+      "f41r",
+      "f41v",
+      "f48r",
+      "f48v",
+      "f57r",
+      "f66r",
+      "f66v"
+    ],
+    "h5_all_prose_profile": {
+      "n": 837,
+      "no_chsh_pct": 56.51,
+      "ary_aly_oly_pct": 2.39,
+      "r_pct": 0.72,
+      "q_pct": 11.83,
+      "hapax_pct": 21.03
+    },
+    "h5_all_other_labels_profile": {
+      "n": 40,
+      "no_chsh_pct": 87.5,
+      "ary_aly_oly_pct": 0.0,
+      "r_pct": 2.5,
+      "q_pct": 0.0,
+      "hapax_pct": 10.0
+    },
+    "h5_rolling_15w_windows": {
+      "total_windows": 823,
+      "max_ary_aly_oly_pct": 20.0,
+      "max_r_pct": 6.67,
+      "windows_100pct_no_chsh_AND_40pct_ary": 0
+    },
+    "h5_per_folio": [
+      {
+        "folio": "f41r",
+        "Q": "F",
+        "I": "H",
+        "prose_profile": {
+          "n": 86,
+          "no_chsh_pct": 48.84,
+          "ary_aly_oly_pct": 1.16,
+          "r_pct": 0.0,
+          "q_pct": 22.09,
+          "hapax_pct": 30.23
+        },
+        "n_label_tokens": 0,
+        "label_tokens_sample": []
+      },
+      {
+        "folio": "f41v",
+        "Q": "F",
+        "I": "H",
+        "prose_profile": {
+          "n": 59,
+          "no_chsh_pct": 71.19,
+          "ary_aly_oly_pct": 1.69,
+          "r_pct": 0.0,
+          "q_pct": 13.56,
+          "hapax_pct": 18.64
+        },
+        "n_label_tokens": 1,
+        "label_tokens_sample": [
+          "keeredal"
+        ]
+      },
+      {
+        "folio": "f48r",
+        "Q": "F",
+        "I": "H",
+        "prose_profile": {
+          "n": 89,
+          "no_chsh_pct": 71.91,
+          "ary_aly_oly_pct": 1.12,
+          "r_pct": 1.12,
+          "q_pct": 8.99,
+          "hapax_pct": 21.35
+        },
+        "n_label_tokens": 0,
+        "label_tokens_sample": []
+      },
+      {
+        "folio": "f48v",
+        "Q": "F",
+        "I": "H",
+        "prose_profile": {
+          "n": 114,
+          "no_chsh_pct": 64.91,
+          "ary_aly_oly_pct": 4.39,
+          "r_pct": 0.0,
+          "q_pct": 2.63,
+          "hapax_pct": 20.18
+        },
+        "n_label_tokens": 0,
+        "label_tokens_sample": []
+      },
+      {
+        "folio": "f57r",
+        "Q": "H",
+        "I": "H",
+        "prose_profile": {
+          "n": 83,
+          "no_chsh_pct": 48.19,
+          "ary_aly_oly_pct": 0.0,
+          "r_pct": 0.0,
+          "q_pct": 9.64,
+          "hapax_pct": 24.1
+        },
+        "n_label_tokens": 0,
+        "label_tokens_sample": []
+      },
+      {
+        "folio": "f66r",
+        "Q": "H",
+        "I": "T",
+        "prose_profile": {
+          "n": 293,
+          "no_chsh_pct": 52.56,
+          "ary_aly_oly_pct": 4.1,
+          "r_pct": 1.71,
+          "q_pct": 15.02,
+          "hapax_pct": 17.06
+        },
+        "n_label_tokens": 39,
+        "label_tokens_sample": [
+          "y",
+          "o",
+          "s",
+          "sh",
+          "y",
+          "d",
+          "o",
+          "f",
+          "169",
+          "x"
+        ]
+      },
+      {
+        "folio": "f66v",
+        "Q": "H",
+        "I": "H",
+        "prose_profile": {
+          "n": 113,
+          "no_chsh_pct": 50.44,
+          "ary_aly_oly_pct": 0.0,
+          "r_pct": 0.0,
+          "q_pct": 7.96,
+          "hapax_pct": 23.89
+        },
+        "n_label_tokens": 0,
+        "label_tokens_sample": []
+      }
+    ]
+  },
+  "7B_lexical_transforms": {
+    "unshared_in_f58rv": [
+      "rary",
+      "rals",
+      "dary",
+      "saly",
+      "salf",
+      "fary",
+      "qotesy",
+      "doly",
+      "qolsa",
+      "raral"
+    ],
+    "f58rv_transform_hits_n": 7,
+    "f58rv_transforms": {
+      "rary": [
+        "strip_prefix(r-) -> ary"
+      ],
+      "rals": [
+        "strip_prefix(r-) -> als"
+      ],
+      "dary": [
+        "strip_prefix(d-) -> ary",
+        "strip_suffix(-y) -> dar",
+        "r->l -> daly"
+      ],
+      "saly": [
+        "strip_prefix(s-) -> aly",
+        "init(s->d) -> daly",
+        "init(s->t) -> taly"
+      ],
+      "salf": [],
+      "fary": [
+        "strip_prefix(f-) -> ary"
+      ],
+      "qotesy": [],
+      "doly": [
+        "strip_prefix(d-) -> oly",
+        "l->r -> dory"
+      ],
+      "qolsa": [],
+      "raral": [
+        "strip_prefix(r-) -> aral"
+      ]
+    },
+    "other_I_S_pairs": [
+      {
+        "pair": "f103r+f103v",
+        "n_tokens": 985,
+        "transform_hits": 5
+      },
+      {
+        "pair": "f104r+f104v",
+        "n_tokens": 925,
+        "transform_hits": 5
+      },
+      {
+        "pair": "f105r+f105v",
+        "n_tokens": 778,
+        "transform_hits": 3
+      },
+      {
+        "pair": "f106r+f106v",
+        "n_tokens": 876,
+        "transform_hits": 6
+      },
+      {
+        "pair": "f107r+f107v",
+        "n_tokens": 949,
+        "transform_hits": 4
+      },
+      {
+        "pair": "f108r+f108v",
+        "n_tokens": 1075,
+        "transform_hits": 7
+      },
+      {
+        "pair": "f111r+f111v",
+        "n_tokens": 1191,
+        "transform_hits": 5
+      },
+      {
+        "pair": "f112r+f112v",
+        "n_tokens": 820,
+        "transform_hits": 8
+      },
+      {
+        "pair": "f113r+f113v",
+        "n_tokens": 1031,
+        "transform_hits": 4
+      },
+      {
+        "pair": "f114r+f114v",
+        "n_tokens": 836,
+        "transform_hits": 6
+      },
+      {
+        "pair": "f115r+f115v",
+        "n_tokens": 871,
+        "transform_hits": 6
+      }
+    ]
+  },
+  "7C_cross_hand_quire_pairs_top15": [
+    {
+      "Q": "T",
+      "fa": "f104v",
+      "Ha": "3",
+      "na": 477,
+      "fb": "f115r",
+      "Hb": "@",
+      "nb": 461,
+      "shared_types": 101,
+      "idf_sum": 187.15,
+      "idf_jaccard": 0.1012
+    },
+    {
+      "Q": "T",
+      "fa": "f114v",
+      "Ha": "3",
+      "na": 376,
+      "fb": "f115r",
+      "Hb": "@",
+      "nb": 461,
+      "shared_types": 83,
+      "idf_sum": 153.99,
+      "idf_jaccard": 0.0889
+    },
+    {
+      "Q": "T",
+      "fa": "f113v",
+      "Ha": "3",
+      "na": 502,
+      "fb": "f115r",
+      "Hb": "@",
+      "nb": 461,
+      "shared_types": 90,
+      "idf_sum": 162.48,
+      "idf_jaccard": 0.0853
+    },
+    {
+      "Q": "T",
+      "fa": "f115r",
+      "Ha": "@",
+      "na": 461,
+      "fb": "f115v",
+      "Hb": "3",
+      "nb": 410,
+      "shared_types": 87,
+      "idf_sum": 159.08,
+      "idf_jaccard": 0.083
+    },
+    {
+      "Q": "T",
+      "fa": "f106r",
+      "Ha": "3",
+      "na": 432,
+      "fb": "f115r",
+      "Hb": "@",
+      "nb": 461,
+      "shared_types": 83,
+      "idf_sum": 149.66,
+      "idf_jaccard": 0.0792
+    },
+    {
+      "Q": "T",
+      "fa": "f113r",
+      "Ha": "3",
+      "na": 529,
+      "fb": "f115r",
+      "Hb": "@",
+      "nb": 461,
+      "shared_types": 88,
+      "idf_sum": 160.83,
+      "idf_jaccard": 0.0758
+    },
+    {
+      "Q": "T",
+      "fa": "f104r",
+      "Ha": "3",
+      "na": 448,
+      "fb": "f115r",
+      "Hb": "@",
+      "nb": 461,
+      "shared_types": 82,
+      "idf_sum": 145.22,
+      "idf_jaccard": 0.0752
+    },
+    {
+      "Q": "T",
+      "fa": "f115r",
+      "Ha": "@",
+      "na": 461,
+      "fb": "f116r",
+      "Hb": "3",
+      "nb": 553,
+      "shared_types": 75,
+      "idf_sum": 126.43,
+      "idf_jaccard": 0.0724
+    },
+    {
+      "Q": "T",
+      "fa": "f111v",
+      "Ha": "3",
+      "na": 567,
+      "fb": "f115r",
+      "Hb": "@",
+      "nb": 461,
+      "shared_types": 79,
+      "idf_sum": 135.38,
+      "idf_jaccard": 0.0723
+    },
+    {
+      "Q": "T",
+      "fa": "f107r",
+      "Ha": "3",
+      "na": 487,
+      "fb": "f115r",
+      "Hb": "@",
+      "nb": 461,
+      "shared_types": 81,
+      "idf_sum": 138.53,
+      "idf_jaccard": 0.0715
+    },
+    {
+      "Q": "T",
+      "fa": "f114r",
+      "Ha": "3",
+      "na": 460,
+      "fb": "f115r",
+      "Hb": "@",
+      "nb": 461,
+      "shared_types": 79,
+      "idf_sum": 139.34,
+      "idf_jaccard": 0.0706
+    },
+    {
+      "Q": "T",
+      "fa": "f106v",
+      "Ha": "3",
+      "na": 444,
+      "fb": "f115r",
+      "Hb": "@",
+      "nb": 461,
+      "shared_types": 82,
+      "idf_sum": 133.41,
+      "idf_jaccard": 0.0701
+    },
+    {
+      "Q": "T",
+      "fa": "f107v",
+      "Ha": "3",
+      "na": 462,
+      "fb": "f115r",
+      "Hb": "@",
+      "nb": 461,
+      "shared_types": 75,
+      "idf_sum": 115.54,
+      "idf_jaccard": 0.0682
+    },
+    {
+      "Q": "T",
+      "fa": "f112r",
+      "Ha": "3",
+      "na": 401,
+      "fb": "f115r",
+      "Hb": "@",
+      "nb": 461,
+      "shared_types": 69,
+      "idf_sum": 115.3,
+      "idf_jaccard": 0.0682
+    },
+    {
+      "Q": "T",
+      "fa": "f108r",
+      "Ha": "3",
+      "na": 494,
+      "fb": "f115r",
+      "Hb": "@",
+      "nb": 461,
+      "shared_types": 70,
+      "idf_sum": 123.04,
+      "idf_jaccard": 0.068
+    }
+  ],
+  "7C_total_cross_hand_pairs": 285,
+  "7D_15w_slice_controls_by_hand": {
+    "Hand_1": {
+      "n_lists": 50,
+      "best_same_quire": 4,
+      "best_same_quire_diff_hand": 1,
+      "best_same_quire_diff_hand_ary7": 0,
+      "best_ge_idf_12.164": 12,
+      "best_all_4_criteria": 0
+    },
+    "Hand_2": {
+      "n_lists": 50,
+      "best_same_quire": 16,
+      "best_same_quire_diff_hand": 0,
+      "best_same_quire_diff_hand_ary7": 0,
+      "best_ge_idf_12.164": 40,
+      "best_all_4_criteria": 0
+    },
+    "Hand_3": {
+      "n_lists": 50,
+      "best_same_quire": 35,
+      "best_same_quire_diff_hand": 1,
+      "best_same_quire_diff_hand_ary7": 0,
+      "best_ge_idf_12.164": 45,
+      "best_all_4_criteria": 0
+    },
+    "Hand_4": {
+      "n_lists": 50,
+      "best_same_quire": 1,
+      "best_same_quire_diff_hand": 0,
+      "best_same_quire_diff_hand_ary7": 0,
+      "best_ge_idf_12.164": 17,
+      "best_all_4_criteria": 0
+    },
+    "Hand_5": {
+      "n_lists": 50,
+      "best_same_quire": 4,
+      "best_same_quire_diff_hand": 4,
+      "best_same_quire_diff_hand_ary7": 0,
+      "best_ge_idf_12.164": 26,
+      "best_all_4_criteria": 0
+    }
+  }
+}

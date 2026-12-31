@@ -59,7 +59,7 @@ Cross-tabulating Lisa Fagin Davis's hands (`$H=1..5`) against thematic sections 
 
 ---
 
-## 3. Experimental Discrimination Cycle (Experiments 1–5D)
+## 3. Experimental Discrimination Cycle (Experiments 1–9)
 To avoid confirmation bias, we tested three competing explanations for `f57v ↔ f66r`—**H1** (coupled operational system), **H2** (local workshop contagion/shared conventions), and **H3** (exceptional/stylized apparatus)—through four preregistered quantitative checks:
 
 1. **Experiment 1 — Independent reconstruction of the 68-slot ring ([`scripts/exp1_independent_ring2_audit.py`](scripts/exp1_independent_ring2_audit.py), [`results/exp1_ring2_audit.json`](results/exp1_ring2_audit.json)):**
@@ -83,6 +83,16 @@ To avoid confirmation bias, we tested three competing explanations for `f57v ↔
    - **Exp 5 ([`results/exp5_margin15_results.json`](results/exp5_margin15_results.json)):** `f66r.1–15` has **`0.0%` `ch/sh`** (`p = 0.0001` vs. Hand 5 prose `44.39%`) and **`40.0%` `-ary/-aly/-oly`** (`p = 0.0` in `10,000` draws).
    - **Exp 5C ([`results/exp5c_results.json`](results/exp5c_results.json)):** Across `36` real short label lists (`8–35` tokens), none reaches `40.0%` `-ary/-aly/-oly` + `100%` no-`ch/sh` (max `30.0%` on `f80r`). Positionally, `-ary/-aly/-oly` label tokens (`n = 89`) are **never label-medial (`0/89` vs. `12.0%` for other words)** and are `76.4%` solo 1-word or `19.1%` final. Yet `f66r.1–15` is **hybrid**, mixing label suffixes with prose-like `q-` (`26.67%` vs. `0.29–0.50%` in `Lz/Lf`) and `r-` (`20.00%`), plus the Levenshtein-1 isolate `qolsa`.
    - **Exp 5D ([`results/exp5d_results.json`](results/exp5d_results.json)):** Vertically, `r-` frames the column boundaries (`pos 1, 2, 15`) and **`6/15` (`40%`)** of the tokens are manuscript-wide *hapax legomena* (`rals`, `salf`, `fary`, `qotesy`, `qolsa`, `raral`). Lexically, `f66r.1–15` shares `0` words with adjacent herbal `f65r/v` and `f57v`, and only `1` (`saiin`) with its own verso `f66v`, but shares **`5` words** (`qokal`, `qor`, `saiin`, `ykaly`, `ykeol`) with `f58r/v` immediately preceding the lost bifolios `f59–f64`.
+7. **Experiment 6 & 6B (6A–6D) — Lexical Affinity to `f58r/v` vs. Global Controls ([`scripts/exp6_f58_vs_stars_control.py`](scripts/exp6_f58_vs_stars_control.py), [`scripts/exp6b_6A_to_6D_protocol.py`](scripts/exp6b_6A_to_6D_protocol.py), [`results/exp6_results.json`](results/exp6_results.json), [`results/exp6b_results.json`](results/exp6b_results.json)):**
+   - **Exp 6 & 6A:** Across all `218` folios (`n ≥ 50`), **`f58r` ranks #1** in both IDF-weighted overlap (**`12.164`**, 2nd `f80v = 9.443`) and length-normalized IDF (**`2.050`**, 2nd `f45r = 1.872`), and `f58r` (`8.99%`) + `f58v` (`7.47%`) are the only continuous-prose folios in the entire manuscript with Zodiac-like `-ary/-aly/-oly` density (`p = 0.0000` vs. `10,000` contiguous blocks of `$I=S` or Hand 3).
+   - **Exp 6B & 6C (negative/mixed):** Levenshtein-1 neighborhood of the `10` unshared `M15` words in `f58r` (`6/10`) does not beat comparable folios (`mean = 5.33/10`, `p = 0.4750`), and `f58r/v` lacks `r-` (`0.00%–0.26%` vs. `20.0%` in `f66r.1–15`).
+   - **Exp 6D:** In `36` real short label lists, `0/36` match both same-quire and `-ary/-aly/-oly ≥ 7%`; in `500` random 15-word label lists, only **`9/500` (`1.8%`)** match Quire `H` + `ary ≥ 7%` + `idf ≥ 12.164`.
+8. **Experiment 7 (7A–7D) — Hand 5 Habit vs. Local Exception ([`scripts/exp7_scribe_vs_source.py`](scripts/exp7_scribe_vs_source.py), [`results/exp7_results.json`](results/exp7_results.json)):**
+   - **7A:** Across all `7` Hand 5 folios (`837` prose tokens, `40` other labels, **`823` rolling 15-word windows**), **`0/823`** windows match `f66r.1–15` (`0%` `ch/sh` + `≥ 40%` `-ary/-aly/-oly`; max `-ary/-aly/-oly` = `20.0%`; Hand 5 other labels = `0.0%`). **Result:** `f66r.1–15` is not a general Hand 5 habit.
+   - **7B–7D:** Simple morphological prefix/suffix rules (`7/10` hits on `f58r/v`) are non-specific (`3–8/10` in other `$I=S` pairs), and **`0/250`** real 15-word prose slices (`50` per Hand 1–5) reproduce the cross-hand, same-quire, high-`ary` pattern.
+9. **Experiment 8 & 9 — Functional Hypotheses (H8a–H8c) & Cross-Correspondence Test ([`scripts/exp8_functional_hypotheses.py`](scripts/exp8_functional_hypotheses.py), [`scripts/exp9_cross_correspondence_test.py`](scripts/exp9_cross_correspondence_test.py), [`results/exp8_results.json`](results/exp8_results.json), [`results/exp9_results.json`](results/exp9_results.json)):**
+   - **Exp 8:** Weak sequential indexing (`Spearman rho = 0.50` on `f58r`, **H8a**); `95.0%` (`362/381`) of outside occurrences of the `9` repeated words are in **prose (`P`)**, not labels (`1.6%`, contradicting **H8b** as label nomenclature).
+   - **Exp 9 (falsifies `f57v ↔ f58r/v` lexical correspondence):** While `f66r.1–15` has `5/15` Lev-1 neighbors in `f57v`, **`342/500` (`68.4%`)** of random prose slices and **`350/500` (`70.0%`)** of random label lists also reach `≥ 5` Lev-1 neighbors in `f57v` (via common words `dar`, `sal`, `daiin`, `okal`), and the `3` `r-` words have `0` Lev-1 neighbors in `f57v`. Thus **H8c** as an active `f57v ↔ f58r/v` correspondence system is **rejected**, leaving `f66r.1–15` as a Hand 5 anomaly with a specific, rare-word lexical tie to `f58r` (`2/500` in prose) adjacent to the lost `f59–f64` bifolios.
 
 ---
 
@@ -106,6 +116,11 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp5_margin15_morphology_and_q8.py
    python3 scripts/exp5c_morphology_deep_dive.py
    python3 scripts/exp5d_f66r_column_structure_and_context.py
+   python3 scripts/exp6_f58_vs_stars_control.py
+   python3 scripts/exp6b_6A_to_6D_protocol.py
+   python3 scripts/exp7_scribe_vs_source.py
+   python3 scripts/exp8_functional_hypotheses.py
+   python3 scripts/exp9_cross_correspondence_test.py
    ```
 
 ## Author & Acknowledgments

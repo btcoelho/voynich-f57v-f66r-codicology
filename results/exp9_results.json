@@ -1,0 +1,288 @@
+{
+  "m15_cross_scores": {
+    "exact_57v": 0,
+    "exact_or_lev1_57v": 5,
+    "exact_58r": 5,
+    "idf_58r": 12.164,
+    "idf_58rv": 12.164
+  },
+  "per_word_map": [
+    {
+      "pos": 1,
+      "word": "rary",
+      "in_f57v": false,
+      "lev1_f57v": [],
+      "in_f58r": false,
+      "in_f58v": false,
+      "lev1_f58rv": [
+        "arary",
+        "ary"
+      ],
+      "in_f66r_body": false,
+      "link_57v": false,
+      "link_58rv": false
+    },
+    {
+      "pos": 2,
+      "word": "rals",
+      "in_f57v": false,
+      "lev1_f57v": [],
+      "in_f58r": false,
+      "in_f58v": false,
+      "lev1_f58rv": [
+        "als"
+      ],
+      "in_f66r_body": false,
+      "link_57v": false,
+      "link_58rv": false
+    },
+    {
+      "pos": 3,
+      "word": "qor",
+      "in_f57v": false,
+      "lev1_f57v": [],
+      "in_f58r": true,
+      "in_f58v": false,
+      "lev1_f58rv": [
+        "kor",
+        "or",
+        "qoar",
+        "qot",
+        "tor"
+      ],
+      "in_f66r_body": false,
+      "link_57v": false,
+      "link_58rv": true
+    },
+    {
+      "pos": 4,
+      "word": "dary",
+      "in_f57v": false,
+      "lev1_f57v": [
+        "dar",
+        "daro"
+      ],
+      "in_f58r": false,
+      "in_f58v": false,
+      "lev1_f58rv": [
+        "ary",
+        "daly",
+        "dar",
+        "dory"
+      ],
+      "in_f66r_body": true,
+      "link_57v": true,
+      "link_58rv": false
+    },
+    {
+      "pos": 5,
+      "word": "ykeol",
+      "in_f57v": false,
+      "lev1_f57v": [],
+      "in_f58r": true,
+      "in_f58v": false,
+      "lev1_f58rv": [],
+      "in_f66r_body": false,
+      "link_57v": false,
+      "link_58rv": true
+    },
+    {
+      "pos": 6,
+      "word": "saly",
+      "in_f57v": false,
+      "lev1_f57v": [
+        "sal"
+      ],
+      "in_f58r": false,
+      "in_f58v": false,
+      "lev1_f58rv": [
+        "aly",
+        "daly",
+        "shaly",
+        "taly"
+      ],
+      "in_f66r_body": false,
+      "link_57v": true,
+      "link_58rv": false
+    },
+    {
+      "pos": 7,
+      "word": "salf",
+      "in_f57v": false,
+      "lev1_f57v": [
+        "sal"
+      ],
+      "in_f58r": false,
+      "in_f58v": false,
+      "lev1_f58rv": [],
+      "in_f66r_body": false,
+      "link_57v": true,
+      "link_58rv": false
+    },
+    {
+      "pos": 8,
+      "word": "fary",
+      "in_f57v": false,
+      "lev1_f57v": [],
+      "in_f58r": false,
+      "in_f58v": false,
+      "lev1_f58rv": [
+        "ary"
+      ],
+      "in_f66r_body": false,
+      "link_57v": false,
+      "link_58rv": false
+    },
+    {
+      "pos": 9,
+      "word": "qotesy",
+      "in_f57v": false,
+      "lev1_f57v": [],
+      "in_f58r": false,
+      "in_f58v": false,
+      "lev1_f58rv": [
+        "qotey"
+      ],
+      "in_f66r_body": false,
+      "link_57v": false,
+      "link_58rv": false
+    },
+    {
+      "pos": 10,
+      "word": "ykaly",
+      "in_f57v": false,
+      "lev1_f57v": [],
+      "in_f58r": true,
+      "in_f58v": true,
+      "lev1_f58rv": [
+        "okaly",
+        "ykal"
+      ],
+      "in_f66r_body": false,
+      "link_57v": false,
+      "link_58rv": true
+    },
+    {
+      "pos": 11,
+      "word": "doly",
+      "in_f57v": false,
+      "lev1_f57v": [],
+      "in_f58r": false,
+      "in_f58v": false,
+      "lev1_f58rv": [
+        "daly",
+        "dory",
+        "oly"
+      ],
+      "in_f66r_body": false,
+      "link_57v": false,
+      "link_58rv": false
+    },
+    {
+      "pos": 12,
+      "word": "saiin",
+      "in_f57v": false,
+      "lev1_f57v": [
+        "aiin",
+        "daiin"
+      ],
+      "in_f58r": true,
+      "in_f58v": false,
+      "lev1_f58rv": [
+        "aiin",
+        "daiin",
+        "skaiin",
+        "taiin"
+      ],
+      "in_f66r_body": false,
+      "link_57v": true,
+      "link_58rv": true
+    },
+    {
+      "pos": 13,
+      "word": "qokal",
+      "in_f57v": false,
+      "lev1_f57v": [
+        "okal",
+        "qokar"
+      ],
+      "in_f58r": true,
+      "in_f58v": true,
+      "lev1_f58rv": [
+        "okal",
+        "qoal",
+        "qokals",
+        "qokaly",
+        "qokar",
+        "qokeal",
+        "qokol",
+        "qotal"
+      ],
+      "in_f66r_body": true,
+      "link_57v": true,
+      "link_58rv": true
+    },
+    {
+      "pos": 14,
+      "word": "qolsa",
+      "in_f57v": false,
+      "lev1_f57v": [],
+      "in_f58r": false,
+      "in_f58v": false,
+      "lev1_f58rv": [],
+      "in_f66r_body": false,
+      "link_57v": false,
+      "link_58rv": false
+    },
+    {
+      "pos": 15,
+      "word": "raral",
+      "in_f57v": false,
+      "lev1_f57v": [],
+      "in_f58r": false,
+      "in_f58v": false,
+      "lev1_f58rv": [
+        "aral"
+      ],
+      "in_f66r_body": false,
+      "link_57v": false,
+      "link_58rv": false
+    }
+  ],
+  "sequence_1_to_15": [
+    "NONE",
+    "NONE",
+    "58rv",
+    "57v",
+    "58rv",
+    "57v",
+    "57v",
+    "NONE",
+    "NONE",
+    "58rv",
+    "NONE",
+    "BOTH",
+    "BOTH",
+    "NONE",
+    "NONE"
+  ],
+  "prediction1_controls": {
+    "real_short_label_lists_n": 36,
+    "real_short_label_ge_both": 1,
+    "prose_slices_n": 500,
+    "prose_ge_57v": 342,
+    "prose_ge_58r_idf": 2,
+    "prose_ge_both": 1,
+    "rand_label_15w_n": 500,
+    "rand_ge_57v": 350,
+    "rand_ge_58r_idf": 10,
+    "rand_ge_both": 9
+  },
+  "prediction2_3_contingency_57v_vs_58rv": {
+    "both_57v_and_58rv": 2,
+    "only_57v": 3,
+    "only_58rv": 3,
+    "neither": 7,
+    "real_short_lists_with_r3_q4_ary6": 0
+  }
+}

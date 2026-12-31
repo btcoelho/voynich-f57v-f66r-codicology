@@ -1,0 +1,455 @@
+{
+  "H8a_index_repertoire": {
+    "paragraph_coverage": {
+      "f58r": {
+        "n_paragraphs": 3,
+        "paras_with_m15_hit": 2,
+        "hits_per_para": [
+          [
+            "qor",
+            "saiin",
+            "ykeol"
+          ],
+          [],
+          [
+            "qokal",
+            "saiin",
+            "ykaly"
+          ]
+        ]
+      },
+      "f58v": {
+        "n_paragraphs": 4,
+        "paras_with_m15_hit": 4,
+        "hits_per_para": [
+          [
+            "qokal",
+            "ykaly"
+          ],
+          [
+            "qokal",
+            "ykaly"
+          ],
+          [
+            "qokal"
+          ],
+          [
+            "qokal"
+          ]
+        ]
+      },
+      "f66r": {
+        "n_paragraphs": 5,
+        "paras_with_m15_hit": 3,
+        "hits_per_para": [
+          [
+            "qokal"
+          ],
+          [],
+          [],
+          [
+            "dary"
+          ],
+          [
+            "qokal"
+          ]
+        ]
+      }
+    },
+    "f58r_order_pairs": [
+      [
+        3,
+        "qor",
+        36
+      ],
+      [
+        5,
+        "ykeol",
+        119
+      ],
+      [
+        10,
+        "ykaly",
+        369
+      ],
+      [
+        12,
+        "saiin",
+        58
+      ],
+      [
+        13,
+        "qokal",
+        296
+      ]
+    ],
+    "f58r_spearman_rho": 0.5
+  },
+  "H8b_specialized_nomenclature": {
+    "outside_m15_total_occurrences": 381,
+    "outside_m15_in_prose_P": 362,
+    "outside_m15_in_labels_L": 6,
+    "section_rates_per_1000": {
+      "A": {
+        "total_tokens": 876,
+        "m15_hits": 6,
+        "rate_per_1000": 6.849
+      },
+      "B": {
+        "total_tokens": 6326,
+        "m15_hits": 141,
+        "rate_per_1000": 22.289
+      },
+      "C": {
+        "total_tokens": 1709,
+        "m15_hits": 17,
+        "rate_per_1000": 9.947
+      },
+      "H": {
+        "total_tokens": 10917,
+        "m15_hits": 63,
+        "rate_per_1000": 5.771
+      },
+      "P": {
+        "total_tokens": 2561,
+        "m15_hits": 18,
+        "rate_per_1000": 7.029
+      },
+      "S": {
+        "total_tokens": 11643,
+        "m15_hits": 109,
+        "rate_per_1000": 9.362
+      },
+      "T": {
+        "total_tokens": 2345,
+        "m15_hits": 21,
+        "rate_per_1000": 8.955
+      },
+      "Z": {
+        "total_tokens": 1314,
+        "m15_hits": 6,
+        "rate_per_1000": 4.566
+      }
+    },
+    "short_label_lists_hapax_top5": [
+      [
+        "f102v1",
+        "P",
+        10,
+        80.0
+      ],
+      [
+        "f88v",
+        "P",
+        14,
+        64.29
+      ],
+      [
+        "f68r2",
+        "A",
+        25,
+        60.0
+      ],
+      [
+        "f89r2",
+        "P",
+        22,
+        59.09
+      ],
+      [
+        "f71r",
+        "Z",
+        17,
+        58.82
+      ]
+    ],
+    "short_label_lists_hapax_mean": 38.05,
+    "m15_hapax_pct": 40.0,
+    "word_distributions": {
+      "rary": {
+        "total_outside_m15": 4,
+        "in_P": 2,
+        "in_L": 1,
+        "by_I": {
+          "Z": 2,
+          "S": 2
+        },
+        "by_H": {
+          "4": 2,
+          "3": 2
+        }
+      },
+      "rals": {
+        "total_outside_m15": 0,
+        "in_P": 0,
+        "in_L": 0,
+        "by_I": {},
+        "by_H": {}
+      },
+      "qor": {
+        "total_outside_m15": 21,
+        "in_P": 21,
+        "in_L": 0,
+        "by_I": {
+          "H": 7,
+          "S": 7,
+          "B": 7
+        },
+        "by_H": {
+          "1": 7,
+          "3": 7,
+          "2": 7
+        }
+      },
+      "dary": {
+        "total_outside_m15": 20,
+        "in_P": 15,
+        "in_L": 2,
+        "by_I": {
+          "H": 6,
+          "T": 1,
+          "A": 3,
+          "C": 1,
+          "B": 4,
+          "P": 1,
+          "S": 4
+        },
+        "by_H": {
+          "1": 4,
+          "2": 7,
+          "5": 1,
+          "4": 4,
+          "3": 4
+        }
+      },
+      "ykeol": {
+        "total_outside_m15": 12,
+        "in_P": 12,
+        "in_L": 0,
+        "by_I": {
+          "H": 3,
+          "S": 4,
+          "C": 2,
+          "P": 3
+        },
+        "by_H": {
+          "1": 6,
+          "3": 4,
+          "4": 2
+        }
+      },
+      "saly": {
+        "total_outside_m15": 3,
+        "in_P": 2,
+        "in_L": 0,
+        "by_I": {
+          "Z": 1,
+          "B": 1,
+          "S": 1
+        },
+        "by_H": {
+          "4": 1,
+          "2": 1,
+          "3": 1
+        }
+      },
+      "salf": {
+        "total_outside_m15": 0,
+        "in_P": 0,
+        "in_L": 0,
+        "by_I": {},
+        "by_H": {}
+      },
+      "fary": {
+        "total_outside_m15": 0,
+        "in_P": 0,
+        "in_L": 0,
+        "by_I": {},
+        "by_H": {}
+      },
+      "qotesy": {
+        "total_outside_m15": 0,
+        "in_P": 0,
+        "in_L": 0,
+        "by_I": {},
+        "by_H": {}
+      },
+      "ykaly": {
+        "total_outside_m15": 6,
+        "in_P": 4,
+        "in_L": 1,
+        "by_I": {
+          "S": 3,
+          "A": 1,
+          "C": 1,
+          "H": 1
+        },
+        "by_H": {
+          "3": 4,
+          "4": 2
+        }
+      },
+      "doly": {
+        "total_outside_m15": 5,
+        "in_P": 3,
+        "in_L": 1,
+        "by_I": {
+          "H": 1,
+          "C": 1,
+          "B": 1,
+          "P": 2
+        },
+        "by_H": {
+          "2": 2,
+          "4": 1,
+          "1": 2
+        }
+      },
+      "saiin": {
+        "total_outside_m15": 118,
+        "in_P": 114,
+        "in_L": 0,
+        "by_I": {
+          "H": 32,
+          "S": 37,
+          "A": 2,
+          "Z": 3,
+          "T": 7,
+          "B": 27,
+          "C": 1,
+          "P": 9
+        },
+        "by_H": {
+          "1": 29,
+          "2": 45,
+          "3": 36,
+          "5": 1,
+          "4": 5,
+          "@": 2
+        }
+      },
+      "qokal": {
+        "total_outside_m15": 192,
+        "in_P": 189,
+        "in_L": 1,
+        "by_I": {
+          "H": 13,
+          "S": 51,
+          "T": 13,
+          "C": 11,
+          "B": 101,
+          "P": 3
+        },
+        "by_H": {
+          "2": 120,
+          "5": 4,
+          "1": 6,
+          "3": 55,
+          "4": 7
+        }
+      },
+      "qolsa": {
+        "total_outside_m15": 0,
+        "in_P": 0,
+        "in_L": 0,
+        "by_I": {},
+        "by_H": {}
+      },
+      "raral": {
+        "total_outside_m15": 0,
+        "in_P": 0,
+        "in_L": 0,
+        "by_I": {},
+        "by_H": {}
+      }
+    }
+  },
+  "H8c_correspondence_register": {
+    "quire8_folio_profiles": {
+      "f57r": {
+        "H": "5",
+        "I": "H",
+        "n": 83,
+        "r_pct": 0.0,
+        "q_pct": 9.64,
+        "ary_aly_oly_pct": 0.0,
+        "no_chsh_pct": 48.19,
+        "shared_m15": []
+      },
+      "f57v": {
+        "H": "1",
+        "I": "C",
+        "n": 197,
+        "r_pct": 7.11,
+        "q_pct": 0.51,
+        "ary_aly_oly_pct": 0.51,
+        "no_chsh_pct": 94.42,
+        "shared_m15": []
+      },
+      "f58r": {
+        "H": "3",
+        "I": "S",
+        "n": 378,
+        "r_pct": 0.26,
+        "q_pct": 7.41,
+        "ary_aly_oly_pct": 8.99,
+        "no_chsh_pct": 59.52,
+        "shared_m15": [
+          "qokal",
+          "qor",
+          "saiin",
+          "ykaly",
+          "ykeol"
+        ]
+      },
+      "f58v": {
+        "H": "3",
+        "I": "S",
+        "n": 375,
+        "r_pct": 0.0,
+        "q_pct": 19.2,
+        "ary_aly_oly_pct": 7.47,
+        "no_chsh_pct": 77.07,
+        "shared_m15": [
+          "qokal",
+          "ykaly"
+        ]
+      },
+      "f65v": {
+        "H": "3",
+        "I": "H",
+        "n": 39,
+        "r_pct": 0.0,
+        "q_pct": 12.82,
+        "ary_aly_oly_pct": 0.0,
+        "no_chsh_pct": 46.15,
+        "shared_m15": []
+      },
+      "f66r": {
+        "H": "5",
+        "I": "T",
+        "n": 332,
+        "r_pct": 1.81,
+        "q_pct": 13.25,
+        "ary_aly_oly_pct": 3.61,
+        "no_chsh_pct": 56.63,
+        "shared_m15": [
+          "dary",
+          "qokal"
+        ]
+      },
+      "f66v": {
+        "H": "5",
+        "I": "H",
+        "n": 113,
+        "r_pct": 0.0,
+        "q_pct": 7.96,
+        "ary_aly_oly_pct": 0.0,
+        "no_chsh_pct": 50.44,
+        "shared_m15": [
+          "saiin"
+        ]
+      }
+    }
+  }
+}
