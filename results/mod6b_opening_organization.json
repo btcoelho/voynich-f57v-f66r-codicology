@@ -1,0 +1,751 @@
+{
+  "universe": {
+    "total_consecutive_openings": 100,
+    "same_Q_openings": 83,
+    "cross_Q_openings": 17,
+    "same_Q_prose_baseline": {
+      "n": 78,
+      "n_with_prose_both_sides": 78,
+      "mean_prose_jaccard": 0.1014,
+      "mean_prose_cosine": 0.3389,
+      "mean_pred_ord_abs_diff": 0.2915,
+      "pct_right_starts_para": 100.0
+    },
+    "cross_Q_prose_baseline": {
+      "n": 13,
+      "n_with_prose_both_sides": 13,
+      "mean_prose_jaccard": 0.052,
+      "mean_prose_cosine": 0.1732,
+      "mean_pred_ord_abs_diff": 0.3399,
+      "pct_right_starts_para": 100.0
+    }
+  },
+  "cooccurrence_tests": {
+    "L0_single_ge5": {
+      "both_sides": [
+        "f75v–f76r"
+      ],
+      "left_only": [
+        "f49v–f50r"
+      ],
+      "right_only": [
+        "f65v–f66r",
+        "f68v1–f69r"
+      ],
+      "p_perm_all_100_openings": 0.0623,
+      "quire_M_n_openings": 9,
+      "p_exact_within_quire_M": 0.1111
+    },
+    "any_nonp_single_ge5": {
+      "n_both_sides": 6,
+      "both_sides": [
+        [
+          "f68v1–f69r",
+          13,
+          21,
+          0.2328
+        ],
+        [
+          "f69v–f70r1",
+          23,
+          17,
+          0.7663
+        ],
+        [
+          "f70v1–f71r",
+          7,
+          8,
+          0.5345
+        ],
+        [
+          "f71v–f72r1",
+          12,
+          10,
+          0.8808
+        ],
+        [
+          "f72v1–f73r",
+          8,
+          10,
+          0.6228
+        ],
+        [
+          "f75v–f76r",
+          6,
+          9,
+          0.8165
+        ]
+      ],
+      "p_perm_all_100_openings": 0.0
+    }
+  },
+  "key_openings_vs_matched_controls": {
+    "f75v–f76r": {
+      "opening_data": {
+        "opening": "f75v–f76r",
+        "kind": "consecutive",
+        "left": "f75v",
+        "right": "f76r",
+        "Q_pair": "M/M",
+        "same_Q": true,
+        "H_pair": "2/2",
+        "same_H": true,
+        "I_pair": "B/T",
+        "same_I": false,
+        "L_pair": "B/B",
+        "same_L": true,
+        "left_prose_lines": 37,
+        "right_prose_lines": 47,
+        "left_wpl": 8.46,
+        "right_wpl": 11.94,
+        "right_starts_para": true,
+        "prose_jaccard": 0.2017,
+        "prose_cosine": 0.5697,
+        "pred_ord_pair": [
+          0.7835,
+          0.545
+        ],
+        "pred_ord_abs_diff": 0.2385,
+        "left_L0_single": 6,
+        "right_L0_single": 9,
+        "left_L0_total": 6,
+        "right_L0_total": 9,
+        "L0_single_cosine": 0.8165,
+        "L0_single_jaccard": 0.5714,
+        "left_nonp_single": 6,
+        "right_nonp_single": 9,
+        "nonp_single_cosine": 0.8165,
+        "nonp_single_jaccard": 0.5714,
+        "columnar_correspondence": {
+          "left_lines": [
+            2,
+            4,
+            6,
+            8,
+            9,
+            11
+          ],
+          "right_lines": [
+            4,
+            7,
+            10,
+            14,
+            18,
+            22,
+            27,
+            31,
+            37
+          ],
+          "left_y_range": [
+            0.029,
+            0.157
+          ],
+          "right_y_range": [
+            0.071,
+            0.661
+          ],
+          "y_range_overlap": 0.086
+        }
+      },
+      "matched_controls": {
+        "tier1_same_H_I": {
+          "n": 1,
+          "n_with_prose_both_sides": 1,
+          "mean_prose_jaccard": 0.1481,
+          "mean_prose_cosine": 0.4812,
+          "mean_pred_ord_abs_diff": 0.1827,
+          "pct_right_starts_para": 100.0
+        },
+        "tier2_same_H": {
+          "n": 11,
+          "n_with_prose_both_sides": 11,
+          "mean_prose_jaccard": 0.1721,
+          "mean_prose_cosine": 0.568,
+          "mean_pred_ord_abs_diff": 0.2457,
+          "pct_right_starts_para": 100.0
+        }
+      }
+    },
+    "f49v–f50r": {
+      "opening_data": {
+        "opening": "f49v–f50r",
+        "kind": "consecutive",
+        "left": "f49v",
+        "right": "f50r",
+        "Q_pair": "G/G",
+        "same_Q": true,
+        "H_pair": "1/2",
+        "same_H": false,
+        "I_pair": "H/H",
+        "same_I": true,
+        "L_pair": "A/B",
+        "same_L": false,
+        "left_prose_lines": 26,
+        "right_prose_lines": 10,
+        "left_wpl": 5.08,
+        "right_wpl": 9.1,
+        "right_starts_para": true,
+        "prose_jaccard": 0.0171,
+        "prose_cosine": 0.0548,
+        "pred_ord_pair": [
+          0.4511,
+          0.8688
+        ],
+        "pred_ord_abs_diff": 0.4177,
+        "left_L0_single": 20,
+        "right_L0_single": 0,
+        "left_L0_total": 26,
+        "right_L0_total": 0,
+        "L0_single_cosine": 0.0,
+        "L0_single_jaccard": 0.0,
+        "left_nonp_single": 20,
+        "right_nonp_single": 0,
+        "nonp_single_cosine": 0.0,
+        "nonp_single_jaccard": 0.0,
+        "columnar_correspondence": null
+      },
+      "matched_controls": {
+        "tier1_same_H_I": {
+          "n": 7,
+          "n_with_prose_both_sides": 7,
+          "mean_prose_jaccard": 0.0605,
+          "mean_prose_cosine": 0.2254,
+          "mean_pred_ord_abs_diff": 0.274,
+          "pct_right_starts_para": 100.0
+        },
+        "tier2_same_H": {
+          "n": 7,
+          "n_with_prose_both_sides": 7,
+          "mean_prose_jaccard": 0.0605,
+          "mean_prose_cosine": 0.2254,
+          "mean_pred_ord_abs_diff": 0.274,
+          "pct_right_starts_para": 100.0
+        }
+      }
+    },
+    "f65v–f66r": {
+      "opening_data": {
+        "opening": "f65v–f66r",
+        "kind": "consecutive",
+        "left": "f65v",
+        "right": "f66r",
+        "Q_pair": "H/H",
+        "same_Q": true,
+        "H_pair": "3/5",
+        "same_H": false,
+        "I_pair": "H/T",
+        "same_I": false,
+        "L_pair": "/B",
+        "same_L": false,
+        "left_prose_lines": 6,
+        "right_prose_lines": 32,
+        "left_wpl": 6.5,
+        "right_wpl": 9.16,
+        "right_starts_para": true,
+        "prose_jaccard": 0.0361,
+        "prose_cosine": 0.1304,
+        "pred_ord_pair": [
+          0.6718,
+          0.7657
+        ],
+        "pred_ord_abs_diff": 0.0939,
+        "left_L0_single": 0,
+        "right_L0_single": 30,
+        "left_L0_total": 0,
+        "right_L0_total": 49,
+        "L0_single_cosine": 0.0,
+        "L0_single_jaccard": 0.0,
+        "left_nonp_single": 0,
+        "right_nonp_single": 30,
+        "nonp_single_cosine": 0.0,
+        "nonp_single_jaccard": 0.0,
+        "columnar_correspondence": null
+      },
+      "matched_controls": {
+        "tier1_same_H_I": {
+          "n": 0
+        },
+        "tier2_same_H": {
+          "n": 0
+        }
+      }
+    },
+    "f68v1–f69r": {
+      "opening_data": {
+        "opening": "f68v1–f69r",
+        "kind": "consecutive",
+        "left": "f68v1",
+        "right": "f69r",
+        "Q_pair": "I/J",
+        "same_Q": false,
+        "H_pair": "4/4",
+        "same_H": true,
+        "I_pair": "A/C",
+        "same_I": false,
+        "L_pair": "/",
+        "same_L": true,
+        "left_prose_lines": 0,
+        "right_prose_lines": 4,
+        "left_wpl": 0.0,
+        "right_wpl": 9.0,
+        "right_starts_para": true,
+        "prose_jaccard": 0.0,
+        "prose_cosine": 0.0,
+        "pred_ord_pair": [
+          1.1583,
+          1.0816
+        ],
+        "pred_ord_abs_diff": 0.0767,
+        "left_L0_single": 0,
+        "right_L0_single": 6,
+        "left_L0_total": 0,
+        "right_L0_total": 7,
+        "L0_single_cosine": 0.0,
+        "L0_single_jaccard": 0.0,
+        "left_nonp_single": 13,
+        "right_nonp_single": 21,
+        "nonp_single_cosine": 0.2328,
+        "nonp_single_jaccard": 0.2857,
+        "columnar_correspondence": null
+      },
+      "matched_controls": {
+        "tier1_same_H_I": {
+          "n": 0
+        },
+        "tier2_same_H": {
+          "n": 0
+        }
+      }
+    },
+    "f57v–f66r": {
+      "opening_data": {
+        "opening": "f57v–f66r",
+        "kind": "physical_diptych_Q8_B1",
+        "left": "f57v",
+        "right": "f66r",
+        "Q_pair": "H/H",
+        "same_Q": true,
+        "H_pair": "1/5",
+        "same_H": false,
+        "I_pair": "C/T",
+        "same_I": false,
+        "L_pair": "/B",
+        "same_L": false,
+        "left_prose_lines": 0,
+        "right_prose_lines": 32,
+        "left_wpl": 0.0,
+        "right_wpl": 9.16,
+        "right_starts_para": true,
+        "prose_jaccard": 0.0,
+        "prose_cosine": 0.0,
+        "pred_ord_pair": [
+          2.1194,
+          0.7657
+        ],
+        "pred_ord_abs_diff": 1.3537,
+        "left_L0_single": 0,
+        "right_L0_single": 30,
+        "left_L0_total": 5,
+        "right_L0_total": 49,
+        "L0_single_cosine": 0.0,
+        "L0_single_jaccard": 0.0,
+        "left_nonp_single": 114,
+        "right_nonp_single": 30,
+        "nonp_single_cosine": 0.7468,
+        "nonp_single_jaccard": 0.5217,
+        "columnar_correspondence": null
+      },
+      "matched_controls": {
+        "tier1_same_H_I": {
+          "n": 0
+        },
+        "tier2_same_H": {
+          "n": 2,
+          "n_with_prose_both_sides": 2,
+          "mean_prose_jaccard": 0.0509,
+          "mean_prose_cosine": 0.1189,
+          "mean_pred_ord_abs_diff": 0.5986,
+          "pct_right_starts_para": 100.0
+        }
+      }
+    }
+  },
+  "other_marginal_or_isolated_openings_n": 10,
+  "other_marginal_or_isolated_openings": [
+    {
+      "opening": "f1v–f2r",
+      "kind": "consecutive",
+      "left": "f1v",
+      "right": "f2r",
+      "Q_pair": "A/A",
+      "same_Q": true,
+      "H_pair": "1/1",
+      "same_H": true,
+      "I_pair": "H/H",
+      "same_I": true,
+      "L_pair": "A/A",
+      "same_L": true,
+      "left_prose_lines": 10,
+      "right_prose_lines": 13,
+      "left_wpl": 8.2,
+      "right_wpl": 6.08,
+      "right_starts_para": true,
+      "prose_jaccard": 0.0781,
+      "prose_cosine": 0.1817,
+      "pred_ord_pair": [
+        0.5394,
+        0.6048
+      ],
+      "pred_ord_abs_diff": 0.0654,
+      "left_L0_single": 0,
+      "right_L0_single": 0,
+      "left_L0_total": 0,
+      "right_L0_total": 1,
+      "L0_single_cosine": 0.0,
+      "L0_single_jaccard": 0.0,
+      "left_nonp_single": 0,
+      "right_nonp_single": 2,
+      "nonp_single_cosine": 0.0,
+      "nonp_single_jaccard": 0.0,
+      "columnar_correspondence": null
+    },
+    {
+      "opening": "f11v–f13r",
+      "kind": "consecutive",
+      "left": "f11v",
+      "right": "f13r",
+      "Q_pair": "B/B",
+      "same_Q": true,
+      "H_pair": "1/1",
+      "same_H": true,
+      "I_pair": "H/H",
+      "same_I": true,
+      "L_pair": "A/A",
+      "same_L": true,
+      "left_prose_lines": 6,
+      "right_prose_lines": 10,
+      "left_wpl": 7.33,
+      "right_wpl": 7.4,
+      "right_starts_para": true,
+      "prose_jaccard": 0.1348,
+      "prose_cosine": 0.3476,
+      "pred_ord_pair": [
+        0.4846,
+        0.7066
+      ],
+      "pred_ord_abs_diff": 0.222,
+      "left_L0_single": 1,
+      "right_L0_single": 0,
+      "left_L0_total": 1,
+      "right_L0_total": 0,
+      "L0_single_cosine": 0.0,
+      "L0_single_jaccard": 0.0,
+      "left_nonp_single": 1,
+      "right_nonp_single": 0,
+      "nonp_single_cosine": 0.0,
+      "nonp_single_jaccard": 0.0,
+      "columnar_correspondence": null
+    },
+    {
+      "opening": "f57v–f58r",
+      "kind": "consecutive",
+      "left": "f57v",
+      "right": "f58r",
+      "Q_pair": "H/H",
+      "same_Q": true,
+      "H_pair": "1/3",
+      "same_H": false,
+      "I_pair": "C/S",
+      "same_I": false,
+      "L_pair": "/A",
+      "same_L": false,
+      "left_prose_lines": 0,
+      "right_prose_lines": 41,
+      "left_wpl": 0.0,
+      "right_wpl": 9.22,
+      "right_starts_para": true,
+      "prose_jaccard": 0.0,
+      "prose_cosine": 0.0,
+      "pred_ord_pair": [
+        2.1194,
+        0.9501
+      ],
+      "pred_ord_abs_diff": 1.1693,
+      "left_L0_single": 0,
+      "right_L0_single": 0,
+      "left_L0_total": 5,
+      "right_L0_total": 0,
+      "L0_single_cosine": 0.0,
+      "L0_single_jaccard": 0.0,
+      "left_nonp_single": 114,
+      "right_nonp_single": 0,
+      "nonp_single_cosine": 0.0,
+      "nonp_single_jaccard": 0.0,
+      "columnar_correspondence": null
+    },
+    {
+      "opening": "f66v–f67r1",
+      "kind": "consecutive",
+      "left": "f66v",
+      "right": "f67r1",
+      "Q_pair": "H/I",
+      "same_Q": false,
+      "H_pair": "5/4",
+      "same_H": false,
+      "I_pair": "H/A",
+      "same_I": false,
+      "L_pair": "B/",
+      "same_L": false,
+      "left_prose_lines": 13,
+      "right_prose_lines": 4,
+      "left_wpl": 8.69,
+      "right_wpl": 10.25,
+      "right_starts_para": true,
+      "prose_jaccard": 0.0328,
+      "prose_cosine": 0.0758,
+      "pred_ord_pair": [
+        0.7492,
+        1.243
+      ],
+      "pred_ord_abs_diff": 0.4938,
+      "left_L0_single": 0,
+      "right_L0_single": 0,
+      "left_L0_total": 0,
+      "right_L0_total": 0,
+      "L0_single_cosine": 0.0,
+      "L0_single_jaccard": 0.0,
+      "left_nonp_single": 0,
+      "right_nonp_single": 16,
+      "nonp_single_cosine": 0.0,
+      "nonp_single_jaccard": 0.0,
+      "columnar_correspondence": null
+    },
+    {
+      "opening": "f67v1–f68r1",
+      "kind": "consecutive",
+      "left": "f67v1",
+      "right": "f68r1",
+      "Q_pair": "I/I",
+      "same_Q": true,
+      "H_pair": "4/4",
+      "same_H": true,
+      "I_pair": "A/A",
+      "same_I": true,
+      "L_pair": "/",
+      "same_L": true,
+      "left_prose_lines": 0,
+      "right_prose_lines": 7,
+      "left_wpl": 0.0,
+      "right_wpl": 4.29,
+      "right_starts_para": true,
+      "prose_jaccard": 0.0,
+      "prose_cosine": 0.0,
+      "pred_ord_pair": [
+        1.5352,
+        1.6593
+      ],
+      "pred_ord_abs_diff": 0.1241,
+      "left_L0_single": 0,
+      "right_L0_single": 0,
+      "left_L0_total": 1,
+      "right_L0_total": 0,
+      "L0_single_cosine": 0.0,
+      "L0_single_jaccard": 0.0,
+      "left_nonp_single": 4,
+      "right_nonp_single": 0,
+      "nonp_single_cosine": 0.0,
+      "nonp_single_jaccard": 0.0,
+      "columnar_correspondence": null
+    },
+    {
+      "opening": "f69v–f70r1",
+      "kind": "consecutive",
+      "left": "f69v",
+      "right": "f70r1",
+      "Q_pair": "J/J",
+      "same_Q": true,
+      "H_pair": "4/4",
+      "same_H": true,
+      "I_pair": "C/C",
+      "same_I": true,
+      "L_pair": "/",
+      "same_L": true,
+      "left_prose_lines": 0,
+      "right_prose_lines": 0,
+      "left_wpl": 0.0,
+      "right_wpl": 0.0,
+      "right_starts_para": null,
+      "prose_jaccard": 0.0,
+      "prose_cosine": 0.0,
+      "pred_ord_pair": [
+        1.3112,
+        1.4104
+      ],
+      "pred_ord_abs_diff": 0.0992,
+      "left_L0_single": 0,
+      "right_L0_single": 0,
+      "left_L0_total": 0,
+      "right_L0_total": 0,
+      "L0_single_cosine": 0.0,
+      "L0_single_jaccard": 0.0,
+      "left_nonp_single": 23,
+      "right_nonp_single": 17,
+      "nonp_single_cosine": 0.7663,
+      "nonp_single_jaccard": 0.3846,
+      "columnar_correspondence": null
+    },
+    {
+      "opening": "f70v1–f71r",
+      "kind": "consecutive",
+      "left": "f70v1",
+      "right": "f71r",
+      "Q_pair": "J/K",
+      "same_Q": false,
+      "H_pair": "4/4",
+      "same_H": true,
+      "I_pair": "Z/Z",
+      "same_I": true,
+      "L_pair": "/",
+      "same_L": true,
+      "left_prose_lines": 0,
+      "right_prose_lines": 0,
+      "left_wpl": 0.0,
+      "right_wpl": 0.0,
+      "right_starts_para": null,
+      "prose_jaccard": 0.0,
+      "prose_cosine": 0.0,
+      "pred_ord_pair": [
+        1.4629,
+        1.7628
+      ],
+      "pred_ord_abs_diff": 0.2999,
+      "left_L0_single": 0,
+      "right_L0_single": 0,
+      "left_L0_total": 0,
+      "right_L0_total": 0,
+      "L0_single_cosine": 0.0,
+      "L0_single_jaccard": 0.0,
+      "left_nonp_single": 7,
+      "right_nonp_single": 8,
+      "nonp_single_cosine": 0.5345,
+      "nonp_single_jaccard": 0.3333,
+      "columnar_correspondence": null
+    },
+    {
+      "opening": "f71v–f72r1",
+      "kind": "consecutive",
+      "left": "f71v",
+      "right": "f72r1",
+      "Q_pair": "K/K",
+      "same_Q": true,
+      "H_pair": "4/4",
+      "same_H": true,
+      "I_pair": "Z/Z",
+      "same_I": true,
+      "L_pair": "/",
+      "same_L": true,
+      "left_prose_lines": 0,
+      "right_prose_lines": 0,
+      "left_wpl": 0.0,
+      "right_wpl": 0.0,
+      "right_starts_para": null,
+      "prose_jaccard": 0.0,
+      "prose_cosine": 0.0,
+      "pred_ord_pair": [
+        1.3195,
+        1.1714
+      ],
+      "pred_ord_abs_diff": 0.1481,
+      "left_L0_single": 0,
+      "right_L0_single": 0,
+      "left_L0_total": 0,
+      "right_L0_total": 0,
+      "L0_single_cosine": 0.0,
+      "L0_single_jaccard": 0.0,
+      "left_nonp_single": 12,
+      "right_nonp_single": 10,
+      "nonp_single_cosine": 0.8808,
+      "nonp_single_jaccard": 0.2857,
+      "columnar_correspondence": null
+    },
+    {
+      "opening": "f72v1–f73r",
+      "kind": "consecutive",
+      "left": "f72v1",
+      "right": "f73r",
+      "Q_pair": "K/L",
+      "same_Q": false,
+      "H_pair": "4/4",
+      "same_H": true,
+      "I_pair": "Z/Z",
+      "same_I": true,
+      "L_pair": "/",
+      "same_L": true,
+      "left_prose_lines": 0,
+      "right_prose_lines": 0,
+      "left_wpl": 0.0,
+      "right_wpl": 0.0,
+      "right_starts_para": null,
+      "prose_jaccard": 0.0,
+      "prose_cosine": 0.0,
+      "pred_ord_pair": [
+        1.7426,
+        1.2093
+      ],
+      "pred_ord_abs_diff": 0.5333,
+      "left_L0_single": 0,
+      "right_L0_single": 0,
+      "left_L0_total": 0,
+      "right_L0_total": 0,
+      "L0_single_cosine": 0.0,
+      "L0_single_jaccard": 0.0,
+      "left_nonp_single": 8,
+      "right_nonp_single": 10,
+      "nonp_single_cosine": 0.6228,
+      "nonp_single_jaccard": 0.375,
+      "columnar_correspondence": null
+    },
+    {
+      "opening": "f73v–f75r",
+      "kind": "consecutive",
+      "left": "f73v",
+      "right": "f75r",
+      "Q_pair": "L/M",
+      "same_Q": false,
+      "H_pair": "4/2",
+      "same_H": false,
+      "I_pair": "Z/B",
+      "same_I": false,
+      "L_pair": "/B",
+      "same_L": false,
+      "left_prose_lines": 0,
+      "right_prose_lines": 53,
+      "left_wpl": 0.0,
+      "right_wpl": 7.26,
+      "right_starts_para": true,
+      "prose_jaccard": 0.0,
+      "prose_cosine": 0.0,
+      "pred_ord_pair": [
+        1.5415,
+        0.6403
+      ],
+      "pred_ord_abs_diff": 0.9012,
+      "left_L0_single": 0,
+      "right_L0_single": 0,
+      "left_L0_total": 0,
+      "right_L0_total": 0,
+      "L0_single_cosine": 0.0,
+      "L0_single_jaccard": 0.0,
+      "left_nonp_single": 8,
+      "right_nonp_single": 0,
+      "nonp_single_cosine": 0.0,
+      "nonp_single_jaccard": 0.0,
+      "columnar_correspondence": null
+    }
+  ],
+  "nonp_ge5_all_pairs_cosine_baseline": {
+    "n_folios_nonp_ge5": 28,
+    "n_pairs": 378,
+    "mean_cosine": 0.4174
+  }
+}

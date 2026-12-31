@@ -155,6 +155,9 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
 15. **Module 6 — Marginal Conventions & Pre-Registered Out-of-Sample Validation ([`scripts/exp_mod6_marginal_conventions.py`](scripts/exp_mod6_marginal_conventions.py), [`scripts/exp_mod6b_all_marginal_loci_and_X.py`](scripts/exp_mod6b_all_marginal_loci_and_X.py), [`results/mod6_marginal_conventions.json`](results/mod6_marginal_conventions.json), [`results/mod6b_all_marginal_loci_and_X.json`](results/mod6b_all_marginal_loci_and_X.json)):**
    - **Matched controls (same Quire + Hand + prose):** `Tier 1` controls for `f49v` (`n=9`), `f76r` (`n=19`), and `f66r` (`n=2`) have `0.0%` `$X` marks and `0.0` `L0_single` glyphs (except `f75v` facing `f76r`).
    - **Pre-registered out-of-sample scan (`221` remaining folios; criteria `n_prose_lines >= 15` AND `n_L0_single >= 5`):** Only **`1`** folio passes—**`f75v`** (`Q=M, H=2, I=B`, `6` `L0_single` glyphs `['s','l','l','o','r','s']`, `cosine = 0.4912`), which directly faces `f76r` across the `f75v–f76r` opening. **Zero** near-miss folios (`1–4` `L0_single` glyphs) exist across all prose-rich pages, and a codex-wide scan of all `L*` loci and `$X` marks confirms that `f49v`, `f66r`, and `f76r` form a discrete cross-hand, cross-quire presentation convention.
+16. **Module 6B — Isolated-Sign Organization Across All `100` Codex Openings ([`scripts/exp_mod6b_opening_organization.py`](scripts/exp_mod6b_opening_organization.py), [`results/mod6b_opening_organization.json`](results/mod6b_opening_organization.json)):**
+   - **Co-occurrence across facing pages:** Across all `100` consecutive `(verso–recto)` openings (`83` same-quire, `17` cross-quire), `L0_single >= 5` appears on both sides only on `f75v–f76r` (`p = 0.0623` codex-wide; `p = 1/9 = 0.1111` within `Q=M`), whereas any non-prose isolated signs (`nonp_single >= 5`) co-occur on `6` openings (`p = 0.0000`: `5` Astronomical/Zodiac openings + `f75v–f76r`).
+   - **Two contrasting opening regimes:** On **`f75v–f76r`**, `L0_single` repertoires are strongly aligned (`cosine = 0.8165`, `Jaccard = 0.5714` vs. global `nonp_single >= 5` baseline `0.4174`) and prose is continuous (`cosine = 0.5697` vs. `H=2` controls `0.4812–0.5680`), yet the columns are **not** vertically aligned (`f75v` `y = 0.029–0.157` vs. `f76r` `y = 0.071–0.661`, overlap `0.086`). Conversely, **`f49v–f50r`** (`G/G, H1/H2`) marks a sharp **codicological discontinuity** (`prose cosine = 0.0548` vs. `H1/H2` controls `0.2254`, `pred_ord` jump `0.4511 → 0.8688`), similar to **`f65v–f66r`** (`H3/H5`, `prose cosine = 0.1304`). The Quire 8 outer diptych **`f57v–f66r`** shares a high isolated-sign repertoire cosine (`0.7468`) without positional alignment.
 
 ---
 
@@ -202,6 +205,7 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_mod5b_targeted_checks.py
    python3 scripts/exp_mod6_marginal_conventions.py
    python3 scripts/exp_mod6b_all_marginal_loci_and_X.py
+   python3 scripts/exp_mod6b_opening_organization.py
    ```
 
 ## Author & Acknowledgments
