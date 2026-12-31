@@ -1,0 +1,180 @@
+{
+  "Test1_VisualEquivalence_CrossSection_CrossHand": {
+    "discrete_zl_section_vectors": {
+      "Z": [
+        0.379,
+        0.172,
+        0.345,
+        0.034,
+        0.069
+      ],
+      "B": [
+        0.127,
+        0.27,
+        0.063,
+        0.111,
+        0.429
+      ],
+      "A": [
+        0.246,
+        0.185,
+        0.231,
+        0.031,
+        0.308
+      ]
+    },
+    "discrete_zl_pairwise_section_cosine_mean": 0.7412,
+    "cosine_discrete_zl_vs_L0": 0.7295,
+    "cosine_discrete_zl_vs_Lf": 0.9446,
+    "img_discrete_by_hand": {
+      "H1": {
+        "n": 7,
+        "init_o_pct": 71.4,
+        "ot_ok_pct": 71.4
+      },
+      "H2": {
+        "n": 5,
+        "init_o_pct": 100.0,
+        "ot_ok_pct": 80.0
+      },
+      "H4": {
+        "n": 8,
+        "init_o_pct": 100.0,
+        "ot_ok_pct": 62.5
+      }
+    },
+    "img_large_body_by_hand": {
+      "H1": {
+        "n": 95,
+        "init_o_pct": 56.8,
+        "ot_ok_pct": 31.6
+      },
+      "H2": {
+        "n": 95,
+        "init_o_pct": 61.1,
+        "ot_ok_pct": 42.1
+      },
+      "H4": {
+        "n": 18,
+        "init_o_pct": 77.8,
+        "ot_ok_pct": 72.2
+      }
+    }
+  },
+  "Test2_CrossFolio_OOS_Generalization": {
+    "Img_Discrete_vs_LargeBody_LFO": {
+      "n_pos": 21,
+      "n_neg": 208,
+      "oof_AUC": 0.6655,
+      "folio_boot_ci95": [
+        0.5701,
+        0.7668
+      ]
+    },
+    "Img_Discrete_vs_LargeBody_LOQO": {
+      "n_pos": 21,
+      "n_neg": 208,
+      "oof_AUC": 0.6177,
+      "folio_boot_ci95": [
+        0.5005,
+        0.7291
+      ]
+    },
+    "ZL_Discrete_vs_L0_LFO": {
+      "n_pos": 157,
+      "n_neg": 116,
+      "oof_AUC": 0.5455,
+      "folio_boot_ci95": [
+        0.4443,
+        0.6919
+      ]
+    },
+    "ZL_Discrete_vs_L0_LOQO": {
+      "n_pos": 157,
+      "n_neg": 116,
+      "oof_AUC": 0.7915,
+      "folio_boot_ci95": [
+        0.6179,
+        0.9083
+      ]
+    },
+    "ZL_Discrete_vs_Lf_LFO": {
+      "n_pos": 157,
+      "n_neg": 194,
+      "oof_AUC": 0.4658,
+      "folio_boot_ci95": [
+        0.3531,
+        0.5866
+      ]
+    },
+    "ZL_Discrete_vs_Lf_LOQO": {
+      "n_pos": 157,
+      "n_neg": 194,
+      "oof_AUC": 0.0155,
+      "folio_boot_ci95": [
+        0.0036,
+        0.0476
+      ]
+    }
+  },
+  "Test3_Discrete_vs_NonIndividualized": {
+    "Img_Discrete_vs_LargeBody_raw_o": {
+      "n_a": 21,
+      "n_b": 208,
+      "a_pct": 90.48,
+      "b_pct": 60.58,
+      "diff_pp": 29.9,
+      "perm_p": 0.005
+    },
+    "Img_Discrete_vs_LargeBody_raw_otok": {
+      "n_a": 21,
+      "n_b": 208,
+      "a_pct": 71.43,
+      "b_pct": 39.9,
+      "diff_pp": 31.52,
+      "perm_p": 0.005
+    },
+    "Img_Discrete_vs_LargeBody_lenmatched_otok": {
+      "n_a": 20,
+      "n_b": 60,
+      "a_pct": 75.0,
+      "b_pct": 28.33,
+      "diff_pp": 46.67,
+      "perm_p": 0.001
+    },
+    "ZL_Discrete_vs_Lf_lenmatched_o": {
+      "n_a": 157,
+      "n_b": 456,
+      "a_pct": 68.79,
+      "b_pct": 63.82,
+      "diff_pp": 4.97,
+      "perm_p": 0.2977
+    },
+    "ZL_Discrete_vs_Lf_lenmatched_otok": {
+      "n_a": 157,
+      "n_b": 456,
+      "a_pct": 43.95,
+      "b_pct": 32.46,
+      "diff_pp": 11.49,
+      "perm_p": 0.011
+    },
+    "ZL_Discrete_vs_L0_lenmatched_o": {
+      "n_a": 157,
+      "n_b": 406,
+      "a_pct": 68.79,
+      "b_pct": 27.83,
+      "diff_pp": 40.96,
+      "perm_p": 0.001
+    }
+  },
+  "Test4_Multivariable_Controlled_Invariance": {
+    "img_n": 229,
+    "img_discrete_coef_for_otok": 0.9383,
+    "img_discrete_strata_perm_p_otok": 0.0133,
+    "img_discrete_coef_for_o": 1.0192,
+    "img_discrete_strata_perm_p_o": 0.0066,
+    "zl_n_disc_vs_Lf": 351,
+    "zl_discrete_coef_for_otok": 0.1618,
+    "zl_discrete_coef_for_o": 0.2219
+  }
+}
