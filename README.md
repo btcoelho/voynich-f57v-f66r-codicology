@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25798964.svg)](https://doi.org/10.5281/zenodo.25798964)
 
-*Versão em Português disponível em [REPORT_PT.md](REPORT_PT.md).*
+*Versão em Português disponível em [REPORT_PT.md](REPORT_PT.md) · Comparative Synthesis with `alxbouchard/voynich-research` (Two-Level Hypothesis): [docs/SYNTHESIS_BOUCHARD_2026.md](docs/SYNTHESIS_BOUCHARD_2026.md).*
 
 ## Executive Summary
 This repository provides a reproducible **structural, statistical, palaeographic, and codicological** analysis of the **`f57v ↔ f66r`** axis and the five-scribe workshop structure in the Voynich Manuscript (Beinecke MS 408), without assuming any phonetic mapping or unvalidated translation.
