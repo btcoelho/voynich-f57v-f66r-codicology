@@ -1,0 +1,270 @@
+{
+  "part1_matched_controls_discovery": {
+    "f49v": {
+      "case": {
+        "folio": "f49v",
+        "Q": "G",
+        "B": "1",
+        "H": "1",
+        "I": "H",
+        "X": "S",
+        "has_X": true,
+        "n_prose_lines": 26,
+        "n_prose_tokens": 132,
+        "n_paragraphs": 3,
+        "mean_words_per_prose_line": 5.08,
+        "n_L0_total": 26,
+        "n_L0_single": 20,
+        "ratio_L0_single_to_prose": 0.769,
+        "n_L_other": 0,
+        "rare_signs_n": 7,
+        "pred_ord_score": 0.4511
+      },
+      "tier1_same_Q_H_prose": {
+        "n": 9,
+        "mean_prose_lines": 15.44,
+        "mean_words_per_prose_line": 5.88,
+        "mean_paragraphs": 1.67,
+        "mean_L0_single": 0.0,
+        "pct_has_X": 0.0,
+        "pct_has_rare_signs": 22.2,
+        "mean_rare_signs": 0.33,
+        "mean_pred_ord": 0.5442
+      },
+      "tier2_same_H_I_prose": {
+        "n": 71,
+        "mean_prose_lines": 14.37,
+        "mean_words_per_prose_line": 6.14,
+        "mean_paragraphs": 2.01,
+        "mean_L0_single": 0.0,
+        "pct_has_X": 8.5,
+        "pct_has_rare_signs": 42.3,
+        "mean_rare_signs": 0.68,
+        "mean_pred_ord": 0.603
+      },
+      "tier3_same_H_prose": {
+        "n": 87,
+        "mean_prose_lines": 14.52,
+        "mean_words_per_prose_line": 6.99,
+        "mean_paragraphs": 2.18,
+        "mean_L0_single": 0.0,
+        "pct_has_X": 8.0,
+        "pct_has_rare_signs": 43.7,
+        "mean_rare_signs": 0.72,
+        "mean_pred_ord": 0.662
+      },
+      "delta_vs_ref": {
+        "ref_used": "tier2_same_H_I",
+        "ref_n": 71,
+        "delta_prose_lines": 11.63,
+        "delta_words_per_line": -1.06,
+        "delta_pred_ord": -0.1519
+      }
+    },
+    "f76r": {
+      "case": {
+        "folio": "f76r",
+        "Q": "M",
+        "B": "2",
+        "H": "2",
+        "I": "T",
+        "X": "S",
+        "has_X": true,
+        "n_prose_lines": 47,
+        "n_prose_tokens": 561,
+        "n_paragraphs": 4,
+        "mean_words_per_prose_line": 11.94,
+        "n_L0_total": 9,
+        "n_L0_single": 9,
+        "ratio_L0_single_to_prose": 0.191,
+        "n_L_other": 0,
+        "rare_signs_n": 1,
+        "pred_ord_score": 0.545
+      },
+      "tier1_same_Q_H_prose": {
+        "n": 19,
+        "mean_prose_lines": 39.21,
+        "mean_words_per_prose_line": 8.41,
+        "mean_paragraphs": 4.53,
+        "mean_L0_single": 0.32,
+        "pct_has_X": 0.0,
+        "pct_has_rare_signs": 36.8,
+        "mean_rare_signs": 0.63,
+        "mean_pred_ord": 0.7544
+      },
+      "tier2_same_H_I_prose": {
+        "n": 3,
+        "mean_prose_lines": 39.67,
+        "mean_words_per_prose_line": 10.27,
+        "mean_paragraphs": 6.0,
+        "mean_L0_single": 0.0,
+        "pct_has_X": 0.0,
+        "pct_has_rare_signs": 66.7,
+        "mean_rare_signs": 1.67,
+        "mean_pred_ord": 0.8547
+      },
+      "tier3_same_H_prose": {
+        "n": 42,
+        "mean_prose_lines": 27.62,
+        "mean_words_per_prose_line": 8.63,
+        "mean_paragraphs": 3.67,
+        "mean_L0_single": 0.14,
+        "pct_has_X": 0.0,
+        "pct_has_rare_signs": 38.1,
+        "mean_rare_signs": 0.62,
+        "mean_pred_ord": 0.8067
+      },
+      "delta_vs_ref": {
+        "ref_used": "tier2_same_H_I",
+        "ref_n": 3,
+        "delta_prose_lines": 7.33,
+        "delta_words_per_line": 1.67,
+        "delta_pred_ord": -0.3097
+      }
+    },
+    "f66r": {
+      "case": {
+        "folio": "f66r",
+        "Q": "H",
+        "B": "1",
+        "H": "5",
+        "I": "T",
+        "X": "O",
+        "has_X": true,
+        "n_prose_lines": 32,
+        "n_prose_tokens": 293,
+        "n_paragraphs": 5,
+        "mean_words_per_prose_line": 9.16,
+        "n_L0_total": 49,
+        "n_L0_single": 30,
+        "ratio_L0_single_to_prose": 0.938,
+        "n_L_other": 1,
+        "rare_signs_n": 3,
+        "pred_ord_score": 0.7657
+      },
+      "tier1_same_Q_H_prose": {
+        "n": 2,
+        "mean_prose_lines": 12.0,
+        "mean_words_per_prose_line": 8.12,
+        "mean_paragraphs": 2.5,
+        "mean_L0_single": 0.0,
+        "pct_has_X": 0.0,
+        "pct_has_rare_signs": 0.0,
+        "mean_rare_signs": 0.0,
+        "mean_pred_ord": 0.7277
+      },
+      "tier2_same_H_I_prose": {
+        "n": 0
+      },
+      "tier3_same_H_prose": {
+        "n": 4,
+        "mean_prose_lines": 11.5,
+        "mean_words_per_prose_line": 8.61,
+        "mean_paragraphs": 2.25,
+        "mean_L0_single": 0.0,
+        "pct_has_X": 0.0,
+        "pct_has_rare_signs": 0.0,
+        "mean_rare_signs": 0.0,
+        "mean_pred_ord": 0.7564
+      },
+      "delta_vs_ref": {
+        "ref_used": "tier3_same_H",
+        "ref_n": 4,
+        "delta_prose_lines": 20.5,
+        "delta_words_per_line": 0.55,
+        "delta_pred_ord": 0.0093
+      }
+    }
+  },
+  "part2_preregistered_oos_validation": {
+    "criteria": "n_prose_lines >= 15 AND n_L0_single >= 5 (excluding f49v, f76r, f66r)",
+    "n_validation_pool": 221,
+    "n_selected_oos": 1,
+    "selected_oos_folios": [
+      {
+        "folio": "f75v",
+        "Q": "M",
+        "H": "2",
+        "I": "B",
+        "X": "",
+        "n_prose_lines": 37,
+        "mean_words_per_prose_line": 8.46,
+        "n_paragraphs": 5,
+        "n_L0_single": 6,
+        "ratio_L0_single_to_prose": 0.162,
+        "rare_signs_n": 0,
+        "pred_ord_score": 0.7835,
+        "cosine_to_discovery_L0": 0.4912,
+        "top_L0_glyphs": [
+          [
+            "s",
+            2
+          ],
+          [
+            "l",
+            2
+          ],
+          [
+            "o",
+            1
+          ],
+          [
+            "r",
+            1
+          ]
+        ],
+        "ctrl_same_H_prose15_noL0_n": 29,
+        "ctrl_mean_prose_lines": 33.86,
+        "ctrl_mean_words_per_line": 8.44,
+        "ctrl_pct_has_X": 0.0,
+        "ctrl_pct_has_rare": 41.4,
+        "ctrl_mean_pred_ord": 0.7687
+      }
+    ],
+    "selected_oos_summary": {
+      "n": 1,
+      "mean_prose_lines": 37.0,
+      "mean_words_per_prose_line": 8.46,
+      "mean_paragraphs": 5.0,
+      "mean_L0_single": 6.0,
+      "pct_has_X": 0.0,
+      "pct_has_rare_signs": 0.0,
+      "mean_rare_signs": 0.0,
+      "mean_pred_ord": 0.7835
+    },
+    "control_prose15_noL0_summary": {
+      "n": 86,
+      "mean_prose_lines": 32.14,
+      "mean_words_per_prose_line": 8.01,
+      "mean_paragraphs": 5.84,
+      "mean_L0_single": 0.0,
+      "pct_has_X": 2.3,
+      "pct_has_rare_signs": 44.2,
+      "mean_rare_signs": 0.76,
+      "mean_pred_ord": 0.7608
+    },
+    "permutation_tests_oos_vs_ctrl": {
+      "n_perm": 2000,
+      "p_words_per_line_ge": 0.5155,
+      "p_has_X_ge": 1.0,
+      "p_has_rare_ge": 1.0,
+      "p_pred_ord_le": 0.6055
+    },
+    "near_miss_prose15_L0_1to4_n": 0,
+    "near_miss_prose15_L0_1to4_folios": [],
+    "low_prose_lt15_L0_ge5_n": 1,
+    "low_prose_lt15_L0_ge5_folios": [
+      {
+        "folio": "f69r",
+        "Q": "J",
+        "H": "4",
+        "I": "C",
+        "X": "",
+        "n_prose_lines": 4,
+        "n_L0_single": 6,
+        "rare_signs_n": 1,
+        "pred_ord_score": 1.0816
+      }
+    ]
+  }
+}

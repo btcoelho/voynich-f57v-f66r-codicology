@@ -1,0 +1,761 @@
+{
+  "f75v_L_lines": [
+    {
+      "line": 2,
+      "raw_lt": "=L0",
+      "tokens": [
+        "s"
+      ]
+    },
+    {
+      "line": 4,
+      "raw_lt": "=L0",
+      "tokens": [
+        "l"
+      ]
+    },
+    {
+      "line": 6,
+      "raw_lt": "=L0",
+      "tokens": [
+        "l"
+      ]
+    },
+    {
+      "line": 8,
+      "raw_lt": "~L0",
+      "tokens": [
+        "o"
+      ]
+    },
+    {
+      "line": 9,
+      "raw_lt": "+L0",
+      "tokens": [
+        "r"
+      ]
+    },
+    {
+      "line": 11,
+      "raw_lt": "=L0",
+      "tokens": [
+        "s"
+      ]
+    },
+    {
+      "line": 18,
+      "raw_lt": "@Ln",
+      "tokens": [
+        "okshy"
+      ]
+    },
+    {
+      "line": 19,
+      "raw_lt": "+Ln",
+      "tokens": [
+        "saral"
+      ]
+    },
+    {
+      "line": 20,
+      "raw_lt": "@Ln",
+      "tokens": [
+        "dokal"
+      ]
+    },
+    {
+      "line": 21,
+      "raw_lt": "+Ln",
+      "tokens": [
+        "darol"
+      ]
+    },
+    {
+      "line": 22,
+      "raw_lt": "@Ln",
+      "tokens": [
+        "daldy"
+      ]
+    },
+    {
+      "line": 23,
+      "raw_lt": "+Ln",
+      "tokens": [
+        "dal",
+        "shd"
+      ]
+    },
+    {
+      "line": 24,
+      "raw_lt": "@Ln",
+      "tokens": [
+        "dalkar"
+      ]
+    },
+    {
+      "line": 25,
+      "raw_lt": "+Ln",
+      "tokens": [
+        "qokal"
+      ]
+    },
+    {
+      "line": 26,
+      "raw_lt": "@Ln",
+      "tokens": [
+        "dly"
+      ]
+    },
+    {
+      "line": 27,
+      "raw_lt": "+Ln",
+      "tokens": [
+        "ory"
+      ]
+    },
+    {
+      "line": 28,
+      "raw_lt": "@Ln",
+      "tokens": [
+        "oty"
+      ]
+    },
+    {
+      "line": 29,
+      "raw_lt": "+Ln",
+      "tokens": [
+        "lchy"
+      ]
+    },
+    {
+      "line": 30,
+      "raw_lt": "@Ln",
+      "tokens": [
+        "dary"
+      ]
+    },
+    {
+      "line": 31,
+      "raw_lt": "+Ln",
+      "tokens": [
+        "dal"
+      ]
+    },
+    {
+      "line": 32,
+      "raw_lt": "@Ln",
+      "tokens": [
+        "daldy"
+      ]
+    },
+    {
+      "line": 33,
+      "raw_lt": "+Ln",
+      "tokens": [
+        "qoted"
+      ]
+    },
+    {
+      "line": 34,
+      "raw_lt": "@Ln",
+      "tokens": [
+        "rkal"
+      ]
+    },
+    {
+      "line": 35,
+      "raw_lt": "+Ln",
+      "tokens": [
+        "ykedy"
+      ]
+    },
+    {
+      "line": 36,
+      "raw_lt": "@Ln",
+      "tokens": [
+        "olkchy"
+      ]
+    },
+    {
+      "line": 37,
+      "raw_lt": "+Ln",
+      "tokens": [
+        "otoly"
+      ]
+    },
+    {
+      "line": 50,
+      "raw_lt": "@Lt",
+      "tokens": [
+        "otal",
+        "opal"
+      ]
+    },
+    {
+      "line": 51,
+      "raw_lt": "=Lt",
+      "tokens": [
+        "okeey",
+        "lol"
+      ]
+    },
+    {
+      "line": 52,
+      "raw_lt": "=Lt",
+      "tokens": [
+        "olol"
+      ]
+    },
+    {
+      "line": 53,
+      "raw_lt": "*Lt",
+      "tokens": [
+        "ytedy"
+      ]
+    },
+    {
+      "line": 54,
+      "raw_lt": "+Lt",
+      "tokens": [
+        "otedy"
+      ]
+    },
+    {
+      "line": 55,
+      "raw_lt": "+Lt",
+      "tokens": [
+        "oteey"
+      ]
+    },
+    {
+      "line": 56,
+      "raw_lt": "+Lt",
+      "tokens": [
+        "qotedy"
+      ]
+    }
+  ],
+  "all_X_folios": [
+    {
+      "folio": "f116v",
+      "Q": "T",
+      "H": "3",
+      "I": "T",
+      "X": "V",
+      "n_prose_lines": 0,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f17r",
+      "Q": "C",
+      "H": "1",
+      "I": "H",
+      "X": "O",
+      "n_prose_lines": 12,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f1r",
+      "Q": "A",
+      "H": "1",
+      "I": "T",
+      "X": "V",
+      "n_prose_lines": 28,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f1v",
+      "Q": "A",
+      "H": "1",
+      "I": "H",
+      "X": "C",
+      "n_prose_lines": 10,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f20r",
+      "Q": "C",
+      "H": "1",
+      "I": "H",
+      "X": "C",
+      "n_prose_lines": 13,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f2v",
+      "Q": "A",
+      "H": "1",
+      "I": "H",
+      "X": "O",
+      "n_prose_lines": 8,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f32r",
+      "Q": "D",
+      "H": "1",
+      "I": "H",
+      "X": "C",
+      "n_prose_lines": 19,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f49v",
+      "Q": "G",
+      "H": "1",
+      "I": "H",
+      "X": "S",
+      "n_prose_lines": 26,
+      "n_L0_single": 20
+    },
+    {
+      "folio": "f4r",
+      "Q": "A",
+      "H": "1",
+      "I": "H",
+      "X": "C",
+      "n_prose_lines": 13,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f66r",
+      "Q": "H",
+      "H": "5",
+      "I": "T",
+      "X": "O",
+      "n_prose_lines": 32,
+      "n_L0_single": 30
+    },
+    {
+      "folio": "f70v1",
+      "Q": "J",
+      "H": "4",
+      "I": "Z",
+      "X": "M",
+      "n_prose_lines": 0,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f70v2",
+      "Q": "J",
+      "H": "4",
+      "I": "Z",
+      "X": "M",
+      "n_prose_lines": 0,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f71r",
+      "Q": "K",
+      "H": "4",
+      "I": "Z",
+      "X": "M",
+      "n_prose_lines": 0,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f71v",
+      "Q": "K",
+      "H": "4",
+      "I": "Z",
+      "X": "M",
+      "n_prose_lines": 0,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f72r1",
+      "Q": "K",
+      "H": "4",
+      "I": "Z",
+      "X": "M",
+      "n_prose_lines": 0,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f72r2",
+      "Q": "K",
+      "H": "4",
+      "I": "Z",
+      "X": "M",
+      "n_prose_lines": 0,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f72r3",
+      "Q": "K",
+      "H": "4",
+      "I": "Z",
+      "X": "M",
+      "n_prose_lines": 0,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f72v1",
+      "Q": "K",
+      "H": "4",
+      "I": "Z",
+      "X": "M",
+      "n_prose_lines": 0,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f72v2",
+      "Q": "K",
+      "H": "4",
+      "I": "Z",
+      "X": "M",
+      "n_prose_lines": 0,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f72v3",
+      "Q": "K",
+      "H": "4",
+      "I": "Z",
+      "X": "M",
+      "n_prose_lines": 0,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f73r",
+      "Q": "L",
+      "H": "4",
+      "I": "Z",
+      "X": "M",
+      "n_prose_lines": 0,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f73v",
+      "Q": "L",
+      "H": "4",
+      "I": "Z",
+      "X": "M",
+      "n_prose_lines": 0,
+      "n_L0_single": 0
+    },
+    {
+      "folio": "f76r",
+      "Q": "M",
+      "H": "2",
+      "I": "T",
+      "X": "S",
+      "n_prose_lines": 47,
+      "n_L0_single": 9
+    },
+    {
+      "folio": "f9v",
+      "Q": "B",
+      "H": "1",
+      "I": "H",
+      "X": "C",
+      "n_prose_lines": 12,
+      "n_L0_single": 0
+    }
+  ],
+  "all_prose15_with_any_L": [
+    {
+      "folio": "f102r2",
+      "Q": "S",
+      "H": "1",
+      "I": "P",
+      "X": "",
+      "n_prose_lines": 15,
+      "n_L_total": 7,
+      "n_L_single": 0,
+      "lt_counts": {
+        "Lc": 5,
+        "Lf": 2
+      }
+    },
+    {
+      "folio": "f102v2",
+      "Q": "S",
+      "H": "1",
+      "I": "P",
+      "X": "",
+      "n_prose_lines": 17,
+      "n_L_total": 22,
+      "n_L_single": 2,
+      "lt_counts": {
+        "Lc": 3,
+        "Lf": 19
+      }
+    },
+    {
+      "folio": "f49v",
+      "Q": "G",
+      "H": "1",
+      "I": "H",
+      "X": "S",
+      "n_prose_lines": 26,
+      "n_L_total": 26,
+      "n_L_single": 20,
+      "lt_counts": {
+        "L0": 26
+      }
+    },
+    {
+      "folio": "f66r",
+      "Q": "H",
+      "H": "5",
+      "I": "T",
+      "X": "O",
+      "n_prose_lines": 32,
+      "n_L_total": 50,
+      "n_L_single": 30,
+      "lt_counts": {
+        "L0": 49,
+        "Lx": 1
+      }
+    },
+    {
+      "folio": "f67r2",
+      "Q": "I",
+      "H": "4",
+      "I": "A",
+      "X": "",
+      "n_prose_lines": 35,
+      "n_L_total": 10,
+      "n_L_single": 0,
+      "lt_counts": {
+        "L0": 9,
+        "Ls": 1
+      }
+    },
+    {
+      "folio": "f75v",
+      "Q": "M",
+      "H": "2",
+      "I": "B",
+      "X": "",
+      "n_prose_lines": 37,
+      "n_L_total": 33,
+      "n_L_single": 6,
+      "lt_counts": {
+        "L0": 6,
+        "Ln": 20,
+        "Lt": 7
+      }
+    },
+    {
+      "folio": "f76r",
+      "Q": "M",
+      "H": "2",
+      "I": "T",
+      "X": "S",
+      "n_prose_lines": 47,
+      "n_L_total": 9,
+      "n_L_single": 9,
+      "lt_counts": {
+        "L0": 9
+      }
+    },
+    {
+      "folio": "f77r",
+      "Q": "M",
+      "H": "2",
+      "I": "B",
+      "X": "",
+      "n_prose_lines": 40,
+      "n_L_total": 10,
+      "n_L_single": 0,
+      "lt_counts": {
+        "Ln": 3,
+        "Lt": 7
+      }
+    },
+    {
+      "folio": "f77v",
+      "Q": "M",
+      "H": "2",
+      "I": "B",
+      "X": "",
+      "n_prose_lines": 37,
+      "n_L_total": 8,
+      "n_L_single": 0,
+      "lt_counts": {
+        "Lt": 6,
+        "Ln": 2
+      }
+    },
+    {
+      "folio": "f78r",
+      "Q": "M",
+      "H": "2",
+      "I": "B",
+      "X": "",
+      "n_prose_lines": 41,
+      "n_L_total": 6,
+      "n_L_single": 0,
+      "lt_counts": {
+        "Lt": 6
+      }
+    },
+    {
+      "folio": "f80r",
+      "Q": "M",
+      "H": "2",
+      "I": "B",
+      "X": "",
+      "n_prose_lines": 43,
+      "n_L_total": 10,
+      "n_L_single": 0,
+      "lt_counts": {
+        "Ln": 10
+      }
+    },
+    {
+      "folio": "f81v",
+      "Q": "M",
+      "H": "2",
+      "I": "B",
+      "X": "",
+      "n_prose_lines": 27,
+      "n_L_total": 1,
+      "n_L_single": 0,
+      "lt_counts": {
+        "Lt": 1
+      }
+    },
+    {
+      "folio": "f82r",
+      "Q": "M",
+      "H": "2",
+      "I": "B",
+      "X": "",
+      "n_prose_lines": 32,
+      "n_L_total": 13,
+      "n_L_single": 0,
+      "lt_counts": {
+        "Lt": 3,
+        "Ln": 10
+      }
+    },
+    {
+      "folio": "f82v",
+      "Q": "M",
+      "H": "2",
+      "I": "B",
+      "X": "",
+      "n_prose_lines": 34,
+      "n_L_total": 14,
+      "n_L_single": 0,
+      "lt_counts": {
+        "Ln": 6,
+        "Lt": 8
+      }
+    },
+    {
+      "folio": "f83r",
+      "Q": "M",
+      "H": "2",
+      "I": "B",
+      "X": "",
+      "n_prose_lines": 51,
+      "n_L_total": 4,
+      "n_L_single": 0,
+      "lt_counts": {
+        "Lt": 4
+      }
+    },
+    {
+      "folio": "f83v",
+      "Q": "M",
+      "H": "2",
+      "I": "B",
+      "X": "",
+      "n_prose_lines": 31,
+      "n_L_total": 4,
+      "n_L_single": 0,
+      "lt_counts": {
+        "Lt": 3,
+        "Ln": 1
+      }
+    },
+    {
+      "folio": "f84r",
+      "Q": "M",
+      "H": "2",
+      "I": "B",
+      "X": "",
+      "n_prose_lines": 34,
+      "n_L_total": 13,
+      "n_L_single": 0,
+      "lt_counts": {
+        "Lt": 2,
+        "Ln": 11
+      }
+    },
+    {
+      "folio": "f88r",
+      "Q": "O",
+      "H": "1",
+      "I": "P",
+      "X": "",
+      "n_prose_lines": 16,
+      "n_L_total": 15,
+      "n_L_single": 0,
+      "lt_counts": {
+        "Lc": 3,
+        "Lf": 12
+      }
+    },
+    {
+      "folio": "f88v",
+      "Q": "O",
+      "H": "1",
+      "I": "P",
+      "X": "",
+      "n_prose_lines": 17,
+      "n_L_total": 13,
+      "n_L_single": 0,
+      "lt_counts": {
+        "Lc": 3,
+        "Lf": 10
+      }
+    },
+    {
+      "folio": "f89v1",
+      "Q": "O",
+      "H": "1",
+      "I": "P",
+      "X": "",
+      "n_prose_lines": 16,
+      "n_L_total": 8,
+      "n_L_single": 0,
+      "lt_counts": {
+        "Lc": 2,
+        "Lf": 6
+      }
+    },
+    {
+      "folio": "f99r",
+      "Q": "S",
+      "H": "1",
+      "I": "P",
+      "X": "",
+      "n_prose_lines": 18,
+      "n_L_total": 34,
+      "n_L_single": 0,
+      "lt_counts": {
+        "Lc": 4,
+        "Lf": 30
+      }
+    },
+    {
+      "folio": "f99v",
+      "Q": "S",
+      "H": "1",
+      "I": "P",
+      "X": "",
+      "n_prose_lines": 19,
+      "n_L_total": 25,
+      "n_L_single": 0,
+      "lt_counts": {
+        "Lc": 4,
+        "Lf": 21
+      }
+    }
+  ]
+}

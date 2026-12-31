@@ -148,6 +148,13 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
    - **Cross-section functional gradient (`224` folios, zero new metrics):** Mean EVA ordinal score progresses smoothly from Prose sections (`H` `0.664`, `T` `0.752`, `B` `0.754`, `S` `0.808`) through Pharmaceutical (`P` `0.921`, `true_ord = 0.297`) to Diagrams (`C` `1.269`, `A` `1.319`, `Z` `1.480`).
    - **Two opposite recurring anomaly families:** (a) *Label-like non-diagram pages*, led by **`f99v`** (`Q=S, H=1, I=P`, `pred = 1.701`, `resid = +0.859`) and pure-prose outliers (`f24v` `1.280`, `f48r` `1.261`, `f23v` `1.235`, `f105v` `1.195`, `f40r` `1.193`, `f84v` `1.110`); (b) *Prose-body + marginal-column apparatus pages* (`f49v` `pred = 0.451`, `L0=26, X=S`; `f76r` `0.545`, `L0=9, X=S`; `f66r` `0.766`, `L0=49, X=O`) recurring across 3 quires and 3 hands (`H1, H2, H5`).
    - **Production seams:** While `65` special folios overall show only modest enrichment at quire boundaries (`16.9%` vs. `15.6%`) and section transitions (`23.1%` vs. `18.8%`), `6/8` key marginal-bridge folios (`f57v`, `f58r/v`, `f66r`, `f75v`, `f76r`) sit directly at section transitions.
+14. **Module 5B — Targeted Verification Checks ([`scripts/exp_mod5b_targeted_checks.py`](scripts/exp_mod5b_targeted_checks.py), [`results/mod5b_targeted_checks.json`](results/mod5b_targeted_checks.json)):**
+   - **Pharmaceutical (`I=P`) quire split:** Dropping `f99v` (`0.9211 → 0.8691`) and top-3 (`0.8214`) preserves `I=P`'s intermediate position, which is driven by `Q=S` (`n=10`, `1.0040`) vs. `Q=O` (`n=6`, `0.7828`). Even **within `I=P` prose-only tokens** (`n=2,314`), `no_chsh` (`65.64%` vs. `53.47%` in `I=H`) and `q-` (`12.75%` vs. `9.66%`) remain shifted.
+   - **Marginal apparatus (`f49v`, `f76r`, `f66r`):** All three exhibit unusually long/dense prose bodies relative to their own hand's baseline (`f49v`: `26` vs. `12.8` lines; `f76r`: `11.94` vs. `8.41` words/line; `f66r`: `32` vs. `10.3` lines & `5` vs. `1.83` paragraphs), carry `$X` marks + `@NNN;` rare signs, show lower `pred_ord` than their hand baseline, and share a core `L0` glyph set `['d', 'o', 'r', 's']` (`cosine(f49v, f66r) = 0.6158`).
+   - **Pure-prose outliers (Top-8):** Do **not** form a shared lexical family (mean pairwise Jaccard `0.0752` vs. random `0.0651`, `p = 0.136`), but share higher text density (`162.5` tokens, `8.36` words/line vs. normal `119.1` tokens, `6.83` words/line).
+15. **Module 6 — Marginal Conventions & Pre-Registered Out-of-Sample Validation ([`scripts/exp_mod6_marginal_conventions.py`](scripts/exp_mod6_marginal_conventions.py), [`scripts/exp_mod6b_all_marginal_loci_and_X.py`](scripts/exp_mod6b_all_marginal_loci_and_X.py), [`results/mod6_marginal_conventions.json`](results/mod6_marginal_conventions.json), [`results/mod6b_all_marginal_loci_and_X.json`](results/mod6b_all_marginal_loci_and_X.json)):**
+   - **Matched controls (same Quire + Hand + prose):** `Tier 1` controls for `f49v` (`n=9`), `f76r` (`n=19`), and `f66r` (`n=2`) have `0.0%` `$X` marks and `0.0` `L0_single` glyphs (except `f75v` facing `f76r`).
+   - **Pre-registered out-of-sample scan (`221` remaining folios; criteria `n_prose_lines >= 15` AND `n_L0_single >= 5`):** Only **`1`** folio passes—**`f75v`** (`Q=M, H=2, I=B`, `6` `L0_single` glyphs `['s','l','l','o','r','s']`, `cosine = 0.4912`), which directly faces `f76r` across the `f75v–f76r` opening. **Zero** near-miss folios (`1–4` `L0_single` glyphs) exist across all prose-rich pages, and a codex-wide scan of all `L*` loci and `$X` marks confirms that `f49v`, `f66r`, and `f76r` form a discrete cross-hand, cross-quire presentation convention.
 
 ---
 
@@ -192,6 +199,9 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_mod4_variance_decomposition.py
    python3 scripts/exp_mod4b_audit.py
    python3 scripts/exp_mod5_functional_map_and_anomalies.py
+   python3 scripts/exp_mod5b_targeted_checks.py
+   python3 scripts/exp_mod6_marginal_conventions.py
+   python3 scripts/exp_mod6b_all_marginal_loci_and_X.py
    ```
 
 ## Author & Acknowledgments

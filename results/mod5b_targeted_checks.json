@@ -1,0 +1,336 @@
+{
+  "check1_pharma": {
+    "n_folios": 16,
+    "all_mean_pred_ord": 0.9211,
+    "without_f99v_mean": 0.8691,
+    "without_top3_mean": 0.8214,
+    "quire_sensitivity": {
+      "drop_Q_O": 1.004,
+      "only_Q_O_n6": 0.7828,
+      "drop_Q_S": 0.7828,
+      "only_Q_S_n10": 1.004
+    },
+    "per_folio_ranked": [
+      [
+        "f99v",
+        "S",
+        0.4785,
+        1.7014
+      ],
+      [
+        "f102v2",
+        "S",
+        0.3474,
+        1.1834
+      ],
+      [
+        "f102r2",
+        "S",
+        0.1458,
+        1.1736
+      ],
+      [
+        "f99r",
+        "S",
+        0.5567,
+        1.1546
+      ],
+      [
+        "f102r1",
+        "S",
+        0.1176,
+        1.0815
+      ],
+      [
+        "f89v1",
+        "O",
+        0.1753,
+        0.9151
+      ],
+      [
+        "f101r",
+        "S",
+        0.0,
+        0.9058
+      ],
+      [
+        "f101v",
+        "S",
+        0.2559,
+        0.898
+      ],
+      [
+        "f89v2",
+        "O",
+        0.2652,
+        0.8357
+      ],
+      [
+        "f89r2",
+        "O",
+        0.2821,
+        0.8042
+      ],
+      [
+        "f88r",
+        "O",
+        0.3221,
+        0.7812
+      ],
+      [
+        "f88v",
+        "O",
+        0.2917,
+        0.7526
+      ],
+      [
+        "f102v1",
+        "S",
+        0.2362,
+        0.6796
+      ],
+      [
+        "f100r",
+        "S",
+        0.4954,
+        0.6714
+      ],
+      [
+        "f89r1",
+        "O",
+        0.3237,
+        0.6082
+      ],
+      [
+        "f100v",
+        "S",
+        0.4516,
+        0.5909
+      ]
+    ],
+    "pharma_prose_only_vs_herbal_prose_only": {
+      "Pharma_P_prose": {
+        "n_prose_tokens": 2314,
+        "q_pct": 12.75,
+        "no_chsh_pct": 65.64,
+        "ary_pct": 1.12
+      },
+      "Herbal_H_prose": {
+        "n_prose_tokens": 10880,
+        "q_pct": 9.66,
+        "no_chsh_pct": 53.47,
+        "ary_pct": 0.98
+      }
+    }
+  },
+  "check2_marginal_apparatus": {
+    "apparatus_folios": {
+      "f49v": {
+        "Q": "G",
+        "B": "1",
+        "H": "1",
+        "I": "H",
+        "X": "S",
+        "n_prose_lines": 26,
+        "n_paragraphs": 3,
+        "mean_words_per_prose_line": 5.08,
+        "n_L0_total": 26,
+        "n_L0_single_glyphs": 20,
+        "ratio_L0_single_to_prose_lines": 0.769,
+        "rare_signs_n": 7,
+        "pred_ord": 0.4511,
+        "top_L0_glyphs": [
+          [
+            "y",
+            5
+          ],
+          [
+            "e",
+            4
+          ],
+          [
+            "o",
+            3
+          ],
+          [
+            "k",
+            2
+          ],
+          [
+            "p",
+            2
+          ],
+          [
+            "f",
+            1
+          ],
+          [
+            "r",
+            1
+          ],
+          [
+            "s",
+            1
+          ]
+        ]
+      },
+      "f76r": {
+        "Q": "M",
+        "B": "2",
+        "H": "2",
+        "I": "T",
+        "X": "S",
+        "n_prose_lines": 47,
+        "n_paragraphs": 4,
+        "mean_words_per_prose_line": 11.94,
+        "n_L0_total": 9,
+        "n_L0_single_glyphs": 9,
+        "ratio_L0_single_to_prose_lines": 0.191,
+        "rare_signs_n": 1,
+        "pred_ord": 0.545,
+        "top_L0_glyphs": [
+          [
+            "s",
+            3
+          ],
+          [
+            "d",
+            1
+          ],
+          [
+            "q",
+            1
+          ],
+          [
+            "o",
+            1
+          ],
+          [
+            "l",
+            1
+          ],
+          [
+            "k",
+            1
+          ],
+          [
+            "r",
+            1
+          ]
+        ]
+      },
+      "f66r": {
+        "Q": "H",
+        "B": "1",
+        "H": "5",
+        "I": "T",
+        "X": "O",
+        "n_prose_lines": 32,
+        "n_paragraphs": 5,
+        "mean_words_per_prose_line": 9.16,
+        "n_L0_total": 49,
+        "n_L0_single_glyphs": 30,
+        "ratio_L0_single_to_prose_lines": 0.938,
+        "rare_signs_n": 3,
+        "pred_ord": 0.7657,
+        "top_L0_glyphs": [
+          [
+            "o",
+            5
+          ],
+          [
+            "y",
+            4
+          ],
+          [
+            "d",
+            4
+          ],
+          [
+            "f",
+            4
+          ],
+          [
+            "x",
+            3
+          ],
+          [
+            "s",
+            2
+          ],
+          [
+            "sh",
+            2
+          ],
+          [
+            "t",
+            2
+          ]
+        ]
+      }
+    },
+    "L0_glyph_repertoire_similarity": {
+      "cosine_f49v_f76r": 0.3279,
+      "cosine_f49v_f66r": 0.6158,
+      "cosine_f76r_f66r": 0.4434,
+      "shared_glyphs_all3": [
+        "d",
+        "o",
+        "r",
+        "s"
+      ]
+    },
+    "same_hand_controls": {
+      "H1_Herbal_ctrl": {
+        "n_folios": 94,
+        "mean_prose_lines": 12.8,
+        "mean_paragraphs": 1.87,
+        "mean_words_per_line": 6.43,
+        "mean_pred_ord": 0.605
+      },
+      "H2_Balneo_ctrl": {
+        "n_folios": 19,
+        "mean_prose_lines": 39.2,
+        "mean_paragraphs": 4.53,
+        "mean_words_per_line": 8.41,
+        "mean_pred_ord": 0.754
+      },
+      "H5_all_ctrl": {
+        "n_folios": 6,
+        "mean_prose_lines": 10.3,
+        "mean_paragraphs": 1.83,
+        "mean_words_per_line": 8.79,
+        "mean_pred_ord": 0.943
+      }
+    }
+  },
+  "check3_prose_anomalies": {
+    "top8_anomalous_pure_prose": [
+      "f24v",
+      "f48r",
+      "f23v",
+      "f105v",
+      "f40r",
+      "f31v",
+      "f50v",
+      "f84v"
+    ],
+    "mean_pairwise_jaccard_top8": 0.0752,
+    "random_8folio_jaccard_mean": 0.0651,
+    "p_jaccard_ge_obs": 0.136,
+    "spatial_top8": {
+      "n_folios": 8,
+      "mean_tokens": 162.5,
+      "mean_lines": 19.9,
+      "mean_paragraphs": 3.0,
+      "mean_words_per_line": 8.36
+    },
+    "spatial_normal_pred_lt_0.70": {
+      "n_folios": 77,
+      "mean_tokens": 119.1,
+      "mean_lines": 16.5,
+      "mean_paragraphs": 2.75,
+      "mean_words_per_line": 6.83
+    }
+  }
+}
