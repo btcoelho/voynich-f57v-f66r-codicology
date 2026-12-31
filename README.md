@@ -236,6 +236,7 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_mod8b_audit.py
    python3 scripts/exp_mod8c_confirmatory_two_tests.py
    python3 scripts/exp_mod8e_fast_physical_checks.py
+   python3 scripts/reproduce_two_level_consolidation.py
    ```
 
 ## Author & Acknowledgments
