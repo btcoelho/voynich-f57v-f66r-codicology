@@ -162,6 +162,11 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
    - **`f75v–f76r` `L0` vs. prose:** No line-level or character-rate association (`line_initial` `1/6` `p = 0.4992` on `f75v`, `1/9` `p = 0.7948` on `f76r`; shared `['l','o','r','s']` prose rates match `18` `Q=M, H=2` controls: `43.45–45.99%` vs. `43.93%` initial, `25.04–28.21%` vs. `25.81%` char).
    - **`f57v–f66r` vs. all `27` diagram folios:** **`f57v` ranks `#1`** in cosine similarity to `f66r` (`0.7468` vs. Cosmological `I=C` mean `0.2611`, Astronomical `I=A` `0.3430`, Zodiac `I=Z` `0.2368`)—specific to this bifolium rather than a general `I=C` family property.
    - **Extensive-prose core (`f49v, f76r, f66r`) vs. `24` low-prose/diagram folios:** Within-group cosines (`0.4624` and `0.4930`) exceed between-group cosine (`0.2710`), driven by a **1-char vs. 2-char polarity**: extensive-prose margins are enriched in single glyphs **`d`** (`9.81%` vs. `1.69%`, `p = 0.006`), **`k`** (`7.04%` vs. `0.28%`, `p = 0.013`), **`f`** (`6.11%` vs. `0.16%`, `p = 0.011`), **`p`** (`4.44%` vs. `0.08%`, `p = 0.012`) alongside core `d, o, r, s`, whereas diagrams use 2-char labels **`ar`** (`19.47%` vs. `0.0%`, `p = 0.0105`), **`al`** (`14.84%` vs. `0.0%`, `p = 0.046`), `dy`, `ol`, `am`, `or`.
+18. **Module 6D — Robustness Controls & Hybrid Status of `f75v` ([`scripts/exp_mod6d_robustness_checks.py`](scripts/exp_mod6d_robustness_checks.py), [`results/mod6d_robustness_checks.json`](results/mod6d_robustness_checks.json)):**
+   - **Length (`N=9`, `500` draws) & `IDF` frequency controls:** The `~2×` separation between extensive-prose margins and diagrams persists under equal-length downsampling (`0.3548` / `0.4357` vs. `0.1969` between) and IDF weighting (`0.3107` / `0.3716` vs. `0.1762`).
+   - **Matched by Hand & size:** Within **Hand 2**, `f76r` (`100.0%` 1-char) contrasts sharply with Hand 2's cosmological diagram `f86v4` (`13.3%` 1-char); across `14` size-matched diagrams (`9–30` tokens), mean 1-char is `28.0%` (vs. `93.3–100.0%`).
+   - **Held-out folios (`n=16` with `1–4` tokens):** `prose >= 15` (`50.6%`) exceeds `prose < 15` (`22.6%`) by `+28.0 pp`, though underpowered (`p = 0.1234`).
+   - **`f76r` vs. `f75v`:** `f76r` shares all 5 markers of the `f49v/f66r` apparatus (`$X`, `@NNN;`, no figurative labels, `k,t,p,f` gallows in `L0`, depressed `pred_ord`), whereas **`f75v` is a hybrid bridge** (`100%` 1-char `L0` + `66.7%` `d,o,r,s`, but no `$X`, no `@NNN;`, `0%` gallows, normal `pred_ord = 0.7835`, and `27` `Ln/Lt` nymph labels).
 
 ---
 
@@ -211,6 +216,7 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_mod6b_all_marginal_loci_and_X.py
    python3 scripts/exp_mod6b_opening_organization.py
    python3 scripts/exp_mod6c_repertoire_and_context.py
+   python3 scripts/exp_mod6d_robustness_checks.py
    ```
 
 ## Author & Acknowledgments
