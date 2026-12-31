@@ -1,0 +1,1207 @@
+{
+  "n_mixed_folios_total": 39,
+  "1_progressive_exclusion_of_label_heavy_folios": {
+    "lbl_frac_le_1.00": {
+      "any_pos": {
+        "n_folios": 39,
+        "n_quires": 11,
+        "hands": [
+          "1",
+          "2",
+          "4",
+          "5"
+        ],
+        "q": {
+          "mean_diff_pp": -15.33,
+          "folio_ci95": [
+            -19.95,
+            -11.26
+          ],
+          "quire_ci95": [
+            -21.01,
+            -3.84
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "30/39 (non-tie 30/33)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 16.85,
+          "folio_ci95": [
+            10.87,
+            23.14
+          ],
+          "quire_ci95": [
+            12.37,
+            21.96
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "30/39 (non-tie 30/36)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 32.18,
+          "folio_ci95": [
+            24.64,
+            39.64
+          ],
+          "quire_ci95": [
+            21.88,
+            40.07
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_identification_acc": "34/39 (87.2%, non-tie 34/37)"
+        }
+      },
+      "line_initial": {
+        "n_folios": 36,
+        "n_quires": 8,
+        "hands": [
+          "1",
+          "2",
+          "4",
+          "5"
+        ],
+        "q": {
+          "mean_diff_pp": -11.54,
+          "folio_ci95": [
+            -17.12,
+            -6.5
+          ],
+          "quire_ci95": [
+            -20.21,
+            -0.47
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "19/36 (non-tie 19/22)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 21.52,
+          "folio_ci95": [
+            12.13,
+            31.6
+          ],
+          "quire_ci95": [
+            15.39,
+            36.57
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "26/36 (non-tie 26/35)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 33.06,
+          "folio_ci95": [
+            21.9,
+            44.87
+          ],
+          "quire_ci95": [
+            23.27,
+            44.86
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_identification_acc": "29/36 (80.6%, non-tie 29/36)"
+        }
+      },
+      "line_final": {
+        "n_folios": 36,
+        "n_quires": 9,
+        "hands": [
+          "1",
+          "2",
+          "4",
+          "5"
+        ],
+        "q": {
+          "mean_diff_pp": -11.19,
+          "folio_ci95": [
+            -18.07,
+            -5.41
+          ],
+          "quire_ci95": [
+            -19.91,
+            -1.02
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "18/36 (non-tie 18/22)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 10.51,
+          "folio_ci95": [
+            1.91,
+            20.55
+          ],
+          "quire_ci95": [
+            6.25,
+            21.14
+          ],
+          "p_perm_within_stratum": 0.014,
+          "folio_correct_direction": "22/36 (non-tie 22/31)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 21.7,
+          "folio_ci95": [
+            11.05,
+            32.31
+          ],
+          "quire_ci95": [
+            13.21,
+            34.17
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_identification_acc": "25/36 (69.4%, non-tie 25/33)"
+        }
+      }
+    },
+    "lbl_frac_le_0.50": {
+      "any_pos": {
+        "n_folios": 39,
+        "n_quires": 11,
+        "hands": [
+          "1",
+          "2",
+          "4",
+          "5"
+        ],
+        "q": {
+          "mean_diff_pp": -15.33,
+          "folio_ci95": [
+            -19.95,
+            -11.26
+          ],
+          "quire_ci95": [
+            -21.01,
+            -3.84
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "30/39 (non-tie 30/33)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 16.85,
+          "folio_ci95": [
+            10.87,
+            23.14
+          ],
+          "quire_ci95": [
+            12.37,
+            21.96
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "30/39 (non-tie 30/36)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 32.18,
+          "folio_ci95": [
+            24.64,
+            39.64
+          ],
+          "quire_ci95": [
+            21.88,
+            40.07
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_identification_acc": "34/39 (87.2%, non-tie 34/37)"
+        }
+      },
+      "line_initial": {
+        "n_folios": 36,
+        "n_quires": 8,
+        "hands": [
+          "1",
+          "2",
+          "4",
+          "5"
+        ],
+        "q": {
+          "mean_diff_pp": -11.54,
+          "folio_ci95": [
+            -17.12,
+            -6.5
+          ],
+          "quire_ci95": [
+            -20.21,
+            -0.47
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "19/36 (non-tie 19/22)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 21.52,
+          "folio_ci95": [
+            12.13,
+            31.6
+          ],
+          "quire_ci95": [
+            15.39,
+            36.57
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "26/36 (non-tie 26/35)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 33.06,
+          "folio_ci95": [
+            21.9,
+            44.87
+          ],
+          "quire_ci95": [
+            23.27,
+            44.86
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_identification_acc": "29/36 (80.6%, non-tie 29/36)"
+        }
+      },
+      "line_final": {
+        "n_folios": 36,
+        "n_quires": 9,
+        "hands": [
+          "1",
+          "2",
+          "4",
+          "5"
+        ],
+        "q": {
+          "mean_diff_pp": -11.19,
+          "folio_ci95": [
+            -18.07,
+            -5.41
+          ],
+          "quire_ci95": [
+            -19.91,
+            -1.02
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "18/36 (non-tie 18/22)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 10.51,
+          "folio_ci95": [
+            1.91,
+            20.55
+          ],
+          "quire_ci95": [
+            6.25,
+            21.14
+          ],
+          "p_perm_within_stratum": 0.014,
+          "folio_correct_direction": "22/36 (non-tie 22/31)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 21.7,
+          "folio_ci95": [
+            11.05,
+            32.31
+          ],
+          "quire_ci95": [
+            13.21,
+            34.17
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_identification_acc": "25/36 (69.4%, non-tie 25/33)"
+        }
+      }
+    },
+    "lbl_frac_le_0.30": {
+      "any_pos": {
+        "n_folios": 37,
+        "n_quires": 11,
+        "hands": [
+          "1",
+          "2",
+          "4",
+          "5"
+        ],
+        "q": {
+          "mean_diff_pp": -15.46,
+          "folio_ci95": [
+            -19.51,
+            -10.89
+          ],
+          "quire_ci95": [
+            -21.21,
+            -1.49
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "28/37 (non-tie 28/31)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 16.67,
+          "folio_ci95": [
+            9.98,
+            23.53
+          ],
+          "quire_ci95": [
+            12.12,
+            22.29
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "28/37 (non-tie 28/34)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 32.14,
+          "folio_ci95": [
+            23.74,
+            39.96
+          ],
+          "quire_ci95": [
+            19.95,
+            39.8
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_identification_acc": "32/37 (86.5%, non-tie 32/35)"
+        }
+      },
+      "line_initial": {
+        "n_folios": 34,
+        "n_quires": 8,
+        "hands": [
+          "1",
+          "2",
+          "4",
+          "5"
+        ],
+        "q": {
+          "mean_diff_pp": -12.22,
+          "folio_ci95": [
+            -17.88,
+            -7.02
+          ],
+          "quire_ci95": [
+            -19.38,
+            -0.28
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "19/34 (non-tie 19/22)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 20.59,
+          "folio_ci95": [
+            11.15,
+            31.45
+          ],
+          "quire_ci95": [
+            14.77,
+            39.85
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "24/34 (non-tie 24/33)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 32.82,
+          "folio_ci95": [
+            21.79,
+            45.05
+          ],
+          "quire_ci95": [
+            22.83,
+            45.23
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_identification_acc": "27/34 (79.4%, non-tie 27/34)"
+        }
+      },
+      "line_final": {
+        "n_folios": 34,
+        "n_quires": 9,
+        "hands": [
+          "1",
+          "2",
+          "4",
+          "5"
+        ],
+        "q": {
+          "mean_diff_pp": -11.18,
+          "folio_ci95": [
+            -18.26,
+            -5.09
+          ],
+          "quire_ci95": [
+            -21.34,
+            -1.59
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "17/34 (non-tie 17/21)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 10.08,
+          "folio_ci95": [
+            1.11,
+            19.58
+          ],
+          "quire_ci95": [
+            5.72,
+            22.78
+          ],
+          "p_perm_within_stratum": 0.02,
+          "folio_correct_direction": "20/34 (non-tie 20/29)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 21.26,
+          "folio_ci95": [
+            9.8,
+            32.9
+          ],
+          "quire_ci95": [
+            10.06,
+            34.98
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_identification_acc": "23/34 (67.6%, non-tie 23/31)"
+        }
+      }
+    },
+    "lbl_frac_le_0.15": {
+      "any_pos": {
+        "n_folios": 29,
+        "n_quires": 8,
+        "hands": [
+          "1",
+          "2",
+          "4",
+          "5"
+        ],
+        "q": {
+          "mean_diff_pp": -17.65,
+          "folio_ci95": [
+            -22.83,
+            -12.46
+          ],
+          "quire_ci95": [
+            -23.14,
+            -4.11
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "24/29 (non-tie 24/26)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 18.9,
+          "folio_ci95": [
+            11.42,
+            27.07
+          ],
+          "quire_ci95": [
+            14.04,
+            25.1
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "22/29 (non-tie 22/26)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 36.55,
+          "folio_ci95": [
+            26.93,
+            45.78
+          ],
+          "quire_ci95": [
+            24.66,
+            42.93
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_identification_acc": "26/29 (89.7%, non-tie 26/27)"
+        }
+      },
+      "line_initial": {
+        "n_folios": 27,
+        "n_quires": 6,
+        "hands": [
+          "1",
+          "2",
+          "4"
+        ],
+        "q": {
+          "mean_diff_pp": -13.59,
+          "folio_ci95": [
+            -19.93,
+            -7.72
+          ],
+          "quire_ci95": [
+            -21.44,
+            0.83
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "17/27 (non-tie 17/19)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 22.35,
+          "folio_ci95": [
+            11.8,
+            33.73
+          ],
+          "quire_ci95": [
+            14.7,
+            46.56
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "19/27 (non-tie 19/26)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 35.94,
+          "folio_ci95": [
+            23.28,
+            48.08
+          ],
+          "quire_ci95": [
+            21.94,
+            50.39
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_identification_acc": "22/27 (81.5%, non-tie 22/27)"
+        }
+      },
+      "line_final": {
+        "n_folios": 27,
+        "n_quires": 7,
+        "hands": [
+          "1",
+          "2",
+          "4"
+        ],
+        "q": {
+          "mean_diff_pp": -12.53,
+          "folio_ci95": [
+            -21.32,
+            -5.72
+          ],
+          "quire_ci95": [
+            -25.57,
+            -0.85
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "14/27 (non-tie 14/17)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 12.47,
+          "folio_ci95": [
+            1.62,
+            24.47
+          ],
+          "quire_ci95": [
+            7.63,
+            29.92
+          ],
+          "p_perm_within_stratum": 0.016,
+          "folio_correct_direction": "16/27 (non-tie 16/24)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 25.0,
+          "folio_ci95": [
+            10.86,
+            40.0
+          ],
+          "quire_ci95": [
+            15.71,
+            44.05
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_identification_acc": "19/27 (70.4%, non-tie 19/26)"
+        }
+      }
+    }
+  },
+  "2_stability_by_hand": {
+    "H1": {
+      "any_pos": {
+        "n_folios": 19,
+        "n_quires": 6,
+        "hands": [
+          "1"
+        ],
+        "q": {
+          "mean_diff_pp": -13.91,
+          "folio_ci95": [
+            -17.31,
+            -10.54
+          ],
+          "quire_ci95": [
+            -15.97,
+            -2.93
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "17/19 (non-tie 17/17)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 16.67,
+          "folio_ci95": [
+            8.02,
+            25.53
+          ],
+          "quire_ci95": [
+            11.02,
+            36.71
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "15/19 (non-tie 15/18)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 30.58,
+          "folio_ci95": [
+            21.76,
+            39.28
+          ],
+          "quire_ci95": [
+            23.32,
+            42.57
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_identification_acc": "17/19 (89.5%, non-tie 17/18)"
+        }
+      },
+      "line_initial": {
+        "n_folios": 17,
+        "n_quires": 4,
+        "hands": [
+          "1"
+        ],
+        "q": {
+          "mean_diff_pp": -8.58,
+          "folio_ci95": [
+            -14.49,
+            -3.44
+          ],
+          "quire_ci95": [
+            -10.87,
+            0.0
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "8/17 (non-tie 8/8)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 19.43,
+          "folio_ci95": [
+            4.97,
+            33.91
+          ],
+          "quire_ci95": [
+            11.19,
+            75.0
+          ],
+          "p_perm_within_stratum": 0.012,
+          "folio_correct_direction": "12/17 (non-tie 12/17)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 28.01,
+          "folio_ci95": [
+            12.36,
+            42.88
+          ],
+          "quire_ci95": [
+            19.87,
+            75.0
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_identification_acc": "12/17 (70.6%, non-tie 12/17)"
+        }
+      },
+      "line_final": {
+        "n_folios": 19,
+        "n_quires": 6,
+        "hands": [
+          "1"
+        ],
+        "q": {
+          "mean_diff_pp": -10.34,
+          "folio_ci95": [
+            -23.27,
+            -2.39
+          ],
+          "quire_ci95": [
+            -33.33,
+            -0.68
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "7/19 (non-tie 7/8)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 12.35,
+          "folio_ci95": [
+            -1.93,
+            29.92
+          ],
+          "quire_ci95": [
+            4.29,
+            36.24
+          ],
+          "p_perm_within_stratum": 0.08,
+          "folio_correct_direction": "11/19 (non-tie 11/16)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 22.7,
+          "folio_ci95": [
+            4.86,
+            40.41
+          ],
+          "quire_ci95": [
+            12.8,
+            66.67
+          ],
+          "p_perm_within_stratum": 0.007,
+          "folio_identification_acc": "14/19 (73.7%, non-tie 14/17)"
+        }
+      }
+    },
+    "H2": {
+      "any_pos": {
+        "n_folios": 12,
+        "n_quires": 1,
+        "hands": [
+          "2"
+        ],
+        "q": {
+          "mean_diff_pp": -26.13,
+          "folio_ci95": [
+            -33.95,
+            -17.75
+          ],
+          "quire_ci95": [
+            -26.13,
+            -26.13
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "11/12 (non-tie 11/12)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 18.34,
+          "folio_ci95": [
+            7.73,
+            28.9
+          ],
+          "quire_ci95": [
+            18.34,
+            18.34
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "9/12 (non-tie 9/11)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 44.47,
+          "folio_ci95": [
+            29.26,
+            60.14
+          ],
+          "quire_ci95": [
+            44.47,
+            44.47
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_identification_acc": "11/12 (91.7%, non-tie 11/12)"
+        }
+      },
+      "line_initial": {
+        "n_folios": 12,
+        "n_quires": 1,
+        "hands": [
+          "2"
+        ],
+        "q": {
+          "mean_diff_pp": -24.57,
+          "folio_ci95": [
+            -33.02,
+            -14.95
+          ],
+          "quire_ci95": [
+            -24.57,
+            -24.57
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_correct_direction": "11/12 (non-tie 11/12)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 17.22,
+          "folio_ci95": [
+            5.2,
+            29.95
+          ],
+          "quire_ci95": [
+            17.22,
+            17.22
+          ],
+          "p_perm_within_stratum": 0.013,
+          "folio_correct_direction": "8/12 (non-tie 8/11)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 41.79,
+          "folio_ci95": [
+            25.14,
+            58.9
+          ],
+          "quire_ci95": [
+            41.79,
+            41.79
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_identification_acc": "11/12 (91.7%, non-tie 11/12)"
+        }
+      },
+      "line_final": {
+        "n_folios": 12,
+        "n_quires": 1,
+        "hands": [
+          "2"
+        ],
+        "q": {
+          "mean_diff_pp": -17.38,
+          "folio_ci95": [
+            -24.69,
+            -10.09
+          ],
+          "quire_ci95": [
+            -17.38,
+            -17.38
+          ],
+          "p_perm_within_stratum": 0.001,
+          "folio_correct_direction": "10/12 (non-tie 10/11)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 8.3,
+          "folio_ci95": [
+            -2.45,
+            20.02
+          ],
+          "quire_ci95": [
+            8.3,
+            8.3
+          ],
+          "p_perm_within_stratum": 0.188,
+          "folio_correct_direction": "7/12 (non-tie 7/11)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 25.68,
+          "folio_ci95": [
+            10.19,
+            42.33
+          ],
+          "quire_ci95": [
+            25.68,
+            25.68
+          ],
+          "p_perm_within_stratum": 0.0,
+          "folio_identification_acc": "9/12 (75.0%, non-tie 9/12)"
+        }
+      }
+    },
+    "H4": {
+      "any_pos": {
+        "n_folios": 6,
+        "n_quires": 2,
+        "hands": [
+          "4"
+        ],
+        "q": {
+          "mean_diff_pp": -4.16,
+          "folio_ci95": [
+            -9.64,
+            0.23
+          ],
+          "quire_ci95": [
+            -4.99,
+            0.0
+          ],
+          "p_perm_within_stratum": 0.034,
+          "folio_correct_direction": "2/6 (non-tie 2/3)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 17.73,
+          "folio_ci95": [
+            2.9,
+            34.37
+          ],
+          "quire_ci95": [
+            16.12,
+            18.05
+          ],
+          "p_perm_within_stratum": 0.021,
+          "folio_correct_direction": "5/6 (non-tie 5/6)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 21.89,
+          "folio_ci95": [
+            4.34,
+            38.41
+          ],
+          "quire_ci95": [
+            16.12,
+            23.04
+          ],
+          "p_perm_within_stratum": 0.005,
+          "folio_identification_acc": "5/6 (83.3%, non-tie 5/6)"
+        }
+      },
+      "line_initial": {
+        "n_folios": 6,
+        "n_quires": 2,
+        "hands": [
+          "4"
+        ],
+        "q": {
+          "mean_diff_pp": 2.2,
+          "folio_ci95": [
+            0.0,
+            6.61
+          ],
+          "quire_ci95": [
+            0.0,
+            2.64
+          ],
+          "p_perm_within_stratum": 0.223,
+          "folio_correct_direction": "0/6 (non-tie 0/1)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 35.36,
+          "folio_ci95": [
+            5.08,
+            65.12
+          ],
+          "quire_ci95": [
+            32.43,
+            50.0
+          ],
+          "p_perm_within_stratum": 0.054,
+          "folio_correct_direction": "5/6 (non-tie 5/6)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 33.16,
+          "folio_ci95": [
+            -1.37,
+            67.16
+          ],
+          "quire_ci95": [
+            29.79,
+            50.0
+          ],
+          "p_perm_within_stratum": 0.094,
+          "folio_identification_acc": "5/6 (83.3%, non-tie 5/6)"
+        }
+      },
+      "line_final": {
+        "n_folios": 4,
+        "n_quires": 1,
+        "hands": [
+          "4"
+        ],
+        "q": {
+          "mean_diff_pp": -3.96,
+          "folio_ci95": [
+            -17.12,
+            3.5
+          ],
+          "quire_ci95": [
+            -3.96,
+            -3.96
+          ],
+          "p_perm_within_stratum": 0.63,
+          "folio_correct_direction": "1/4 (non-tie 1/2)"
+        },
+        "no_chsh": {
+          "mean_diff_pp": 10.46,
+          "folio_ci95": [
+            2.87,
+            19.7
+          ],
+          "quire_ci95": [
+            10.46,
+            10.46
+          ],
+          "p_perm_within_stratum": 0.323,
+          "folio_correct_direction": "3/4 (non-tie 3/3)"
+        },
+        "combined_score_no_chsh_minus_q": {
+          "mean_diff_pp": 14.42,
+          "folio_ci95": [
+            -0.41,
+            35.27
+          ],
+          "quire_ci95": [
+            14.42,
+            14.42
+          ],
+          "p_perm_within_stratum": 0.202,
+          "folio_identification_acc": "2/4 (50.0%, non-tie 2/3)"
+        }
+      }
+    }
+  },
+  "3_stability_by_quire_ge3_folios": {
+    "Q_I": {
+      "n_folios": 5,
+      "n_quires": 1,
+      "hands": [
+        "4"
+      ],
+      "q": {
+        "mean_diff_pp": -4.99,
+        "folio_ci95": [
+          -11.57,
+          0.28
+        ],
+        "quire_ci95": [
+          -4.99,
+          -4.99
+        ],
+        "p_perm_within_stratum": 0.05,
+        "folio_correct_direction": "2/5 (non-tie 2/3)"
+      },
+      "no_chsh": {
+        "mean_diff_pp": 18.05,
+        "folio_ci95": [
+          -1.69,
+          41.64
+        ],
+        "quire_ci95": [
+          18.05,
+          18.05
+        ],
+        "p_perm_within_stratum": 0.024,
+        "folio_correct_direction": "4/5 (non-tie 4/5)"
+      },
+      "combined_score_no_chsh_minus_q": {
+        "mean_diff_pp": 23.04,
+        "folio_ci95": [
+          2.22,
+          42.87
+        ],
+        "quire_ci95": [
+          23.04,
+          23.04
+        ],
+        "p_perm_within_stratum": 0.004,
+        "folio_identification_acc": "4/5 (80.0%, non-tie 4/5)"
+      }
+    },
+    "Q_M": {
+      "n_folios": 12,
+      "n_quires": 1,
+      "hands": [
+        "2"
+      ],
+      "q": {
+        "mean_diff_pp": -26.13,
+        "folio_ci95": [
+          -34.51,
+          -16.76
+        ],
+        "quire_ci95": [
+          -26.13,
+          -26.13
+        ],
+        "p_perm_within_stratum": 0.0,
+        "folio_correct_direction": "11/12 (non-tie 11/12)"
+      },
+      "no_chsh": {
+        "mean_diff_pp": 18.34,
+        "folio_ci95": [
+          7.09,
+          28.99
+        ],
+        "quire_ci95": [
+          18.34,
+          18.34
+        ],
+        "p_perm_within_stratum": 0.0,
+        "folio_correct_direction": "9/12 (non-tie 9/11)"
+      },
+      "combined_score_no_chsh_minus_q": {
+        "mean_diff_pp": 44.47,
+        "folio_ci95": [
+          29.97,
+          57.52
+        ],
+        "quire_ci95": [
+          44.47,
+          44.47
+        ],
+        "p_perm_within_stratum": 0.0,
+        "folio_identification_acc": "11/12 (91.7%, non-tie 11/12)"
+      }
+    },
+    "Q_O": {
+      "n_folios": 6,
+      "n_quires": 1,
+      "hands": [
+        "1"
+      ],
+      "q": {
+        "mean_diff_pp": -16.38,
+        "folio_ci95": [
+          -20.41,
+          -12.45
+        ],
+        "quire_ci95": [
+          -16.38,
+          -16.38
+        ],
+        "p_perm_within_stratum": 0.0,
+        "folio_correct_direction": "6/6 (non-tie 6/6)"
+      },
+      "no_chsh": {
+        "mean_diff_pp": 19.14,
+        "folio_ci95": [
+          2.19,
+          33.04
+        ],
+        "quire_ci95": [
+          19.14,
+          19.14
+        ],
+        "p_perm_within_stratum": 0.0,
+        "folio_correct_direction": "5/6 (non-tie 5/6)"
+      },
+      "combined_score_no_chsh_minus_q": {
+        "mean_diff_pp": 35.52,
+        "folio_ci95": [
+          20.33,
+          50.42
+        ],
+        "quire_ci95": [
+          35.52,
+          35.52
+        ],
+        "p_perm_within_stratum": 0.0,
+        "folio_identification_acc": "6/6 (100.0%, non-tie 6/6)"
+      }
+    },
+    "Q_S": {
+      "n_folios": 9,
+      "n_quires": 1,
+      "hands": [
+        "1"
+      ],
+      "q": {
+        "mean_diff_pp": -16.49,
+        "folio_ci95": [
+          -20.16,
+          -12.7
+        ],
+        "quire_ci95": [
+          -16.49,
+          -16.49
+        ],
+        "p_perm_within_stratum": 0.0,
+        "folio_correct_direction": "9/9 (non-tie 9/9)"
+      },
+      "no_chsh": {
+        "mean_diff_pp": 9.38,
+        "folio_ci95": [
+          -2.34,
+          21.76
+        ],
+        "quire_ci95": [
+          9.38,
+          9.38
+        ],
+        "p_perm_within_stratum": 0.058,
+        "folio_correct_direction": "7/9 (non-tie 7/9)"
+      },
+      "combined_score_no_chsh_minus_q": {
+        "mean_diff_pp": 25.87,
+        "folio_ci95": [
+          12.6,
+          37.59
+        ],
+        "quire_ci95": [
+          25.87,
+          25.87
+        ],
+        "p_perm_within_stratum": 0.0,
+        "folio_identification_acc": "8/9 (88.9%, non-tie 8/9)"
+      }
+    }
+  }
+}

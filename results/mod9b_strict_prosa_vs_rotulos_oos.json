@@ -1,0 +1,109 @@
+{
+  "task": "Strict Prosa vs Rotulos (L*) OOS Generalization",
+  "by_held_out_hand": {
+    "test_H1": {
+      "n_test_prose": 112,
+      "n_test_labels": 18,
+      "cond1_exclude_Hand": {
+        "n_train": 88,
+        "n_train_prose": 62,
+        "n_train_labels": 26,
+        "AUC": 0.996,
+        "p_perm": 0.0
+      },
+      "cond2_exclude_Hand_and_Quires": {
+        "n_train": 60,
+        "n_train_prose": 35,
+        "n_train_labels": 25,
+        "AUC": 0.998,
+        "p_perm": 0.0
+      },
+      "cond3_exclude_Hand_Quires_and_Sections": {
+        "n_train": 46,
+        "n_train_prose": 24,
+        "n_train_labels": 22,
+        "AUC": 0.9906,
+        "p_perm": 0.0
+      },
+      "baseline_Hand_plus_Quire_only_AUC": 0.6726
+    },
+    "test_H2": {
+      "n_test_prose": 46,
+      "n_test_labels": 11,
+      "cond1_exclude_Hand": {
+        "n_train": 161,
+        "n_train_prose": 128,
+        "n_train_labels": 33,
+        "AUC": 0.9881,
+        "p_perm": 0.0
+      },
+      "cond2_exclude_Hand_and_Quires": {
+        "n_train": 116,
+        "n_train_prose": 84,
+        "n_train_labels": 32,
+        "AUC": 0.9862,
+        "p_perm": 0.0
+      },
+      "cond3_exclude_Hand_Quires_and_Sections": {
+        "n_train": 48,
+        "n_train_prose": 21,
+        "n_train_labels": 27,
+        "AUC": 0.9368,
+        "p_perm": 0.0
+      },
+      "baseline_Hand_plus_Quire_only_AUC": 0.7174
+    },
+    "test_H4": {
+      "n_test_prose": 9,
+      "n_test_labels": 14,
+      "cond1_exclude_Hand": {
+        "n_train": 195,
+        "n_train_prose": 165,
+        "n_train_labels": 30,
+        "AUC": 0.8571,
+        "p_perm": 0.003
+      },
+      "cond2_exclude_Hand_and_Quires": {
+        "n_train": 195,
+        "n_train_prose": 165,
+        "n_train_labels": 30,
+        "AUC": 0.8571,
+        "p_perm": 0.002
+      },
+      "cond3_exclude_Hand_Quires_and_Sections": {
+        "n_train": 191,
+        "n_train_prose": 162,
+        "n_train_labels": 29,
+        "AUC": 0.8571,
+        "p_perm": 0.0
+      },
+      "baseline_Hand_plus_Quire_only_AUC": 0.5
+    },
+    "test_H5": {
+      "n_test_prose": 7,
+      "n_test_labels": 1,
+      "cond1_exclude_Hand": {
+        "n_train": 210,
+        "n_train_prose": 167,
+        "n_train_labels": 43,
+        "AUC": 1.0,
+        "p_perm": 0.124
+      },
+      "cond2_exclude_Hand_and_Quires": {
+        "n_train": 197,
+        "n_train_prose": 155,
+        "n_train_labels": 42,
+        "AUC": 1.0,
+        "p_perm": 0.107
+      },
+      "cond3_exclude_Hand_Quires_and_Sections": {
+        "n_train": 86,
+        "n_train_prose": 47,
+        "n_train_labels": 39,
+        "AUC": 0.7143,
+        "p_perm": 0.364
+      },
+      "baseline_Hand_plus_Quire_only_AUC": 0.7857
+    }
+  }
+}

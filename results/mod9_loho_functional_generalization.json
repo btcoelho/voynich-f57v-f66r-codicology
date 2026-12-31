@@ -1,0 +1,79 @@
+{
+  "target_hands": [
+    "H1",
+    "H2",
+    "H4",
+    "H5"
+  ],
+  "n_total_units_ge5tok": 228,
+  "loho_by_held_out_hand": {
+    "test_H1": {
+      "n_test_units": 128,
+      "n_prose": 112,
+      "n_nonprose": 16,
+      "morph_terminal_AUC": 0.9855,
+      "morph_terminal_bal_acc": 0.8839,
+      "p_perm_auc": 0.0,
+      "hand_centered_AUC": 0.9888,
+      "hand_centered_bal_acc": 0.9062,
+      "vocab_disjoint_0pct_overlap_AUC": 0.9816,
+      "same_section_trained_AUC": 0.9587,
+      "baseline_quire_only_AUC": 0.6317,
+      "baseline_section_only_AUC": 0.9015,
+      "baseline_hand_only_AUC": 0.5
+    },
+    "test_H2": {
+      "n_test_units": 57,
+      "n_prose": 46,
+      "n_nonprose": 11,
+      "morph_terminal_AUC": 0.9387,
+      "morph_terminal_bal_acc": 0.8636,
+      "p_perm_auc": 0.0,
+      "hand_centered_AUC": 0.9289,
+      "hand_centered_bal_acc": 0.8528,
+      "vocab_disjoint_0pct_overlap_AUC": 0.9684,
+      "same_section_trained_AUC": 0.9111,
+      "baseline_quire_only_AUC": 0.7174,
+      "baseline_section_only_AUC": 0.7233,
+      "baseline_hand_only_AUC": 0.5
+    },
+    "test_H4": {
+      "n_test_units": 35,
+      "n_prose": 9,
+      "n_nonprose": 26,
+      "morph_terminal_AUC": 0.8803,
+      "morph_terminal_bal_acc": 0.7714,
+      "p_perm_auc": 0.0,
+      "hand_centered_AUC": 0.8761,
+      "hand_centered_bal_acc": 0.5,
+      "vocab_disjoint_0pct_overlap_AUC": 0.8889,
+      "same_section_trained_AUC": 0.3889,
+      "baseline_quire_only_AUC": 0.5,
+      "baseline_section_only_AUC": 0.3932,
+      "baseline_hand_only_AUC": 0.5
+    },
+    "test_H5": {
+      "n_test_units": 8,
+      "n_prose": 7,
+      "n_nonprose": 1,
+      "morph_terminal_AUC": 1.0,
+      "morph_terminal_bal_acc": 1.0,
+      "p_perm_auc": 0.097,
+      "hand_centered_AUC": 1.0,
+      "hand_centered_bal_acc": 1.0,
+      "vocab_disjoint_0pct_overlap_AUC": 1.0,
+      "same_section_trained_AUC": 1.0,
+      "baseline_quire_only_AUC": 0.7857,
+      "baseline_section_only_AUC": 0.9286,
+      "baseline_hand_only_AUC": 0.5
+    }
+  },
+  "mean_AUC_across_4_hands": {
+    "morph_terminal": 0.9511,
+    "hand_centered": 0.9485,
+    "vocab_disjoint": 0.9597,
+    "quire_only_baseline": 0.6587,
+    "section_only_baseline": 0.7367,
+    "hand_only_baseline": 0.5
+  }
+}
