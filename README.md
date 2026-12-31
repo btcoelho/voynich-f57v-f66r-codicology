@@ -136,6 +136,10 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
 10. **Module 3F — Glyph-Level Visual Audit: Intrinsic Shape vs. Calligraphy vs. Spatial Density ([`scripts/exp_mod3f_glyph_level_visual_audit.py`](scripts/exp_mod3f_glyph_level_visual_audit.py), [`results/mod3f_glyph_visual_audit.json`](results/mod3f_glyph_visual_audit.json)):**
    - **Intrinsic glyph shape (`A`) dominates** (solidity, H/V symmetry, circularity, curvature, enclosed loops — 0% size, thickness, or density): **`AUC = 0.8027`** (`Leave-Folios-Out`) and **`AUC = 0.7905`** (`Leave-Quires-Out`), outperforming spatial density (`C`: `0.7527` / `0.6986`), while **calligraphy/stroke thickness (`B`) is near chance** (`AUC = 0.5797` / `0.4554`; stroke thickness is constant `1.25` vs. `1.23`).
    - Diagram glyphs show lower solidity (`0.4277` vs. `0.4827`) and lower H/V symmetry (`0.4695 / 0.4677` vs. `0.5551 / 0.5376`), and within **Hand 2** alone, moving from prose to mixed pages lowers solidity (`0.4927 → 0.4675`) and circularity (`0.6069 → 0.5020`).
+11. **Module 3F.1 — Component-Level Line Segmentation & Strict Controls ([`scripts/exp_mod3f1_line_seg_and_extract.py`](scripts/exp_mod3f1_line_seg_and_extract.py), [`scripts/exp_mod3f1_statistical_audit.py`](scripts/exp_mod3f1_statistical_audit.py), [`results/mod3f1_results.json`](results/mod3f1_results.json)):**
+   - **Independent line-structure segmentation (0% EVA):** Extracted **`119,412` individual components** across `176` folios (`95,568` prose, `21,162` mixed, `2,682` diagram) using local blue-channel/saturation parchment normalization and curve/line chaining (~90–95% visual recall on `f1v`, `f66r`, `f71r`, `f75r`).
+   - **Blind `Leave-Quires-Out` (`18` quires) & size-matched controls:** Using only `7` intrinsic shape features (`aspect`, `solidity`, `circularity`, `curvature`, `hole`, `h_sym`, `v_sym`) with hierarchical folio weights, **pure prose vs. diagram** achieves `AUC = 0.9203` (all `119,412` components, `95% CI [0.7315, 1.0000]`), **`AUC = 0.9149`** (size-matched `bh 8–16, bw 6–16`, `41,425` components, `95% CI [0.7044, 1.0000]`), and `AUC = 0.9203` (`seg_conf ≥ 0.75`). In a `1,000`-iteration **quire-cluster bootstrap** (resampling the `18` quires with replacement while keeping all folios of each quire grouped together), `0/1,000` resamples yielded `Diagram − Prose ≤ 0` (**`p < 0.001`**).
+   - **Methodological scope & caveats:** (a) The independent unit is the folio/quire, and only **`5`** single-folio diagram pages exist in this PDF subset, explaining the wide CIs and precluding generalization to all manuscript diagrams (many are multi-folio foldouts); (b) all three `rho` 95% CIs include zero (`[-0.123, +0.296]`, `[-0.077, +0.449]`, `[-0.078, +0.315]`), so **visual component shapes do NOT confirm a monotonic 3-class ordinal gradient**—they distinguish the extremes (pure prose vs. diagram); (c) the size-matched **Hand 2** comparison (`28` prose vs. `12` mixed folios) is complementary evidence (`prose vs. mixed`), not a full within-hand validation of `prose vs. diagram`.
 
 ---
 
@@ -175,6 +179,8 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_mod3d_visual_image_audit.py
    python3 scripts/exp_mod3e_visual_segmentation_audit.py
    python3 scripts/exp_mod3f_glyph_level_visual_audit.py
+   python3 scripts/exp_mod3f1_line_seg_and_extract.py
+   python3 scripts/exp_mod3f1_statistical_audit.py
    ```
 
 ## Author & Acknowledgments
