@@ -1,0 +1,234 @@
+{
+  "4A_variance_partition_EVA_loci": {
+    "start_q": {
+      "R2_Hand_only": 0.19,
+      "R2_Function_only": 0.2755,
+      "R2_Hand_plus_Function": 0.3463,
+      "Unique_Function_given_Hand": 0.1563,
+      "Unique_Hand_given_Function": 0.0708,
+      "Shared_Confounded": 0.1192
+    },
+    "has_chsh": {
+      "R2_Hand_only": 0.0792,
+      "R2_Function_only": 0.1479,
+      "R2_Hand_plus_Function": 0.1867,
+      "Unique_Function_given_Hand": 0.1075,
+      "Unique_Hand_given_Function": 0.0388,
+      "Shared_Confounded": 0.0404
+    },
+    "end_ary": {
+      "R2_Hand_only": 0.0309,
+      "R2_Function_only": 0.1934,
+      "R2_Hand_plus_Function": 0.1823,
+      "Unique_Function_given_Hand": 0.1514,
+      "Unique_Hand_given_Function": -0.0111,
+      "Shared_Confounded": 0.042
+    },
+    "len_1": {
+      "R2_Hand_only": -0.0297,
+      "R2_Function_only": 0.0241,
+      "R2_Hand_plus_Function": 0.007,
+      "Unique_Function_given_Hand": 0.0367,
+      "Unique_Hand_given_Function": -0.0171,
+      "Shared_Confounded": -0.0126
+    },
+    "mean_len": {
+      "R2_Hand_only": -0.0285,
+      "R2_Function_only": -0.0299,
+      "R2_Hand_plus_Function": -0.0662,
+      "Unique_Function_given_Hand": -0.0377,
+      "Unique_Hand_given_Function": -0.0363,
+      "Shared_Confounded": 0.0078
+    }
+  },
+  "4A_variance_partition_Visual_folios": {
+    "solidity": {
+      "R2_Hand_only": 0.0392,
+      "R2_Function_only": 0.0597,
+      "R2_Hand_plus_Function": 0.0839,
+      "Unique_Function_given_Hand": 0.0447,
+      "Unique_Hand_given_Function": 0.0242,
+      "Shared_Confounded": 0.015
+    },
+    "h_sym": {
+      "R2_Hand_only": 0.1614,
+      "R2_Function_only": 0.1209,
+      "R2_Hand_plus_Function": 0.1952,
+      "Unique_Function_given_Hand": 0.0338,
+      "Unique_Hand_given_Function": 0.0743,
+      "Shared_Confounded": 0.0871
+    },
+    "v_sym": {
+      "R2_Hand_only": 0.0152,
+      "R2_Function_only": 0.0718,
+      "R2_Hand_plus_Function": 0.0509,
+      "Unique_Function_given_Hand": 0.0357,
+      "Unique_Hand_given_Function": -0.0209,
+      "Shared_Confounded": 0.0361
+    },
+    "circularity": {
+      "R2_Hand_only": 0.0397,
+      "R2_Function_only": 0.043,
+      "R2_Hand_plus_Function": 0.1093,
+      "Unique_Function_given_Hand": 0.0696,
+      "Unique_Hand_given_Function": 0.0663,
+      "Shared_Confounded": -0.0266
+    },
+    "hole": {
+      "R2_Hand_only": 0.2888,
+      "R2_Function_only": 0.0598,
+      "R2_Hand_plus_Function": 0.3545,
+      "Unique_Function_given_Hand": 0.0657,
+      "Unique_Hand_given_Function": 0.2947,
+      "Shared_Confounded": -0.0059
+    },
+    "thickness": {
+      "R2_Hand_only": -0.0737,
+      "R2_Function_only": -0.0368,
+      "R2_Hand_plus_Function": -0.0638,
+      "Unique_Function_given_Hand": 0.0099,
+      "Unique_Hand_given_Function": -0.027,
+      "Shared_Confounded": -0.0467
+    },
+    "bh": {
+      "R2_Hand_only": 0.0787,
+      "R2_Function_only": -0.0051,
+      "R2_Hand_plus_Function": 0.0765,
+      "Unique_Function_given_Hand": -0.0022,
+      "Unique_Hand_given_Function": 0.0816,
+      "Shared_Confounded": -0.0029
+    }
+  },
+  "4B_same_function_prose_across_hands": {
+    "Prose_H1": {
+      "n_folios": 88,
+      "solidity": 0.4673,
+      "h_sym": 0.5413,
+      "v_sym": 0.526,
+      "circularity": 0.5598,
+      "hole": 0.4514,
+      "thickness": 1.2753,
+      "bh": 11.2873
+    },
+    "Prose_H2": {
+      "n_folios": 28,
+      "solidity": 0.4691,
+      "h_sym": 0.524,
+      "v_sym": 0.5134,
+      "circularity": 0.5792,
+      "hole": 0.4522,
+      "thickness": 1.2695,
+      "bh": 11.0663
+    },
+    "Prose_H3": {
+      "n_folios": 26,
+      "solidity": 0.4846,
+      "h_sym": 0.5636,
+      "v_sym": 0.5297,
+      "circularity": 0.5381,
+      "hole": 0.5824,
+      "thickness": 1.2647,
+      "bh": 10.5842
+    },
+    "Prose_H5": {
+      "n_folios": 5,
+      "solidity": 0.4636,
+      "h_sym": 0.5024,
+      "v_sym": 0.5133,
+      "circularity": 0.6076,
+      "hole": 0.3672,
+      "thickness": 1.2328,
+      "bh": 10.9336
+    }
+  },
+  "4B_same_hand_across_functions": {
+    "H1_Prose_0": {
+      "n_folios": 88,
+      "solidity": 0.4673,
+      "h_sym": 0.5413,
+      "v_sym": 0.526,
+      "circularity": 0.5598,
+      "hole": 0.4514,
+      "thickness": 1.2753,
+      "bh": 11.2873
+    },
+    "H1_Mixed_1": {
+      "n_folios": 9,
+      "solidity": 0.4486,
+      "h_sym": 0.5111,
+      "v_sym": 0.5021,
+      "circularity": 0.554,
+      "hole": 0.4495,
+      "thickness": 1.2667,
+      "bh": 11.7392
+    },
+    "H1_Diag_2": {
+      "n_folios": 1,
+      "solidity": 0.413,
+      "h_sym": 0.4335,
+      "v_sym": 0.4426,
+      "circularity": 0.5551,
+      "hole": 0.3418,
+      "thickness": 1.2103,
+      "bh": 11.5717
+    },
+    "H2_Prose_0": {
+      "n_folios": 28,
+      "solidity": 0.4691,
+      "h_sym": 0.524,
+      "v_sym": 0.5134,
+      "circularity": 0.5792,
+      "hole": 0.4522,
+      "thickness": 1.2695,
+      "bh": 11.0663
+    },
+    "H2_Mixed_1": {
+      "n_folios": 12,
+      "solidity": 0.4576,
+      "h_sym": 0.5333,
+      "v_sym": 0.5082,
+      "circularity": 0.5083,
+      "hole": 0.5863,
+      "thickness": 1.2266,
+      "bh": 11.2018
+    }
+  },
+  "4C_residual_function_after_EVA_and_Hand": {
+    "solidity": {
+      "R2_EVA_only": -0.0016,
+      "R2_EVA_plus_Hand": 0.062,
+      "R2_EVA_plus_Hand_plus_Func": 0.0935,
+      "Unique_Func_given_EVA_Hand": 0.0315
+    },
+    "h_sym": {
+      "R2_EVA_only": 0.0656,
+      "R2_EVA_plus_Hand": 0.1879,
+      "R2_EVA_plus_Hand_plus_Func": 0.2179,
+      "Unique_Func_given_EVA_Hand": 0.03
+    },
+    "v_sym": {
+      "R2_EVA_only": 0.0569,
+      "R2_EVA_plus_Hand": 0.0566,
+      "R2_EVA_plus_Hand_plus_Func": 0.0835,
+      "Unique_Func_given_EVA_Hand": 0.0269
+    },
+    "circularity": {
+      "R2_EVA_only": 0.1068,
+      "R2_EVA_plus_Hand": 0.1354,
+      "R2_EVA_plus_Hand_plus_Func": 0.1588,
+      "Unique_Func_given_EVA_Hand": 0.0234
+    },
+    "hole": {
+      "R2_EVA_only": 0.2122,
+      "R2_EVA_plus_Hand": 0.3907,
+      "R2_EVA_plus_Hand_plus_Func": 0.4197,
+      "Unique_Func_given_EVA_Hand": 0.029
+    },
+    "thickness": {
+      "R2_EVA_only": -0.0068,
+      "R2_EVA_plus_Hand": -0.0816,
+      "R2_EVA_plus_Hand_plus_Func": -0.0779,
+      "Unique_Func_given_EVA_Hand": 0.0037
+    }
+  }
+}

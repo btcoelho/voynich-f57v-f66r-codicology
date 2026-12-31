@@ -140,6 +140,10 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
    - **Independent line-structure segmentation (0% EVA):** Extracted **`119,412` individual components** across `176` folios (`95,568` prose, `21,162` mixed, `2,682` diagram) using local blue-channel/saturation parchment normalization and curve/line chaining (~90–95% visual recall on `f1v`, `f66r`, `f71r`, `f75r`).
    - **Blind `Leave-Quires-Out` (`18` quires) & size-matched controls:** Using only `7` intrinsic shape features (`aspect`, `solidity`, `circularity`, `curvature`, `hole`, `h_sym`, `v_sym`) with hierarchical folio weights, **pure prose vs. diagram** achieves `AUC = 0.9203` (all `119,412` components, `95% CI [0.7315, 1.0000]`), **`AUC = 0.9149`** (size-matched `bh 8–16, bw 6–16`, `41,425` components, `95% CI [0.7044, 1.0000]`), and `AUC = 0.9203` (`seg_conf ≥ 0.75`). In a `1,000`-iteration **quire-cluster bootstrap** (resampling the `18` quires with replacement while keeping all folios of each quire grouped together), `0/1,000` resamples yielded `Diagram − Prose ≤ 0` (**`p < 0.001`**).
    - **Methodological scope & caveats:** (a) The independent unit is the folio/quire, and only **`5`** single-folio diagram pages exist in this PDF subset, explaining the wide CIs and precluding generalization to all manuscript diagrams (many are multi-folio foldouts); (b) all three `rho` 95% CIs include zero (`[-0.123, +0.296]`, `[-0.077, +0.449]`, `[-0.078, +0.315]`), so **visual component shapes do NOT confirm a monotonic 3-class ordinal gradient**—they distinguish the extremes (pure prose vs. diagram); (c) the size-matched **Hand 2** comparison (`28` prose vs. `12` mixed folios) is complementary evidence (`prose vs. mixed`), not a full within-hand validation of `prose vs. diagram`.
+12. **Modules 4 & 4B — Variance Decomposition & Audit: Sign Design vs. Scribe Execution vs. Graphic Function ([`scripts/exp_mod4_variance_decomposition.py`](scripts/exp_mod4_variance_decomposition.py), [`scripts/exp_mod4b_audit.py`](scripts/exp_mod4b_audit.py), [`results/mod4_variance_decomposition.json`](results/mod4_variance_decomposition.json), [`results/mod4b_audit.json`](results/mod4b_audit.json)):**
+   - **EVA Morphology (`307` loci):** Graphic Function accounts for larger unique out-of-sample $R^2$ than Hand on `start_q` (`+0.1563` vs. `+0.0708`), `has_chsh` (`+0.1075` vs. `+0.0388`), and `end_ary` (`+0.1514` vs. `-0.0111`). However, **class-exclusion sensitivity** shows this effect is **not transversal across all 4 classes**: excluding `C` or `R` preserves/increases $\Delta R^2$ (`+0.147` to `+0.212`), whereas excluding `P` (`n = 76`) or `L` (`n = 269`) collapses $\Delta R^2$ to `~0` (`-0.062` to `+0.018`), proving it is driven specifically by the **`Prose (P) ↔ Labels (L)`** polarity.
+   - **Visual Glyphs (`175` folios):** Scribe Hand dominates closed loops (`hole`: unique Hand `+0.2947` LFO, `+0.1654` after `EVA+Func`) and glyph height (`bh`: `+0.0816`), while stroke `thickness` is invariant (`1.21–1.28` px, $R^2 \le 0$).
+   - **No significant visual residual after `EVA + Hand`:** The apparent `+2.35%–3.15%` visual residual of Graphic Function (`4C`) **crosses zero in `1,000` folio/quire bootstraps** (`solidity`: `[-0.0351, +0.0996]`, $p = 0.187$ LFO; `LQO` $p = 0.094–0.583$) and drops by half (`0.0315 → 0.0152`) when dropping the single influential folio `f57v`. Observation levels (`307` loci, `175` folios, `18` quires, `1` folio `f57v` in Hand 1) are kept strictly distinct.
 
 ---
 
@@ -181,6 +185,8 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_mod3f_glyph_level_visual_audit.py
    python3 scripts/exp_mod3f1_line_seg_and_extract.py
    python3 scripts/exp_mod3f1_statistical_audit.py
+   python3 scripts/exp_mod4_variance_decomposition.py
+   python3 scripts/exp_mod4b_audit.py
    ```
 
 ## Author & Acknowledgments
