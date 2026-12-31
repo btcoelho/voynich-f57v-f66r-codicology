@@ -167,6 +167,10 @@ To contextualize `f57v` and `f66r` against the entire manuscript (`226` folios, 
    - **Matched by Hand & size:** Within **Hand 2**, `f76r` (`100.0%` 1-char) contrasts sharply with Hand 2's cosmological diagram `f86v4` (`13.3%` 1-char); across `14` size-matched diagrams (`9–30` tokens), mean 1-char is `28.0%` (vs. `93.3–100.0%`).
    - **Held-out folios (`n=16` with `1–4` tokens):** `prose >= 15` (`50.6%`) exceeds `prose < 15` (`22.6%`) by `+28.0 pp`, though underpowered (`p = 0.1234`).
    - **`f76r` vs. `f75v`:** `f76r` shares all 5 markers of the `f49v/f66r` apparatus (`$X`, `@NNN;`, no figurative labels, `k,t,p,f` gallows in `L0`, depressed `pred_ord`), whereas **`f75v` is a hybrid bridge** (`100%` 1-char `L0` + `66.7%` `d,o,r,s`, but no `$X`, no `@NNN;`, `0%` gallows, normal `pred_ord = 0.7835`, and `27` `Ln/Lt` nymph labels).
+19. **Module 7 — Integrated Final Test: Blind Prediction, Function Controls & Spatial Analysis ([`scripts/exp_mod7_integrated_documentary_test.py`](scripts/exp_mod7_integrated_documentary_test.py), [`results/mod7_integrated_documentary_test.json`](results/mod7_integrated_documentary_test.json)):**
+   - **Blind out-of-sample prediction (trained strictly on `{f49v, f66r, f76r}`, no threshold retuning):** **Fails** both forward (`documentary layout → 1-char regime`: `AUC = 0.5385`, `n=38`; `doc_score >= 3` selects `24` folios of which `23/24` have `0` `L0` signs) and reverse (`pct_1char >= 80% → extensive prose`: `AUC = 0.6333`, precision `0.50` = `f75v` hit, `f57v` false positive).
+   - **4-class function controls:** Descriptively, Marginal Apparatus (`n=3`: `97.8%` 1-char, `mean_nonp_len = 1.65`, `100%` `$X`, `pred_ord = 0.5873`) separates cleanly from Diagrammatic Rings/Labels (`n=28`: `35.1%` 1-char, `5.14`, `pred_ord = 1.3998`), Balneological Labels (`n=10`: `5.84`, `0.0%` `$X`), and Pure Extensive Prose (`n=48`: `2.1%` `$X`, `0` `nonp_12`).
+   - **Spatial & sequential organization:** `f66r` (`n=30`) is a contiguous vertical block (`step1_frac = 0.862`, `mean_step = 1.14`), whereas `f49v` (`20`), `f76r` (`9`), and `f75v` (`6`) are spaced marginal entries (`step1_frac = 0.0–0.20`, `mean_step = 1.80–4.12`). None of the four sequences exhibits above-chance adjacent repeats or lag `1–3` periodicity (`p = 0.0896–0.5226`).
 
 ---
 
@@ -217,6 +221,7 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
    python3 scripts/exp_mod6b_opening_organization.py
    python3 scripts/exp_mod6c_repertoire_and_context.py
    python3 scripts/exp_mod6d_robustness_checks.py
+   python3 scripts/exp_mod7_integrated_documentary_test.py
    ```
 
 ## Author & Acknowledgments

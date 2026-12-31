@@ -1,0 +1,548 @@
+{
+  "component1_blind_prediction": {
+    "training_folios": [
+      "f49v",
+      "f66r",
+      "f76r"
+    ],
+    "held_out_total": 223,
+    "forward_doc_to_1char_on_ho_with_12": {
+      "n_folios": 38,
+      "n_1char_dominant_ge50": 13,
+      "auc_doc_score_4pt": 0.5385,
+      "doc_strict_4of4_matches_in_all_223": [
+        "f1r"
+      ],
+      "doc_score_ge3_matches_in_all_223_n": 24,
+      "doc_score_ge3_matches": [
+        [
+          "f1r",
+          "A",
+          "1",
+          "T",
+          28,
+          true,
+          3,
+          0,
+          0,
+          null
+        ],
+        [
+          "f1v",
+          "A",
+          "1",
+          "H",
+          10,
+          true,
+          1,
+          0,
+          0,
+          null
+        ],
+        [
+          "f4r",
+          "A",
+          "1",
+          "H",
+          13,
+          true,
+          1,
+          0,
+          0,
+          null
+        ],
+        [
+          "f17r",
+          "C",
+          "1",
+          "H",
+          12,
+          true,
+          1,
+          0,
+          0,
+          null
+        ],
+        [
+          "f20r",
+          "C",
+          "1",
+          "H",
+          13,
+          true,
+          1,
+          0,
+          0,
+          null
+        ],
+        [
+          "f32r",
+          "D",
+          "1",
+          "H",
+          19,
+          true,
+          1,
+          0,
+          0,
+          null
+        ],
+        [
+          "f58r",
+          "H",
+          "3",
+          "S",
+          41,
+          false,
+          1,
+          0,
+          0,
+          null
+        ],
+        [
+          "f58v",
+          "H",
+          "3",
+          "S",
+          39,
+          false,
+          3,
+          0,
+          0,
+          null
+        ],
+        [
+          "f67r2",
+          "I",
+          "4",
+          "A",
+          35,
+          false,
+          1,
+          0,
+          9,
+          55.6
+        ],
+        [
+          "f76v",
+          "M",
+          "2",
+          "B",
+          41,
+          false,
+          1,
+          0,
+          0,
+          null
+        ],
+        [
+          "f78v",
+          "M",
+          "2",
+          "B",
+          32,
+          false,
+          2,
+          0,
+          0,
+          null
+        ],
+        [
+          "f85r1",
+          "N",
+          "2",
+          "T",
+          35,
+          false,
+          1,
+          0,
+          0,
+          null
+        ],
+        [
+          "f86v6",
+          "N",
+          "2",
+          "T",
+          45,
+          false,
+          4,
+          0,
+          0,
+          null
+        ],
+        [
+          "f86v3",
+          "N",
+          "2",
+          "C",
+          36,
+          false,
+          2,
+          0,
+          0,
+          null
+        ],
+        [
+          "f104v",
+          "T",
+          "3",
+          "S",
+          44,
+          false,
+          3,
+          0,
+          0,
+          null
+        ],
+        [
+          "f105r",
+          "T",
+          "3",
+          "S",
+          37,
+          false,
+          2,
+          0,
+          0,
+          null
+        ],
+        [
+          "f111r",
+          "T",
+          "3",
+          "S",
+          54,
+          false,
+          2,
+          0,
+          0,
+          null
+        ],
+        [
+          "f112r",
+          "T",
+          "3",
+          "S",
+          45,
+          false,
+          1,
+          0,
+          0,
+          null
+        ],
+        [
+          "f112v",
+          "T",
+          "3",
+          "S",
+          47,
+          false,
+          1,
+          0,
+          0,
+          null
+        ],
+        [
+          "f113r",
+          "T",
+          "3",
+          "S",
+          51,
+          false,
+          1,
+          0,
+          0,
+          null
+        ],
+        [
+          "f113v",
+          "T",
+          "3",
+          "S",
+          49,
+          false,
+          2,
+          0,
+          0,
+          null
+        ],
+        [
+          "f114r",
+          "T",
+          "3",
+          "S",
+          45,
+          false,
+          1,
+          0,
+          0,
+          null
+        ],
+        [
+          "f114v",
+          "T",
+          "3",
+          "S",
+          41,
+          false,
+          1,
+          0,
+          0,
+          null
+        ],
+        [
+          "f115r",
+          "T",
+          "@",
+          "S",
+          45,
+          false,
+          1,
+          0,
+          0,
+          null
+        ]
+      ]
+    },
+    "reverse_1char_to_ext_prose_on_ho_ge3_12": {
+      "n_folios": 28,
+      "n_ext_prose_ge20": 3,
+      "auc_pct_1char": 0.6333,
+      "rule_pct1ch_ge80_predicted": [
+        [
+          "f57v",
+          "C",
+          0,
+          114,
+          93.9
+        ],
+        [
+          "f75v",
+          "B",
+          37,
+          6,
+          100.0
+        ]
+      ],
+      "precision": 0.5
+    }
+  },
+  "component2_function_controls": {
+    "Class1_Pure_Extensive_Prose": {
+      "n": 48,
+      "mean_prose_lines": 39.8,
+      "mean_wpl": 8.61,
+      "mean_paragraphs": 7.98,
+      "pct_has_X": 2.1,
+      "mean_rare_signs": 0.79,
+      "mean_pred_ord": 0.7652,
+      "n_with_12_tokens": 0,
+      "mean_pct_1char_of_12": null,
+      "mean_nonp_token_len": null
+    },
+    "Class2_Balneological_Labels_excl_f75v": {
+      "n": 10,
+      "mean_prose_lines": 37.0,
+      "mean_wpl": 8.61,
+      "mean_paragraphs": 4.0,
+      "pct_has_X": 0.0,
+      "mean_rare_signs": 0.9,
+      "mean_pred_ord": 0.6552,
+      "n_with_12_tokens": 3,
+      "mean_pct_1char_of_12": 66.7,
+      "mean_nonp_token_len": 5.84
+    },
+    "Class3_Diagrammatic_Rings_Labels": {
+      "n": 28,
+      "mean_prose_lines": 2.9,
+      "mean_wpl": 2.61,
+      "mean_paragraphs": 0.61,
+      "pct_has_X": 42.9,
+      "mean_rare_signs": 1.39,
+      "mean_pred_ord": 1.3998,
+      "n_with_12_tokens": 27,
+      "mean_pct_1char_of_12": 35.1,
+      "mean_nonp_token_len": 5.14
+    },
+    "Class4_Marginal_Apparatus_3": {
+      "n": 3,
+      "mean_prose_lines": 35.0,
+      "mean_wpl": 8.73,
+      "mean_paragraphs": 4.0,
+      "pct_has_X": 100.0,
+      "mean_rare_signs": 3.67,
+      "mean_pred_ord": 0.5873,
+      "n_with_12_tokens": 3,
+      "mean_pct_1char_of_12": 97.8,
+      "mean_nonp_token_len": 1.65
+    },
+    "f75v_hybrid": {
+      "n": 1,
+      "mean_prose_lines": 37.0,
+      "mean_wpl": 8.46,
+      "mean_paragraphs": 5.0,
+      "pct_has_X": 0.0,
+      "mean_rare_signs": 0.0,
+      "mean_pred_ord": 0.7835,
+      "n_with_12_tokens": 1,
+      "mean_pct_1char_of_12": 100.0,
+      "mean_nonp_token_len": 3.86
+    }
+  },
+  "component3_spatial_and_sequential": {
+    "f49v": {
+      "n_L0_single": 20,
+      "n_prose_lines": 26,
+      "n_paragraphs": 3,
+      "line_range": [
+        1,
+        51
+      ],
+      "mean_line_step": 2.63,
+      "contiguous_step1_frac": 0.0,
+      "adjacent_repeats_obs": 0,
+      "adjacent_repeats_perm_mean": 2.1,
+      "p_adj_rep_ge": 1.0,
+      "p_adj_rep_le": 0.0896,
+      "lag_matches": {
+        "lag_1": "0/19",
+        "lag_2": "0/18",
+        "lag_3": "3/17"
+      },
+      "sequence": [
+        "f",
+        "o",
+        "r",
+        "y",
+        "e",
+        "k",
+        "s",
+        "p",
+        "o",
+        "y",
+        "e",
+        "p",
+        "o",
+        "y",
+        "e",
+        "d",
+        "y",
+        "e",
+        "k",
+        "y"
+      ]
+    },
+    "f66r": {
+      "n_L0_single": 30,
+      "n_prose_lines": 32,
+      "n_paragraphs": 5,
+      "line_range": [
+        16,
+        49
+      ],
+      "mean_line_step": 1.14,
+      "contiguous_step1_frac": 0.862,
+      "adjacent_repeats_obs": 1,
+      "adjacent_repeats_perm_mean": 2.26,
+      "p_adj_rep_ge": 0.9112,
+      "p_adj_rep_le": 0.3198,
+      "lag_matches": {
+        "lag_1": "1/29",
+        "lag_2": "0/28",
+        "lag_3": "1/27"
+      },
+      "sequence": [
+        "y",
+        "o",
+        "s",
+        "sh",
+        "y",
+        "d",
+        "o",
+        "f",
+        "x",
+        "d",
+        "sh",
+        "y",
+        "f",
+        "f",
+        "y",
+        "o",
+        "d",
+        "s",
+        "f",
+        "c",
+        "x",
+        "t",
+        "o",
+        "l",
+        "r",
+        "t",
+        "o",
+        "x",
+        "p",
+        "d"
+      ]
+    },
+    "f76r": {
+      "n_L0_single": 9,
+      "n_prose_lines": 47,
+      "n_paragraphs": 4,
+      "line_range": [
+        4,
+        37
+      ],
+      "mean_line_step": 4.12,
+      "contiguous_step1_frac": 0.0,
+      "adjacent_repeats_obs": 0,
+      "adjacent_repeats_perm_mean": 0.67,
+      "p_adj_rep_ge": 1.0,
+      "p_adj_rep_le": 0.4122,
+      "lag_matches": {
+        "lag_1": "0/8",
+        "lag_2": "0/7",
+        "lag_3": "1/6"
+      },
+      "sequence": [
+        "s",
+        "d",
+        "q",
+        "s",
+        "o",
+        "l",
+        "k",
+        "r",
+        "s"
+      ]
+    },
+    "f75v": {
+      "n_L0_single": 6,
+      "n_prose_lines": 37,
+      "n_paragraphs": 5,
+      "line_range": [
+        2,
+        11
+      ],
+      "mean_line_step": 1.8,
+      "contiguous_step1_frac": 0.2,
+      "adjacent_repeats_obs": 1,
+      "adjacent_repeats_perm_mean": 0.65,
+      "p_adj_rep_ge": 0.5226,
+      "p_adj_rep_le": 0.8686,
+      "lag_matches": {
+        "lag_1": "1/5",
+        "lag_2": "0/4",
+        "lag_3": "0/3"
+      },
+      "sequence": [
+        "s",
+        "l",
+        "l",
+        "o",
+        "r",
+        "s"
+      ]
+    }
+  }
+}
