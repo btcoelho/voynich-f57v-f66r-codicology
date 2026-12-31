@@ -1,0 +1,250 @@
+{
+  "note": "Audit on ALL pure-prose folios in mod3f1 (without the 0.55-1.45 EVA count-ratio filter), using quire-cluster bootstrap.",
+  "objective1_and_2_full_width_by_hand_quire_boot": {
+    "H1": {
+      "bw": {
+        "n_quires": 9,
+        "n_folios": 87,
+        "mean": -0.344,
+        "quire_boot_ci95": [
+          -1.615,
+          0.948
+        ],
+        "p_quire_boot_two_sided": 0.6
+      },
+      "bh": {
+        "n_quires": 9,
+        "n_folios": 87,
+        "mean": 1.342,
+        "quire_boot_ci95": [
+          0.424,
+          2.146
+        ],
+        "p_quire_boot_two_sided": 0.004
+      },
+      "aspect": {
+        "n_quires": 9,
+        "n_folios": 87,
+        "mean": -0.174,
+        "quire_boot_ci95": [
+          -0.267,
+          -0.053
+        ],
+        "p_quire_boot_two_sided": 0.0
+      }
+    },
+    "H2": {
+      "bw": {
+        "n_quires": 5,
+        "n_folios": 28,
+        "mean": -1.435,
+        "quire_boot_ci95": [
+          -2.382,
+          0.132
+        ],
+        "p_quire_boot_two_sided": 0.058
+      },
+      "bh": {
+        "n_quires": 5,
+        "n_folios": 28,
+        "mean": 1.462,
+        "quire_boot_ci95": [
+          0.582,
+          2.049
+        ],
+        "p_quire_boot_two_sided": 0.0
+      },
+      "aspect": {
+        "n_quires": 5,
+        "n_folios": 28,
+        "mean": -0.192,
+        "quire_boot_ci95": [
+          -0.31,
+          -0.081
+        ],
+        "p_quire_boot_two_sided": 0.0
+      }
+    },
+    "H3": {
+      "bw": {
+        "n_quires": 3,
+        "n_folios": 26,
+        "mean": -3.573,
+        "quire_boot_ci95": [
+          -3.921,
+          2.141
+        ],
+        "p_quire_boot_two_sided": 0.066
+      },
+      "bh": {
+        "n_quires": 3,
+        "n_folios": 26,
+        "mean": 0.245,
+        "quire_boot_ci95": [
+          -0.475,
+          1.594
+        ],
+        "p_quire_boot_two_sided": 0.286
+      },
+      "aspect": {
+        "n_quires": 3,
+        "n_folios": 26,
+        "mean": -0.41,
+        "quire_boot_ci95": [
+          -0.449,
+          0.009
+        ],
+        "p_quire_boot_two_sided": 0.066
+      }
+    }
+  },
+  "objective1_and_2_paired_full_minus_short_by_hand_quire_boot": {
+    "H1": {
+      "bw": {
+        "n_quires": 9,
+        "n_folios": 32,
+        "mean": 0.712,
+        "quire_boot_ci95": [
+          -2.073,
+          3.632
+        ],
+        "p_quire_boot_two_sided": 0.644
+      },
+      "bh": {
+        "n_quires": 9,
+        "n_folios": 32,
+        "mean": 0.559,
+        "quire_boot_ci95": [
+          -0.849,
+          2.15
+        ],
+        "p_quire_boot_two_sided": 0.444
+      },
+      "aspect": {
+        "n_quires": 9,
+        "n_folios": 32,
+        "mean": -0.0,
+        "quire_boot_ci95": [
+          -0.239,
+          0.237
+        ],
+        "p_quire_boot_two_sided": 0.98
+      }
+    },
+    "H2": {
+      "bw": {
+        "n_quires": 5,
+        "n_folios": 14,
+        "mean": -0.876,
+        "quire_boot_ci95": [
+          -5.372,
+          4.308
+        ],
+        "p_quire_boot_two_sided": 0.76
+      },
+      "bh": {
+        "n_quires": 5,
+        "n_folios": 14,
+        "mean": 3.334,
+        "quire_boot_ci95": [
+          1.704,
+          5.351
+        ],
+        "p_quire_boot_two_sided": 0.0
+      },
+      "aspect": {
+        "n_quires": 5,
+        "n_folios": 14,
+        "mean": -0.208,
+        "quire_boot_ci95": [
+          -0.683,
+          0.142
+        ],
+        "p_quire_boot_two_sided": 0.474
+      }
+    },
+    "H3": {
+      "bw": {
+        "n_quires": 1,
+        "n_folios": 1,
+        "mean": 0.983,
+        "quire_boot_ci95": [
+          0.983,
+          0.983
+        ],
+        "p_quire_boot_two_sided": 0.0
+      },
+      "bh": {
+        "n_quires": 1,
+        "n_folios": 1,
+        "mean": -9.341,
+        "quire_boot_ci95": [
+          -9.341,
+          -9.341
+        ],
+        "p_quire_boot_two_sided": 0.0
+      },
+      "aspect": {
+        "n_quires": 1,
+        "n_folios": 1,
+        "mean": 0.534,
+        "quire_boot_ci95": [
+          0.534,
+          0.534
+        ],
+        "p_quire_boot_two_sided": 0.0
+      }
+    }
+  },
+  "objective2_loqo_sensitivity": {
+    "H2_paired_Full_Short_bh_LOQO": {
+      "drop_Q_D_n12": 3.685,
+      "drop_Q_E_n10": 4.032,
+      "drop_Q_F_n12": 3.37,
+      "drop_Q_G_n11": 3.213,
+      "drop_Q_M_n11": 2.398
+    },
+    "H3_full_width_bw_aspect_LOQO": {
+      "drop_Q_H_n23": {
+        "d_bw": -3.657,
+        "d_aspect": -0.429
+      },
+      "drop_Q_Q_n25": {
+        "d_bw": -3.801,
+        "d_aspect": -0.427
+      },
+      "drop_Q_T_n4": {
+        "d_bw": -1.66,
+        "d_aspect": -0.198
+      }
+    }
+  },
+  "objective3_joint_eva_visual_calibration": {
+    "gate_passed": true,
+    "per_scenario_accuracy": {
+      "S0_none": 0.98,
+      "S1_global_space": 1.0,
+      "S2_hand_dependent": 1.0,
+      "S3_function_dependent": 1.0,
+      "S4_visual_only_no_eva": 1.0
+    },
+    "confusion_matrix": {
+      "S0_none": {
+        "S0_none": 98,
+        "S4_visual_only_no_eva": 2
+      },
+      "S1_global_space": {
+        "S1_global_space": 100
+      },
+      "S2_hand_dependent": {
+        "S2_hand_dependent": 100
+      },
+      "S3_function_dependent": {
+        "S3_function_dependent": 100
+      },
+      "S4_visual_only_no_eva": {
+        "S4_visual_only_no_eva": 100
+      }
+    }
+  }
+}
