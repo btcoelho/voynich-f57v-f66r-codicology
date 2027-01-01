@@ -1,0 +1,7 @@
+# Limitações do Corpus Lexical Lazuri
+
+1. **Dependência de uma única família digital aberta:** Todas as `3 711` entradas consolidadas provêm de exportações CC BY-SA 4.0 da Wiktionary inglesa (`wiktionary_en`). As restantes 6 fontes (Living Tongues, Lazca.com, Lazuri Nenapuna, Yaşayan Lazca, *Didi Lazuri Nenapuna* 2007, *Lazuri Leksikoni* 2013) não permitem descarga aberta/em massa e não foram extraídas.
+2. **Ausência de traduções turcas (`0%`) e cobertura limitada em georgiano (`2,2%`):** Porque a Wiktionary inglesa traduz para inglês (e o Swadesh-207 fornece `81` equivalentes georgianos e cognatos mingrelianos), não existem definições em turco neste corpus sem acesso licenciado às fontes turcas.
+3. **Sub-representação dialetal explícita:** Apenas `213` entradas (`5,7%`) trazem marcação dialetal explícita, sendo `Ardeşen` (`6`) e `Borçka` (`1`) particularmente subamostrados.
+4. **Inexistência de textos Lazuri do século XV:** A ausência de testemunhos escritos anteriores a `1787` impede uma validação lexical direta de formas Lazuri de c. `1404–1438` (datação por radiocarbono do pergaminho do Voynich), exigindo controlo comparativo com Georgiano e Mingreliano e exclusão de empréstimos turcos tardios.
+5. **Escrita dual:** `75,7%` das entradas estão em escrita Mkhedruli e `24,3%` em escrita latina; a normalização (`normalized_lemma`) reduz esta assimetria para pesquisa, mas preserva o campo original `lemma`.

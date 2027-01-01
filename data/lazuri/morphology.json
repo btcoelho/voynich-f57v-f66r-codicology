@@ -1,0 +1,102 @@
+{
+  "language": "Lazuri (ISO 639-3: lzz)",
+  "typology": "Agglutinative-polysynthetic Kartvelian (South Caucasian) language with ergative-absolutive/active-stative alignment split, extensive verbal prefixation (preverbs, person, valency/version) and suffixation (thematic, tense/aspect/mood, person/number).",
+  "epistemic_categories": [
+    "directly_documented",
+    "academic_analysis",
+    "historical_reconstruction",
+    "unverified_hypothesis"
+  ],
+  "verbal_morphology": {
+    "template_order": "[Affirmative/Preverb] - [Person_Prefix] - [Valency/Version] - ROOT - [Causative] - [Thematic_Suffix] - [Imperfective/TAM] - [Mood] - [Person/Number_Suffix] - [Evidential/Plural]",
+    "epistemic_status": "academic_analysis",
+    "sources": ["Öztürk & Pöchtrager (2011)", "Lacroix (2009)", "Utku et al. (2019)"],
+    "preverbs_and_spatial_prefixes": {
+      "epistemic_status": "directly_documented",
+      "description": "Up to ~50 simple and compound directional/spatial preverbs occupying initial verbal slot; encode trajectory, elevation, and affirmative/perfective polarity.",
+      "examples": [
+        {"form": "ko-", "latin": "ko-", "mkhedruli": "ქო-", "function": "affirmative / perfective preverb", "status": "directly_documented"},
+        {"form": "do-", "latin": "do-", "mkhedruli": "დო-", "function": "downward / perfective preverb", "status": "directly_documented"},
+        {"form": "mo-", "latin": "mo-", "mkhedruli": "მო-", "function": "hither (toward speaker)", "status": "directly_documented"},
+        {"form": "me-", "latin": "me-", "mkhedruli": "მე-", "function": "thither (away from speaker)", "status": "directly_documented"},
+        {"form": "e-", "latin": "e-", "mkhedruli": "ე-", "function": "upward", "status": "directly_documented"},
+        {"form": "ce-", "latin": "ce-", "mkhedruli": "ჯე-", "function": "downward (Arhavi/Pazar)", "status": "directly_documented"},
+        {"form": "oǩo- / go-", "latin": "oǩo- / go-", "mkhedruli": "ოკო- / გო-", "function": "together / around", "status": "directly_documented"}
+      ]
+    },
+    "valency_and_version_vowels": {
+      "epistemic_status": "academic_analysis",
+      "items": [
+        {"form": "i-", "function": "subjective version / reflexive / middle / agentive unergative clitic (Öztürk 2021)", "status": "academic_analysis"},
+        {"form": "u-", "function": "objective version (benefactive/applicative for 3rd person)", "status": "directly_documented"},
+        {"form": "o-", "function": "neutral / causative / transitive version vowel", "status": "directly_documented"},
+        {"form": "a-", "function": "superessive / potential / involuntary state", "status": "directly_documented"}
+      ]
+    },
+    "person_and_number_markers": {
+      "epistemic_status": "directly_documented",
+      "prefixes_subject": ["v- / b- / p- / p̌- (1st person subject, allomorphic by following consonant)", "m- (1st person object)", "g- (2nd person object)"],
+      "suffixes_subject_number": ["-t / -n (plural)", "-an / -es / -n / -s (3rd person subject depending on TAM)"]
+    },
+    "thematic_and_tam_suffixes": {
+      "epistemic_status": "directly_documented",
+      "thematic_suffixes": ["-am", "-um", "-em", "-er", "-ur"],
+      "tense_aspect_mood": [
+        {"form": "-i / -u", "function": "aorist (past perfective)"},
+        {"form": "-tʼu / -dortʼun", "function": "imperfect / pluperfect"},
+        {"form": "-are / -ere", "function": "future"},
+        {"form": "-a / -as", "function": "optative / subjunctive"},
+        {"form": "-doren", "function": "evidential / inferential (dialect-dependent)"}
+      ]
+    }
+  },
+  "nominal_morphology": {
+    "epistemic_status": "directly_documented",
+    "phonotactic_constraint": "Historically and synchronically in most varieties, native Lazuri nouns end in a vowel (stem-final vowel).",
+    "number": {
+      "plural_suffixes": ["-pe (default)", "-lepe (lexically conditioned class)"],
+      "status": "directly_documented"
+    },
+    "cases": {
+      "note": "4 to 8 cases depending on dialect (Ardeşen reduces case distinctions; Pazar/Arhavi preserve fuller system).",
+      "list": [
+        {"case": "Absolutive / Nominative", "marker": "-Ø (unmarked)", "status": "directly_documented"},
+        {"case": "Ergative", "marker": "-k", "status": "directly_documented"},
+        {"case": "Dative", "marker": "-s", "status": "directly_documented"},
+        {"case": "Genitive", "marker": "-şi", "status": "directly_documented"},
+        {"case": "Lative / Allative", "marker": "-şa", "status": "directly_documented"},
+        {"case": "Ablative", "marker": "-şe", "status": "directly_documented"},
+        {"case": "Instrumental", "marker": "-te", "status": "directly_documented"}
+      ]
+    }
+  },
+  "derivation_and_compounding": {
+    "epistemic_status": "directly_documented",
+    "examples": [
+      {"affix": "o- ... -u / -a", "function": "masdar / verbal noun circumfix", "status": "directly_documented"},
+      {"affix": "-uri / -uli", "function": "adjectival / language / origin suffix (e.g., Laz-uri)", "status": "directly_documented"},
+      {"affix": "-oni", "function": "possessive/abundant adjective ('having X')", "status": "directly_documented"},
+      {"affix": "-eri / -ili", "function": "past/passive participle", "status": "directly_documented"},
+      {"affix": "me- ... -e", "function": "ordinal / derivational circumfix", "status": "directly_documented"}
+    ]
+  },
+  "phonological_alternations_and_roots": {
+    "epistemic_status": "academic_analysis",
+    "alternations": [
+      "1st person subject prefix v- assimilates to b-, p-, p̌-, or Ø before labial/voiceless/ejective stops.",
+      "Preverb-final vowels coalesce with version vowels (i-, o-, u-, a-).",
+      "Historical Kartvelian r -> l dissimilation when another r is present (also shared with Mingrelian)."
+    ],
+    "root_structure": {
+      "canon": "Predominantly CVC, CVCC, or CCVC verbal/nominal roots (typical Kartvelian consonantal clusters); nominal stems regularly end in a vowel.",
+      "status": "historical_reconstruction"
+    }
+  },
+  "unverified_hypotheses": [
+    {
+      "claim": "Mapping of specific Voynich EVA prefixes/suffixes (e.g. q-, o-, -dy, -aiin) to Lazuri preverbs, version vowels, or case suffixes.",
+      "epistemic_status": "unverified_hypothesis",
+      "note": "Explicitly excluded from corpus construction; must be tested independently without circularly tuning Lazuri morphological segmentation to EVA."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "pre_15th_century_attestation": {
+    "written_lazuri_texts_before_1400": false,
+    "status": "NO_WRITTEN_LAZURI_ATTESTED_BEFORE_1787",
+    "details": [
+      "Antiquity & Medieval external records mention the Lazoi / Lazica people (e.g., Arrian 2nd c. CE, Procopius 6th c. CE), but do NOT preserve connected Lazuri texts.",
+      "A 17th-century poem in Evliya Çelebi's Seyahatnâme previously cited as Laz is now considered more likely Pontic Greek by modern scholarship.",
+      "Earliest definite written record of Lazuri vocabulary: 1787, Lorenzo Hervás (mislabelled 'lingua Lasga').",
+      "1823: Julius Heinrich von Klaproth publishes 67 Laz words in Asia Polyglotta.",
+      "1844: Georg Rosen publishes the first grammatical monograph (Über die Sprache der Lazen).",
+      "1929–1938: Short-lived Soviet Laz literary alphabet in Georgia; 1984: Lazoğlu & Feurstein Latin-based alphabet in Turkey."
+    ]
+  },
+  "kartvelian_phylogeny": {
+    "family": "Kartvelian (South Caucasian)",
+    "branches": {
+      "Svan": "Earliest split (estimated ~2500–2000 BCE or earlier).",
+      "Karto-Zan": "Split into Georgian (Old Georgian attested from ~430 CE Bir el Qutt inscriptions) and Proto-Zan.",
+      "Zan": "Comprises Mingrelian (Margaluri) and Laz (Lazuri). Mutual intelligibility is partial; communities separated geographically/politically (~500+ years ago)."
+    }
+  },
+  "comparative_sound_correspondences": {
+    "status": "historical_reconstruction",
+    "sources": ["Klimov (1998)", "Fähnrich & Sarjveladze (2000)", "Gamkrelidze & Machavariani (1965)"],
+    "regular_shifts_georgian_vs_zan": [
+      {"proto_kartvelian": "*a", "georgian": "a", "zan_laz_mingrelian": "o (often)", "example": "Geo. kaci vs. Laz koçi ('man'); Geo. mze vs. Laz mjora ('sun')"},
+      {"proto_kartvelian": "*s1 / *š", "georgian": "s / š", "zan_laz_mingrelian": "š / sk", "example": "Geo. asuli / sxva vs. Laz çkva ('other')"},
+      {"proto_kartvelian": "*c / *ʒ", "georgian": "ʒ / c", "zan_laz_mingrelian": "c / ǯ (palatalization/affrication shifts)", "example": "Geo. ʒvali ('bone') vs. Laz ili / Mingr. q̇vili"},
+      {"proto_kartvelian": "final vowel retention", "georgian": "often lost or -i nominative", "zan_laz_mingrelian": "Laz nouns regularly end in a vowel"}
+    ]
+  },
+  "anachronism_warnings_for_15th_century_comparison": [
+    "Modern Lazuri dictionaries contain substantial post-15th-century Ottoman/Modern Turkish loanwords (e.g., administrative, modern technological, and abstract vocabulary) as well as Pontic Greek borrowings.",
+    "Using raw modern Lazuri headwords as a proxy for 15th-century Lazuri without filtering Turkish loanwords and accounting for 500+ years of phonological/semantic drift is methodologically invalid.",
+    "Old Georgian (attested from 5th c. CE) and Proto-Zan reconstructions (Klimov 1998; Fähnrich & Sarjveladze 2000) provide the only disciplined diachronic anchor for 15th-century Zan/Lazuri."
+  ]
+}

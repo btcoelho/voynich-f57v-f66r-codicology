@@ -1,0 +1,78 @@
+{
+  "classification_note": "Lazuri lacks a single standardized literary norm. Linguists group dialects into Western and Eastern branches (or 5–8 regional varieties).",
+  "branches": [
+    {
+      "branch": "Western Laz",
+      "varieties": [
+        {
+          "name": "Atina (Pazar)",
+          "turkish_toponym": "Pazar (Rize)",
+          "laz_toponym": "Atina",
+          "corpus_entries_tagged": 43,
+          "notes": "Relatively conservative verbal inflection; best-documented in English-language formal grammar (Öztürk & Pöchtrager 2011)."
+        },
+        {
+          "name": "Ardeşen (Artaşeni)",
+          "turkish_toponym": "Ardeşen (Rize)",
+          "laz_toponym": "Artaşeni",
+          "corpus_entries_tagged": 3,
+          "notes": "Distinctive case reduction (loss/merger of ergative/dative in some contexts) and spatial preverb system (Kutscher 2003, 2011)."
+        },
+        {
+          "name": "Vizha (Çamlıhemşin)",
+          "turkish_toponym": "Çamlıhemşin (Rize)",
+          "laz_toponym": "Vica / Vizha",
+          "corpus_entries_tagged": 44,
+          "notes": "Sub-variety within the Western/Pazar-Ardeşen continuum."
+        }
+      ]
+    },
+    {
+      "branch": "Eastern Laz",
+      "varieties": [
+        {
+          "name": "Vitse (Fındıklı)",
+          "turkish_toponym": "Fındıklı (Rize)",
+          "laz_toponym": "Vitse",
+          "corpus_entries_tagged": 19,
+          "notes": "Transitional/Eastern variety (often grouped as Vitse-Arkabi)."
+        },
+        {
+          "name": "Arkabi (Arhavi)",
+          "turkish_toponym": "Arhavi (Artvin)",
+          "laz_toponym": "Arkabi",
+          "corpus_entries_tagged": 24,
+          "notes": "Documented in detail by Lacroix (2009)."
+        },
+        {
+          "name": "Khopa (Hopa) & Kemalpaşa",
+          "turkish_toponym": "Hopa / Kemalpaşa (Artvin)",
+          "laz_toponym": "Xopa / Noğedi",
+          "corpus_entries_tagged": 42,
+          "notes": "Eastern dialect; also spoken by 1877–78 ('93 War') diaspora communities in Marmara (Sapanca, Düzce, Yalova, İzmit)."
+        },
+        {
+          "name": "Chkhala (Çxala)",
+          "turkish_toponym": "Düzköy / Çxala valley (Borçka)",
+          "laz_toponym": "Çxala",
+          "corpus_entries_tagged": 30,
+          "notes": "Sub-dialect of Borçka/Hopa area."
+        },
+        {
+          "name": "Borçka",
+          "turkish_toponym": "Borçka (Artvin)",
+          "laz_toponym": "Boçxa",
+          "corpus_entries_tagged": 1,
+          "notes": "Inland Eastern Laz variety."
+        },
+        {
+          "name": "Batumi / Sarpi",
+          "turkish_toponym": "Sarp / Batumi (Adjara, Georgia)",
+          "laz_toponym": "Sarpi",
+          "corpus_entries_tagged": 24,
+          "notes": "Spoken in Georgia (Adjara); primarily written in Mkhedruli script (Tandilava 2013)."
+        }
+      ]
+    }
+  ]
+}
