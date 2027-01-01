@@ -320,3 +320,13 @@ All precomputed JSON outputs are stored in [`results/`](results/). To re-run the
 
 ## License & Citation
 Code and analysis are released under the [MIT License](LICENSE). See [CITATION.cff](CITATION.cff) for citation metadata.
+
+
+### M23B — Correção do modelo nulo (auditoria metodológica pendente de execução)
+- A revisão identificou dois problemas no M23 original: a amostragem com reposição seguida de conversão para conjunto não preservava necessariamente o tamanho do inventário; e o p unilateral superior era inadequado para avaliar sub-representação/evitamento.
+- O novo script `scripts/exp_m23b_q10_corrected_matched_null_audit.py` amostra sem reposição dentro de estratos de frequência global e comprimento, exclui o inventário observado do pool de controlo, calcula caudas de enriquecimento e depleção e aplica BH separadamente às duas famílias de testes da matriz.
+- O script exige o caminho de `ZL3b-n.txt` por argumento, porque a transcrição não está incluída no repositório. Exemplo: `python3 scripts/exp_m23b_q10_corrected_matched_null_audit.py --input /path/to/ZL3b-n.txt --permutations 10000`.
+- Testes unitários sintéticos: `python3 -m unittest tests/test_m23b_q10_corrected_matched_null_audit.py`.
+- **Estado nesta revisão:** código e testes adicionados; resultados M23 originais preservados como histórico, mas não confirmados pelo modelo corrigido. Não criar uma nova conclusão quantitativa nem reivindicar que Z→S sobreviveu até executar o script sobre a transcrição original e inspecionar o JSON produzido.
+- Os contrastes A/C/Z anteriores com IC que cruzam zero são inconclusivos; não demonstram equivalência. A associação negativa com B deve ser testada pela cauda inferior e pela correção de multiplicidade.
+- A comparação histórica permanece uma discussão qualitativa, não uma classificação computacional de manuscritos.
