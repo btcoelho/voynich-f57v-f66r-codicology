@@ -1,0 +1,633 @@
+{
+  "experiment": "M23B_M24B_Cross_Audit",
+  "metadata": {
+    "input": "/home/antigravity/btcoelho/voynich-f57v-f66r-codicology/data/ZL3b-n.txt",
+    "input_sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "elapsed_sec": 0.7
+  },
+  "methodological_comparison": {
+    "shared_data_source": "ZL3b-n.txt (same 279 S paragraphs, same clean_word and Cc/Cr ring parser)",
+    "inventory_difference": {
+      "M23B_Rings_Z": 204,
+      "M24B_r_z_clean_15": 127,
+      "polyvalent_tokens_in_M23B_only": 77,
+      "m24b_is_strict_subset_of_m23b": true
+    },
+    "unit_difference": {
+      "M23B": "paragraph-type hits summed across S (279 paragraphs: H+T)",
+      "M24B": "binary hits_ge2 / count hits_z_distinct / occ_z_total per paragraph, plus T-only matched null (272 paragraphs)"
+    },
+    "top10_overlap": {
+      "M23B_top10": [
+        "aral",
+        "chokain",
+        "okaly",
+        "olar",
+        "otedar",
+        "oteor",
+        "oy",
+        "shal",
+        "sheal",
+        "sheeo"
+      ],
+      "M24B_T_top10": [
+        "cheeey",
+        "chotar",
+        "okechedy",
+        "okeeedy",
+        "oteal",
+        "otedar",
+        "oteeo",
+        "oteeol",
+        "otshedy",
+        "qokeeol"
+      ],
+      "shared_between_both_top10": [
+        "otedar"
+      ],
+      "M23B_hits_S_total": 366,
+      "M23B_hits_S_from_clean127": 153,
+      "M23B_hits_S_from_poly77": 213,
+      "M23B_hits_S_from_M23B_top10": 73,
+      "M24B_T_hits_total": 133,
+      "M24B_T_hits_from_M24B_top10": 53
+    }
+  },
+  "top30_token_correspondence": [
+    {
+      "token": "sheal",
+      "global_prose_freq": 15,
+      "n_prose_secs": 4,
+      "prose_secs": [
+        "A",
+        "B",
+        "H",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": true,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 9,
+      "hits_S_H": 1,
+      "hits_S_T": 8,
+      "occ_S_total": 10,
+      "n_m24_sz_paras": 4
+    },
+    {
+      "token": "shal",
+      "global_prose_freq": 14,
+      "n_prose_secs": 3,
+      "prose_secs": [
+        "B",
+        "H",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": true,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 9,
+      "hits_S_H": 1,
+      "hits_S_T": 8,
+      "occ_S_total": 9,
+      "n_m24_sz_paras": 3
+    },
+    {
+      "token": "aral",
+      "global_prose_freq": 14,
+      "n_prose_secs": 5,
+      "prose_secs": [
+        "B",
+        "H",
+        "P",
+        "S",
+        "T"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": true,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 7,
+      "hits_S_H": 1,
+      "hits_S_T": 6,
+      "occ_S_total": 8,
+      "n_m24_sz_paras": 3
+    },
+    {
+      "token": "okaly",
+      "global_prose_freq": 14,
+      "n_prose_secs": 3,
+      "prose_secs": [
+        "B",
+        "H",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": true,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 7,
+      "hits_S_H": 3,
+      "hits_S_T": 4,
+      "occ_S_total": 9,
+      "n_m24_sz_paras": 2
+    },
+    {
+      "token": "olar",
+      "global_prose_freq": 12,
+      "n_prose_secs": 5,
+      "prose_secs": [
+        "A",
+        "B",
+        "H",
+        "S",
+        "T"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": true,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 7,
+      "hits_S_H": 2,
+      "hits_S_T": 5,
+      "occ_S_total": 7,
+      "n_m24_sz_paras": 1
+    },
+    {
+      "token": "oy",
+      "global_prose_freq": 12,
+      "n_prose_secs": 3,
+      "prose_secs": [
+        "B",
+        "H",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": true,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 7,
+      "hits_S_H": 0,
+      "hits_S_T": 7,
+      "occ_S_total": 7,
+      "n_m24_sz_paras": 3
+    },
+    {
+      "token": "oteor",
+      "global_prose_freq": 10,
+      "n_prose_secs": 4,
+      "prose_secs": [
+        "H",
+        "P",
+        "S",
+        "T"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": true,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 7,
+      "hits_S_H": 2,
+      "hits_S_T": 5,
+      "occ_S_total": 7,
+      "n_m24_sz_paras": 2
+    },
+    {
+      "token": "chokain",
+      "global_prose_freq": 9,
+      "n_prose_secs": 3,
+      "prose_secs": [
+        "H",
+        "S",
+        "T"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": true,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 7,
+      "hits_S_H": 0,
+      "hits_S_T": 7,
+      "occ_S_total": 7,
+      "n_m24_sz_paras": 2
+    },
+    {
+      "token": "otedar",
+      "global_prose_freq": 9,
+      "n_prose_secs": 2,
+      "prose_secs": [
+        "B",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": true,
+      "in_m23b_top10": true,
+      "in_m24b_top10_T": true,
+      "hits_S_total": 7,
+      "hits_S_H": 0,
+      "hits_S_T": 7,
+      "occ_S_total": 8,
+      "n_m24_sz_paras": 2
+    },
+    {
+      "token": "chokaiin",
+      "global_prose_freq": 14,
+      "n_prose_secs": 4,
+      "prose_secs": [
+        "H",
+        "P",
+        "S",
+        "T"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 6,
+      "hits_S_H": 0,
+      "hits_S_T": 6,
+      "occ_S_total": 6,
+      "n_m24_sz_paras": 0
+    },
+    {
+      "token": "okeeody",
+      "global_prose_freq": 10,
+      "n_prose_secs": 4,
+      "prose_secs": [
+        "A",
+        "H",
+        "P",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 6,
+      "hits_S_H": 0,
+      "hits_S_T": 6,
+      "occ_S_total": 6,
+      "n_m24_sz_paras": 1
+    },
+    {
+      "token": "sheeo",
+      "global_prose_freq": 9,
+      "n_prose_secs": 3,
+      "prose_secs": [
+        "H",
+        "P",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": true,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 6,
+      "hits_S_H": 0,
+      "hits_S_T": 6,
+      "occ_S_total": 6,
+      "n_m24_sz_paras": 1
+    },
+    {
+      "token": "cheeey",
+      "global_prose_freq": 8,
+      "n_prose_secs": 2,
+      "prose_secs": [
+        "H",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": true,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": true,
+      "hits_S_total": 6,
+      "hits_S_H": 0,
+      "hits_S_T": 6,
+      "occ_S_total": 6,
+      "n_m24_sz_paras": 2
+    },
+    {
+      "token": "chotar",
+      "global_prose_freq": 8,
+      "n_prose_secs": 2,
+      "prose_secs": [
+        "H",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": true,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": true,
+      "hits_S_total": 6,
+      "hits_S_H": 1,
+      "hits_S_T": 5,
+      "occ_S_total": 6,
+      "n_m24_sz_paras": 4
+    },
+    {
+      "token": "otshedy",
+      "global_prose_freq": 8,
+      "n_prose_secs": 2,
+      "prose_secs": [
+        "B",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": true,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": true,
+      "hits_S_total": 6,
+      "hits_S_H": 0,
+      "hits_S_T": 6,
+      "occ_S_total": 6,
+      "n_m24_sz_paras": 3
+    },
+    {
+      "token": "okeeedy",
+      "global_prose_freq": 7,
+      "n_prose_secs": 2,
+      "prose_secs": [
+        "B",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": true,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": true,
+      "hits_S_total": 6,
+      "hits_S_H": 0,
+      "hits_S_T": 6,
+      "occ_S_total": 6,
+      "n_m24_sz_paras": 3
+    },
+    {
+      "token": "oteeo",
+      "global_prose_freq": 6,
+      "n_prose_secs": 1,
+      "prose_secs": [
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": true,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": true,
+      "hits_S_total": 6,
+      "hits_S_H": 0,
+      "hits_S_T": 6,
+      "occ_S_total": 6,
+      "n_m24_sz_paras": 2
+    },
+    {
+      "token": "oiiin",
+      "global_prose_freq": 12,
+      "n_prose_secs": 4,
+      "prose_secs": [
+        "B",
+        "H",
+        "P",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 5,
+      "hits_S_H": 0,
+      "hits_S_T": 5,
+      "occ_S_total": 5,
+      "n_m24_sz_paras": 0
+    },
+    {
+      "token": "oral",
+      "global_prose_freq": 11,
+      "n_prose_secs": 3,
+      "prose_secs": [
+        "B",
+        "H",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 5,
+      "hits_S_H": 0,
+      "hits_S_T": 5,
+      "occ_S_total": 5,
+      "n_m24_sz_paras": 1
+    },
+    {
+      "token": "opaiin",
+      "global_prose_freq": 9,
+      "n_prose_secs": 3,
+      "prose_secs": [
+        "C",
+        "P",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 5,
+      "hits_S_H": 1,
+      "hits_S_T": 4,
+      "occ_S_total": 6,
+      "n_m24_sz_paras": 1
+    },
+    {
+      "token": "otody",
+      "global_prose_freq": 9,
+      "n_prose_secs": 3,
+      "prose_secs": [
+        "B",
+        "H",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 5,
+      "hits_S_H": 0,
+      "hits_S_T": 5,
+      "occ_S_total": 5,
+      "n_m24_sz_paras": 1
+    },
+    {
+      "token": "qopchey",
+      "global_prose_freq": 9,
+      "n_prose_secs": 3,
+      "prose_secs": [
+        "H",
+        "S",
+        "T"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 5,
+      "hits_S_H": 0,
+      "hits_S_T": 5,
+      "occ_S_total": 5,
+      "n_m24_sz_paras": 1
+    },
+    {
+      "token": "oteal",
+      "global_prose_freq": 5,
+      "n_prose_secs": 1,
+      "prose_secs": [
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": true,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": true,
+      "hits_S_total": 5,
+      "hits_S_H": 0,
+      "hits_S_T": 5,
+      "occ_S_total": 5,
+      "n_m24_sz_paras": 2
+    },
+    {
+      "token": "chs",
+      "global_prose_freq": 12,
+      "n_prose_secs": 4,
+      "prose_secs": [
+        "B",
+        "H",
+        "P",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 4,
+      "hits_S_H": 0,
+      "hits_S_T": 4,
+      "occ_S_total": 4,
+      "n_m24_sz_paras": 1
+    },
+    {
+      "token": "oar",
+      "global_prose_freq": 11,
+      "n_prose_secs": 4,
+      "prose_secs": [
+        "C",
+        "H",
+        "S",
+        "T"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 4,
+      "hits_S_H": 1,
+      "hits_S_T": 3,
+      "occ_S_total": 4,
+      "n_m24_sz_paras": 2
+    },
+    {
+      "token": "sheos",
+      "global_prose_freq": 11,
+      "n_prose_secs": 4,
+      "prose_secs": [
+        "C",
+        "H",
+        "P",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 4,
+      "hits_S_H": 0,
+      "hits_S_T": 4,
+      "occ_S_total": 4,
+      "n_m24_sz_paras": 1
+    },
+    {
+      "token": "oram",
+      "global_prose_freq": 9,
+      "n_prose_secs": 5,
+      "prose_secs": [
+        "A",
+        "B",
+        "H",
+        "S",
+        "T"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 4,
+      "hits_S_H": 0,
+      "hits_S_T": 4,
+      "occ_S_total": 4,
+      "n_m24_sz_paras": 2
+    },
+    {
+      "token": "otaly",
+      "global_prose_freq": 9,
+      "n_prose_secs": 3,
+      "prose_secs": [
+        "B",
+        "H",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 4,
+      "hits_S_H": 2,
+      "hits_S_T": 2,
+      "occ_S_total": 5,
+      "n_m24_sz_paras": 1
+    },
+    {
+      "token": "qokeeol",
+      "global_prose_freq": 8,
+      "n_prose_secs": 2,
+      "prose_secs": [
+        "P",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": true,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": true,
+      "hits_S_total": 4,
+      "hits_S_H": 0,
+      "hits_S_T": 4,
+      "occ_S_total": 4,
+      "n_m24_sz_paras": 3
+    },
+    {
+      "token": "oteeody",
+      "global_prose_freq": 6,
+      "n_prose_secs": 3,
+      "prose_secs": [
+        "B",
+        "P",
+        "S"
+      ],
+      "in_m23b_inv_204": true,
+      "in_m24b_clean_127": false,
+      "in_m23b_top10": false,
+      "in_m24b_top10_T": false,
+      "hits_S_total": 4,
+      "hits_S_H": 0,
+      "hits_S_T": 4,
+      "occ_S_total": 4,
+      "n_m24_sz_paras": 0
+    }
+  ],
+  "all_204_tokens_summary_count": 204
+}
