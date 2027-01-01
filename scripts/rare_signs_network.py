@@ -4,7 +4,7 @@ from collections import defaultdict
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
-ZL_PATH = BASE_DIR / "ZL3b-n.txt"
+ZL_PATH = __import__("pathlib").Path(__file__).resolve().parent.parent / "data" / "ZL3b-n.txt"
 OUT_JSON = BASE_DIR / "rare_signs_network.json"
 
 

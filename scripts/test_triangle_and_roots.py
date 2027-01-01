@@ -15,7 +15,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 BASE = Path(__file__).parent
-ZL_PATH = BASE / "ZL3b-n.txt"
+ZL_PATH = __import__("pathlib").Path(__file__).resolve().parent.parent / "data" / "ZL3b-n.txt"
 F57V_PATH = BASE / "f57v_all_rings.json"
 OUT_PATH = BASE / "triangle_and_roots_results.json"
 

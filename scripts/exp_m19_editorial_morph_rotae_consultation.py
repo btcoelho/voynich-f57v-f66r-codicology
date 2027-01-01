@@ -9,7 +9,7 @@ from collections import Counter, defaultdict
 import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ZL_PATH = "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/016036d6-36f8-4dc1-8e1f-18dc7a4d31d5/scratch/voynich_rings/ZL3b-n.txt"
+ZL_PATH = __import__("os").path.join(__import__("os").path.dirname(__import__("os").path.dirname(__import__("os").path.abspath(__file__))), "data", "ZL3b-n.txt")
 V01_CSV = os.path.join(ROOT, "comparative_corpus", "annotations", "protocol_v0.1_coding_sheet.csv")
 V03_CSV = os.path.join(ROOT, "comparative_corpus", "annotations", "protocol_v0.3_integrated_coding_sheet.csv")
 OUT_JSON = os.path.join(ROOT, "results", "m19_editorial_morph_rotae_consultation.json")

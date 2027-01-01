@@ -21,7 +21,7 @@ from collections import Counter
 from pathlib import Path
 
 BASE = Path(__file__).parent
-ZL_PATH = BASE / "ZL3b-n.txt"
+ZL_PATH = __import__("pathlib").Path(__file__).resolve().parent.parent / "data" / "ZL3b-n.txt"
 F57V_PATH = BASE / "f57v_all_rings.json"
 OUT_PATH = BASE / "exp2_discrimination_results.json"
 

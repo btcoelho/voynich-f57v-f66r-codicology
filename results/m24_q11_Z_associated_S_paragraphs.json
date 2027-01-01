@@ -1,0 +1,277 @@
+{
+  "experiment": "M24_Q11_Z_Associated_S_Paragraphs",
+  "pre_registered_rule": {
+    "z_rare_clean_n_tokens": 127,
+    "rule": "hits_z_clean >= 2 vs 1-to-1 length-matched hits_z_clean == 0 in S",
+    "total_S_paragraphs": 279,
+    "n_S_Z": 25,
+    "n_S_Ctrl_all_zero": 176,
+    "n_S_Ctrl_matched": 25
+  },
+  "group_summaries": {
+    "S_Z": {
+      "name": "S_Z (hits_z_clean >= 2)",
+      "n_paras": 25,
+      "n_tokens": {
+        "n": 25,
+        "min": 16,
+        "p25": 34,
+        "median": 50,
+        "p75": 94,
+        "max": 365,
+        "mean": 93.36
+      },
+      "n_lines": {
+        "n": 25,
+        "min": 2,
+        "p25": 4,
+        "median": 5,
+        "p75": 10,
+        "max": 30,
+        "mean": 9.12
+      },
+      "para_idx_in_folio": {
+        "n": 25,
+        "min": 0,
+        "p25": 1,
+        "median": 3,
+        "p75": 6,
+        "max": 15,
+        "mean": 4.32
+      },
+      "is_first_para_pct": 24.0,
+      "is_last_para_pct": 16.0,
+      "non_z_rare_density_pct": 33.68,
+      "init_gallows_pct": 92.0,
+      "init_o_pct": 4.0,
+      "tok_q_pct": 16.21,
+      "tok_o_pct": 24.69,
+      "tok_no_chsh_pct": 61.1,
+      "tok_end_m_pct": 3.88,
+      "tok_end_y_pct": 38.64,
+      "ttr_mean": 0.8502,
+      "mean_tlen": 5.297,
+      "recto_pct": 56.0,
+      "folio_has_nonprose_pct": 0.0,
+      "open_sym_counts": {
+        "@": 6,
+        "+": 19
+      },
+      "hands": {
+        "3": 25
+      },
+      "quires": {
+        "H": 4,
+        "T": 21
+      }
+    },
+    "S_Ctrl_matched": {
+      "name": "S_Ctrl_matched (hits == 0, length-matched)",
+      "n_paras": 25,
+      "n_tokens": {
+        "n": 25,
+        "min": 16,
+        "p25": 34,
+        "median": 50,
+        "p75": 56,
+        "max": 160,
+        "mean": 48.48
+      },
+      "n_lines": {
+        "n": 25,
+        "min": 2,
+        "p25": 3,
+        "median": 4,
+        "p75": 5,
+        "max": 13,
+        "mean": 4.56
+      },
+      "para_idx_in_folio": {
+        "n": 25,
+        "min": 0,
+        "p25": 2,
+        "median": 5,
+        "p75": 9,
+        "max": 17,
+        "mean": 5.8
+      },
+      "is_first_para_pct": 20.0,
+      "is_last_para_pct": 16.0,
+      "non_z_rare_density_pct": 35.83,
+      "init_gallows_pct": 84.0,
+      "init_o_pct": 8.0,
+      "tok_q_pct": 19.61,
+      "tok_o_pct": 24.85,
+      "tok_no_chsh_pct": 65.63,
+      "tok_end_m_pct": 2.41,
+      "tok_end_y_pct": 41.05,
+      "ttr_mean": 0.8996,
+      "mean_tlen": 5.175,
+      "recto_pct": 64.0,
+      "folio_has_nonprose_pct": 0.0,
+      "open_sym_counts": {
+        "+": 20,
+        "@": 5
+      },
+      "hands": {
+        "3": 25
+      },
+      "quires": {
+        "T": 25
+      }
+    },
+    "S_Ctrl_all_zero": {
+      "name": "S_Ctrl_all_zero (unmatched)",
+      "n_paras": 176,
+      "n_tokens": {
+        "n": 176,
+        "min": 13,
+        "p25": 24,
+        "median": 30,
+        "p75": 38,
+        "max": 160,
+        "mean": 32.32
+      },
+      "n_lines": {
+        "n": 176,
+        "min": 2,
+        "p25": 3,
+        "median": 3,
+        "p75": 4,
+        "max": 13,
+        "mean": 3.28
+      },
+      "para_idx_in_folio": {
+        "n": 176,
+        "min": 0,
+        "p25": 3,
+        "median": 6,
+        "p75": 9,
+        "max": 17,
+        "mean": 6.01
+      },
+      "is_first_para_pct": 5.7,
+      "is_last_para_pct": 7.4,
+      "non_z_rare_density_pct": 37.26,
+      "init_gallows_pct": 88.1,
+      "init_o_pct": 2.8,
+      "tok_q_pct": 18.02,
+      "tok_o_pct": 22.35,
+      "tok_no_chsh_pct": 59.85,
+      "tok_end_m_pct": 2.48,
+      "tok_end_y_pct": 40.27,
+      "ttr_mean": 0.9235,
+      "mean_tlen": 5.309,
+      "recto_pct": 48.9,
+      "folio_has_nonprose_pct": 0.0,
+      "open_sym_counts": {
+        "+": 165,
+        "@": 10,
+        "*": 1
+      },
+      "hands": {
+        "3": 176
+      },
+      "quires": {
+        "H": 1,
+        "T": 175
+      }
+    }
+  },
+  "matched_permutation_tests_SZ_vs_Ctrl": {
+    "n_tokens": {
+      "diff_SZ_minus_Ctrl": 44.88,
+      "perm_p": 0.02
+    },
+    "is_first_para": {
+      "diff_SZ_minus_Ctrl": 0.04,
+      "perm_p": 1.0
+    },
+    "is_last_para": {
+      "diff_SZ_minus_Ctrl": 0.0,
+      "perm_p": 1.0
+    },
+    "non_z_rare_density": {
+      "diff_SZ_minus_Ctrl": -0.0215,
+      "perm_p": 0.4166
+    },
+    "init_gallows": {
+      "diff_SZ_minus_Ctrl": 0.08,
+      "perm_p": 0.6503
+    },
+    "init_o": {
+      "diff_SZ_minus_Ctrl": -0.04,
+      "perm_p": 1.0
+    },
+    "tok_q_pct": {
+      "diff_SZ_minus_Ctrl": -0.034,
+      "perm_p": 0.2008
+    },
+    "tok_o_pct": {
+      "diff_SZ_minus_Ctrl": -0.0016,
+      "perm_p": 0.9391
+    },
+    "tok_no_chsh_pct": {
+      "diff_SZ_minus_Ctrl": -0.0453,
+      "perm_p": 0.1329
+    },
+    "tok_end_m_pct": {
+      "diff_SZ_minus_Ctrl": 0.0147,
+      "perm_p": 0.0629
+    },
+    "tok_end_y_pct": {
+      "diff_SZ_minus_Ctrl": -0.0241,
+      "perm_p": 0.5255
+    },
+    "ttr": {
+      "diff_SZ_minus_Ctrl": -0.0494,
+      "perm_p": 0.0799
+    },
+    "mean_tlen": {
+      "diff_SZ_minus_Ctrl": 0.1213,
+      "perm_p": 0.2957
+    },
+    "recto": {
+      "diff_SZ_minus_Ctrl": -0.08,
+      "perm_p": 0.7662
+    },
+    "folio_has_nonprose": {
+      "diff_SZ_minus_Ctrl": 0.0,
+      "perm_p": 1.0
+    }
+  },
+  "Q11_3_codicological_organization": {
+    "total_S_folios": 24,
+    "S_Z_folios_hit": 17,
+    "S_Ctrl_matched_folios_hit": 13,
+    "perm_mean_folios_hit": 16.26,
+    "perm_p_concentrated_fewer_folios": 0.8072,
+    "S_Z_max_in_single_folio": 3,
+    "perm_mean_max_in_folio": 3.59,
+    "S_Z_mean_global_idx_diff_vs_matched": 14.68,
+    "S_Z_global_idx_perm_p": 0.5215,
+    "S_Z_by_folio": {
+      "f103r": 1,
+      "f103v": 1,
+      "f105r": 1,
+      "f105v": 1,
+      "f106r": 2,
+      "f106v": 3,
+      "f107r": 2,
+      "f108v": 1,
+      "f111r": 2,
+      "f111v": 1,
+      "f112r": 1,
+      "f112v": 1,
+      "f113r": 2,
+      "f113v": 1,
+      "f115v": 1,
+      "f58r": 3,
+      "f58v": 1
+    },
+    "S_Z_by_quire": {
+      "H": 4,
+      "T": 21
+    }
+  }
+}

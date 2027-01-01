@@ -4,7 +4,7 @@ import random
 import re
 from collections import Counter, defaultdict
 
-ZL_PATH = "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/016036d6-36f8-4dc1-8e1f-18dc7a4d31d5/scratch/voynich_rings/ZL3b-n.txt"
+ZL_PATH = __import__("os").path.join(__import__("os").path.dirname(__import__("os").path.dirname(__import__("os").path.abspath(__file__))), "data", "ZL3b-n.txt")
 M3D_PATH = "/home/antigravity/btcoelho/voynich-f57v-f66r-codicology/results/mod3d_final_audit.json"
 OUT_JSON = "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/016036d6-36f8-4dc1-8e1f-18dc7a4d31d5/scratch/voynich_rings/mod6d_robustness_checks.json"
 
