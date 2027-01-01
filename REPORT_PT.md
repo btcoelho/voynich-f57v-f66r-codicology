@@ -257,5 +257,5 @@ Para executar:
 python3 scripts/exp_m23b_q10_corrected_matched_null_audit.py \
   --input /path/to/ZL3b-n.txt \
   --permutations 10000
-python3 -m unittest tests/test_m23b_q10_corrected_matched_null_audit.py
+python3 -m unittest tests.test_m23b_q10_corrected_matched_null_audit
 ```
