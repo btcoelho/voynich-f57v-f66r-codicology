@@ -1,0 +1,695 @@
+{
+  "experiment": "M23_Q10_Robustness_and_Historical_Profiles",
+  "Q10_1_sensitivity_jackknife": {
+    "Rings_Z->S": {
+      "baseline_matched_freq_len": {
+        "n_rare": 204,
+        "obs": 366,
+        "exp": 275.6,
+        "oe": 1.328,
+        "z": 4.43,
+        "p": 0.0033
+      },
+      "excl_top10_influential": {
+        "n_rare": 194,
+        "obs": 293,
+        "exp": 249.3,
+        "oe": 1.175,
+        "z": 2.48,
+        "p": 0.0133
+      },
+      "excl_polyvalent_ge3_secs": {
+        "n_rare": 127,
+        "obs": 153,
+        "exp": 111.5,
+        "oe": 1.372,
+        "z": 3.79,
+        "p": 0.0033
+      },
+      "LOFO_ring_folios_z_range": {
+        "min_z": 4.11,
+        "min_folio": "f70v2",
+        "median_z": 4.58,
+        "max_z": 5.34
+      },
+      "LOQO_target_quires_z_range": {
+        "min_z": 3.47,
+        "min_quire": "H",
+        "median_z": 5.43,
+        "max_z": 5.43
+      }
+    },
+    "Rings_Z->P": {
+      "baseline_matched_freq_len": {
+        "n_rare": 204,
+        "obs": 101,
+        "exp": 64.9,
+        "oe": 1.557,
+        "z": 3.7,
+        "p": 0.0033
+      },
+      "excl_top10_influential": {
+        "n_rare": 194,
+        "obs": 64,
+        "exp": 58.1,
+        "oe": 1.101,
+        "z": 0.69,
+        "p": 0.2791
+      },
+      "excl_polyvalent_ge3_secs": {
+        "n_rare": 127,
+        "obs": 31,
+        "exp": 24.5,
+        "oe": 1.265,
+        "z": 1.07,
+        "p": 0.1495
+      },
+      "LOFO_ring_folios_z_range": {
+        "min_z": 3.09,
+        "min_folio": "f72r3",
+        "median_z": 3.5,
+        "max_z": 3.95
+      },
+      "LOQO_target_quires_z_range": {
+        "min_z": 2.43,
+        "min_quire": "O",
+        "median_z": 3.84,
+        "max_z": 3.84
+      }
+    },
+    "Rings_Z->B": {
+      "baseline_matched_freq_len": {
+        "n_rare": 204,
+        "obs": 77,
+        "exp": 111.6,
+        "oe": 0.69,
+        "z": -2.54,
+        "p": 1.0
+      },
+      "excl_top10_influential": {
+        "n_rare": 194,
+        "obs": 47,
+        "exp": 102.3,
+        "oe": 0.459,
+        "z": -4.19,
+        "p": 1.0
+      },
+      "excl_polyvalent_ge3_secs": {
+        "n_rare": 127,
+        "obs": 27,
+        "exp": 41.3,
+        "oe": 0.654,
+        "z": -1.77,
+        "p": 0.9801
+      },
+      "LOFO_ring_folios_z_range": {
+        "min_z": -2.93,
+        "min_folio": "f72r3",
+        "median_z": -2.28,
+        "max_z": -2.19
+      },
+      "LOQO_target_quires_z_range": {
+        "min_z": null,
+        "min_quire": null,
+        "median_z": null,
+        "max_z": null
+      }
+    },
+    "Rings_C->S": {
+      "baseline_matched_freq_len": {
+        "n_rare": 156,
+        "obs": 275,
+        "exp": 233.8,
+        "oe": 1.176,
+        "z": 2.24,
+        "p": 0.0266
+      },
+      "excl_top10_influential": {
+        "n_rare": 146,
+        "obs": 208,
+        "exp": 209.6,
+        "oe": 0.993,
+        "z": -0.09,
+        "p": 0.5581
+      },
+      "excl_polyvalent_ge3_secs": {
+        "n_rare": 90,
+        "obs": 97,
+        "exp": 87.7,
+        "oe": 1.106,
+        "z": 0.93,
+        "p": 0.2159
+      },
+      "LOFO_ring_folios_z_range": {
+        "min_z": 1.2,
+        "min_folio": "f70r2",
+        "median_z": 1.83,
+        "max_z": 2.39
+      },
+      "LOQO_target_quires_z_range": {
+        "min_z": 1.58,
+        "min_quire": "H",
+        "median_z": 1.85,
+        "max_z": 1.85
+      }
+    },
+    "Rings_C->B": {
+      "baseline_matched_freq_len": {
+        "n_rare": 156,
+        "obs": 67,
+        "exp": 96.1,
+        "oe": 0.697,
+        "z": -2.26,
+        "p": 0.99
+      },
+      "excl_top10_influential": {
+        "n_rare": 146,
+        "obs": 34,
+        "exp": 86.7,
+        "oe": 0.392,
+        "z": -4.19,
+        "p": 1.0
+      },
+      "excl_polyvalent_ge3_secs": {
+        "n_rare": 90,
+        "obs": 17,
+        "exp": 32.8,
+        "oe": 0.519,
+        "z": -2.31,
+        "p": 0.9967
+      },
+      "LOFO_ring_folios_z_range": {
+        "min_z": -2.86,
+        "min_folio": "f68v3",
+        "median_z": -2.23,
+        "max_z": -1.75
+      },
+      "LOQO_target_quires_z_range": {
+        "min_z": null,
+        "min_quire": null,
+        "median_z": null,
+        "max_z": null
+      }
+    },
+    "Rings_A->P": {
+      "baseline_matched_freq_len": {
+        "n_rare": 63,
+        "obs": 32,
+        "exp": 20.8,
+        "oe": 1.535,
+        "z": 1.94,
+        "p": 0.0399
+      },
+      "excl_top10_influential": {
+        "n_rare": 53,
+        "obs": 9,
+        "exp": 15.5,
+        "oe": 0.582,
+        "z": -1.25,
+        "p": 0.9269
+      },
+      "excl_polyvalent_ge3_secs": {
+        "n_rare": 40,
+        "obs": 9,
+        "exp": 7.4,
+        "oe": 1.209,
+        "z": 0.46,
+        "p": 0.3522
+      },
+      "LOFO_ring_folios_z_range": {
+        "min_z": 1.29,
+        "min_folio": "f68r2",
+        "median_z": 2.29,
+        "max_z": 2.4
+      },
+      "LOQO_target_quires_z_range": {
+        "min_z": 0.94,
+        "min_quire": "S",
+        "median_z": 1.51,
+        "max_z": 1.51
+      }
+    }
+  },
+  "Q10_2_repertoire_differentiation": {
+    "Z_vs_A_on_S": {
+      "mean_hits_per_tok_1": 1.794,
+      "mean_hits_per_tok_2": 1.381,
+      "diff": 0.413,
+      "ci95": [
+        -0.092,
+        0.774
+      ]
+    },
+    "Z_vs_C_on_P": {
+      "mean_hits_per_tok_1": 0.495,
+      "mean_hits_per_tok_2": 0.429,
+      "diff": 0.066,
+      "ci95": [
+        -0.129,
+        0.247
+      ]
+    },
+    "Z_vs_C_on_S": {
+      "mean_hits_per_tok_1": 1.794,
+      "mean_hits_per_tok_2": 1.763,
+      "diff": 0.031,
+      "ci95": [
+        -0.339,
+        0.45
+      ]
+    },
+    "A_vs_C_on_P": {
+      "mean_hits_per_tok_1": 0.508,
+      "mean_hits_per_tok_2": 0.429,
+      "diff": 0.078,
+      "ci95": [
+        -0.173,
+        0.358
+      ]
+    }
+  },
+  "Q10_3_all_9_referential_inventories_matrix": {
+    "Rings_Z": {
+      "n_rare": 204,
+      "targets": {
+        "S": {
+          "n_rare": 204,
+          "obs": 366,
+          "exp": 274.9,
+          "oe": 1.331,
+          "z": 4.69,
+          "p": 0.0033
+        },
+        "P": {
+          "n_rare": 204,
+          "obs": 101,
+          "exp": 65.5,
+          "oe": 1.543,
+          "z": 3.62,
+          "p": 0.0033
+        },
+        "H": {
+          "n_rare": 204,
+          "obs": 274,
+          "exp": 285.2,
+          "oe": 0.961,
+          "z": -0.54,
+          "p": 0.7243
+        },
+        "T": {
+          "n_rare": 204,
+          "obs": 44,
+          "exp": 52.2,
+          "oe": 0.843,
+          "z": -1.07,
+          "p": 0.8804
+        },
+        "B": {
+          "n_rare": 204,
+          "obs": 77,
+          "exp": 111.0,
+          "oe": 0.693,
+          "z": -2.7,
+          "p": 0.9934
+        }
+      }
+    },
+    "Rings_C": {
+      "n_rare": 156,
+      "targets": {
+        "S": {
+          "n_rare": 156,
+          "obs": 275,
+          "exp": 236.9,
+          "oe": 1.161,
+          "z": 2.09,
+          "p": 0.0266
+        },
+        "P": {
+          "n_rare": 156,
+          "obs": 67,
+          "exp": 56.7,
+          "oe": 1.181,
+          "z": 1.15,
+          "p": 0.1694
+        },
+        "H": {
+          "n_rare": 156,
+          "obs": 272,
+          "exp": 247.4,
+          "oe": 1.1,
+          "z": 1.16,
+          "p": 0.1429
+        },
+        "T": {
+          "n_rare": 156,
+          "obs": 45,
+          "exp": 45.4,
+          "oe": 0.991,
+          "z": -0.05,
+          "p": 0.5482
+        },
+        "B": {
+          "n_rare": 156,
+          "obs": 67,
+          "exp": 98.0,
+          "oe": 0.684,
+          "z": -2.42,
+          "p": 0.9967
+        }
+      }
+    },
+    "Rings_A": {
+      "n_rare": 63,
+      "targets": {
+        "S": {
+          "n_rare": 63,
+          "obs": 87,
+          "exp": 87.8,
+          "oe": 0.991,
+          "z": -0.07,
+          "p": 0.5482
+        },
+        "P": {
+          "n_rare": 63,
+          "obs": 32,
+          "exp": 20.8,
+          "oe": 1.536,
+          "z": 1.82,
+          "p": 0.0664
+        },
+        "H": {
+          "n_rare": 63,
+          "obs": 97,
+          "exp": 91.0,
+          "oe": 1.066,
+          "z": 0.46,
+          "p": 0.3189
+        },
+        "T": {
+          "n_rare": 63,
+          "obs": 21,
+          "exp": 17.0,
+          "oe": 1.234,
+          "z": 0.85,
+          "p": 0.2126
+        },
+        "B": {
+          "n_rare": 63,
+          "obs": 20,
+          "exp": 35.7,
+          "oe": 0.56,
+          "z": -1.88,
+          "p": 0.9734
+        }
+      }
+    },
+    "Labels_Z": {
+      "n_rare": 7,
+      "targets": {
+        "S": {
+          "n_rare": 7,
+          "obs": 11,
+          "exp": 11.0,
+          "oe": 1.0,
+          "z": 0.0,
+          "p": 0.5249
+        },
+        "P": {
+          "n_rare": 7,
+          "obs": 3,
+          "exp": 3.2,
+          "oe": 0.949,
+          "z": -0.07,
+          "p": 0.5415
+        },
+        "H": {
+          "n_rare": 7,
+          "obs": 8,
+          "exp": 10.8,
+          "oe": 0.74,
+          "z": -0.66,
+          "p": 0.794
+        },
+        "T": {
+          "n_rare": 7,
+          "obs": 2,
+          "exp": 2.4,
+          "oe": 0.851,
+          "z": -0.19,
+          "p": 0.6279
+        },
+        "B": {
+          "n_rare": 7,
+          "obs": 4,
+          "exp": 4.9,
+          "oe": 0.822,
+          "z": -0.29,
+          "p": 0.6478
+        }
+      }
+    },
+    "Labels_C": {
+      "n_rare": 7,
+      "targets": {
+        "S": {
+          "n_rare": 7,
+          "obs": 8,
+          "exp": 7.7,
+          "oe": 1.042,
+          "z": 0.1,
+          "p": 0.4784
+        },
+        "P": {
+          "n_rare": 7,
+          "obs": 2,
+          "exp": 1.8,
+          "oe": 1.134,
+          "z": 0.16,
+          "p": 0.4917
+        },
+        "H": {
+          "n_rare": 7,
+          "obs": 7,
+          "exp": 8.5,
+          "oe": 0.82,
+          "z": -0.43,
+          "p": 0.6977
+        },
+        "T": {
+          "n_rare": 7,
+          "obs": 4,
+          "exp": 1.5,
+          "oe": 2.733,
+          "z": 1.98,
+          "p": 0.0797
+        },
+        "B": {
+          "n_rare": 7,
+          "obs": 0,
+          "exp": 2.8,
+          "oe": 0.0,
+          "z": -1.35,
+          "p": 1.0
+        }
+      }
+    },
+    "Labels_A": {
+      "n_rare": 32,
+      "targets": {
+        "S": {
+          "n_rare": 32,
+          "obs": 38,
+          "exp": 43.4,
+          "oe": 0.876,
+          "z": -0.71,
+          "p": 0.7774
+        },
+        "P": {
+          "n_rare": 32,
+          "obs": 10,
+          "exp": 10.6,
+          "oe": 0.94,
+          "z": -0.16,
+          "p": 0.5648
+        },
+        "H": {
+          "n_rare": 32,
+          "obs": 72,
+          "exp": 46.9,
+          "oe": 1.536,
+          "z": 2.75,
+          "p": 0.01
+        },
+        "T": {
+          "n_rare": 32,
+          "obs": 15,
+          "exp": 8.4,
+          "oe": 1.789,
+          "z": 2.11,
+          "p": 0.0299
+        },
+        "B": {
+          "n_rare": 32,
+          "obs": 7,
+          "exp": 18.0,
+          "oe": 0.388,
+          "z": -1.88,
+          "p": 0.9934
+        }
+      }
+    },
+    "Labels_H": {
+      "n_rare": 7,
+      "targets": {
+        "S": {
+          "n_rare": 7,
+          "obs": 14,
+          "exp": 8.6,
+          "oe": 1.625,
+          "z": 1.49,
+          "p": 0.0864
+        },
+        "P": {
+          "n_rare": 7,
+          "obs": 1,
+          "exp": 1.8,
+          "oe": 0.549,
+          "z": -0.53,
+          "p": 0.7973
+        },
+        "H": {
+          "n_rare": 7,
+          "obs": 7,
+          "exp": 11.1,
+          "oe": 0.628,
+          "z": -0.93,
+          "p": 0.8671
+        },
+        "T": {
+          "n_rare": 7,
+          "obs": 0,
+          "exp": 1.7,
+          "oe": 0.0,
+          "z": -1.19,
+          "p": 1.0
+        },
+        "B": {
+          "n_rare": 7,
+          "obs": 0,
+          "exp": 3.6,
+          "oe": 0.0,
+          "z": -1.42,
+          "p": 1.0
+        }
+      }
+    },
+    "Labels_P": {
+      "n_rare": 66,
+      "targets": {
+        "S": {
+          "n_rare": 66,
+          "obs": 73,
+          "exp": 77.6,
+          "oe": 0.94,
+          "z": -0.45,
+          "p": 0.691
+        },
+        "P": {
+          "n_rare": 66,
+          "obs": 19,
+          "exp": 18.2,
+          "oe": 1.046,
+          "z": 0.17,
+          "p": 0.4485
+        },
+        "H": {
+          "n_rare": 66,
+          "obs": 91,
+          "exp": 86.2,
+          "oe": 1.056,
+          "z": 0.42,
+          "p": 0.3688
+        },
+        "T": {
+          "n_rare": 66,
+          "obs": 16,
+          "exp": 14.4,
+          "oe": 1.108,
+          "z": 0.38,
+          "p": 0.3721
+        },
+        "B": {
+          "n_rare": 66,
+          "obs": 37,
+          "exp": 29.8,
+          "oe": 1.243,
+          "z": 1.04,
+          "p": 0.1694
+        }
+      }
+    },
+    "Labels_T": {
+      "n_rare": 14,
+      "targets": {
+        "S": {
+          "n_rare": 14,
+          "obs": 21,
+          "exp": 23.4,
+          "oe": 0.896,
+          "z": -0.41,
+          "p": 0.6578
+        },
+        "P": {
+          "n_rare": 14,
+          "obs": 5,
+          "exp": 5.4,
+          "oe": 0.933,
+          "z": -0.13,
+          "p": 0.5648
+        },
+        "H": {
+          "n_rare": 14,
+          "obs": 27,
+          "exp": 28.6,
+          "oe": 0.943,
+          "z": -0.22,
+          "p": 0.5814
+        },
+        "T": {
+          "n_rare": 14,
+          "obs": 1,
+          "exp": 4.3,
+          "oe": 0.232,
+          "z": -1.57,
+          "p": 0.9834
+        },
+        "B": {
+          "n_rare": 14,
+          "obs": 13,
+          "exp": 8.9,
+          "oe": 1.463,
+          "z": 1.08,
+          "p": 0.1561
+        }
+      }
+    }
+  },
+  "Q10_4_historical_structural_mapping": {
+    "Voynich_Z": {
+      "geometry": "circular_non_periodic_rings",
+      "prose_links": "S (z=+4.52) + P (z=+3.74); avoids B (z=-2.54)",
+      "closest_medieval_architecture": "BAV_PAL_LAT_1452 (Astronomical/Zodiacal calendars & rotae coupled directly with medical/phlebotomy/regimen tracts, separate from botanical herbals)"
+    },
+    "Voynich_C": {
+      "geometry": "circular_non_periodic_rings + 1 periodic (f57v R2)",
+      "prose_links": "S (z=+1.99); neutral on P; avoids B (z=-2.35)",
+      "closest_medieval_architecture": "OXF_ST_JOHNS_17 (Cosmological rotae embedded with computus prose + medical recipes at end)"
+    },
+    "Voynich_A": {
+      "geometry": "circular_non_periodic_rings",
+      "prose_links": "P (z=+2.00); zero on S (z=-0.03); avoids B (z=-1.97)",
+      "closest_medieval_architecture": "Astronomical/lunar-temporal apparatus linked to pharmaceutical preparation (P), distinct from continuous balneological treatise (B)"
+    }
+  }
+}
