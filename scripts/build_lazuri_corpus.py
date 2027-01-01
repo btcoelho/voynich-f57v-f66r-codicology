@@ -160,12 +160,16 @@ def parse_vuizur(path):
             line = line.rstrip("\n")
             if not line or "\t" not in line:
                 continue
-            lemma, raw_html = line.split("\t", 1)
-            lemma = unicodedata.normalize("NFC", lemma.strip())
+            raw_col, raw_html = line.split("\t", 1)
+            parts = [unicodedata.normalize("NFC", p.strip()) for p in raw_col.split("|") if p.strip()]
+            if not parts:
+                continue
+            lemma = parts[0]
+            extra_vars = [p for p in parts[1:] if p != lemma]
             m_pos = re.search(r"<i>([^<]+)</i>", raw_html)
             pos = m_pos.group(1).strip() if m_pos else None
             meaning = strip_html(re.sub(r"<i>[^<]+</i>", "", raw_html)) or None
-            dials = extract_dialects(meaning or "")
+            dials = extract_dialects((meaning or "") + " " + " ".join(extra_vars))
             records.append({
                 "lemma": lemma,
                 "normalized_lemma": normalize_lazuri(lemma),
@@ -177,7 +181,7 @@ def parse_vuizur(path):
                 "dialect": "; ".join(sorted(set(dials))) if dials else None,
                 "phonetic_form": None,
                 "morphology": None,
-                "variants": None,
+                "variants": "; ".join(dict.fromkeys(extra_vars)) if extra_vars else None,
                 "source": "Vuizur/Wiktionary-Dictionaries (Laz-English TSV)",
                 "source_url": "https://github.com/Vuizur/Wiktionary-Dictionaries",
                 "confidence": "medium_wiktionary_tsv" if meaning else "low_no_gloss",

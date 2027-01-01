@@ -1,0 +1,569 @@
+{
+  "phase1_lazuri_corpus_audit": {
+    "total_entries": 3256,
+    "cross_script_normalized_overlaps": 376,
+    "etymology_language_mentions": {
+      "Georgian": 548,
+      "Turkish": 414,
+      "Proto-Georgian-Zan": 378,
+      "Proto-Kartvelian": 323,
+      "Ottoman": 299,
+      "Mingrelian": 269,
+      "Arabic": 110,
+      "Greek": 98,
+      "Armenian": 56,
+      "Persian": 54,
+      "Pontic": 47,
+      "Russian": 9
+    },
+    "gloss_form_of_markers": {
+      "alternative form of": 119,
+      "participle": 16,
+      "verbal noun": 14,
+      "plural of": 12,
+      "genitive": 6,
+      "dative": 4,
+      "ergative": 1
+    },
+    "native_vs_loan_distinction_coverage": {
+      "entries_with_etymology": 1938,
+      "explicit_turkish_mentions": 713,
+      "explicit_greek_pontic_mentions": 145,
+      "explicit_proto_kartvelian_zan_mentions": 701
+    }
+  },
+  "phase3_cross_linguistic_comparison": {
+    "Voynich_EVA_Train_Folios": {
+      "n_types_total": 5252,
+      "n_matched_4_9": 4626,
+      "mean_len_all": 6.494,
+      "std_len_all": 2.094,
+      "js_len_vs_voynich": 0.0,
+      "char_h1": 3.929,
+      "cond_h2": 2.542,
+      "vowel_final_rate": 0.0546,
+      "prefix2_ent_matched": 5.449,
+      "suffix2_ent_matched": 4.768,
+      "affix_asym_pref_minus_suf": 0.681
+    },
+    "Voynich_EVA_Test_Folios": {
+      "n_types_total": 4851,
+      "n_matched_4_9": 4274,
+      "mean_len_all": 6.408,
+      "std_len_all": 2.093,
+      "js_len_vs_voynich": 0.0,
+      "char_h1": 3.924,
+      "cond_h2": 2.551,
+      "vowel_final_rate": 0.0559,
+      "prefix2_ent_matched": 5.408,
+      "suffix2_ent_matched": 4.809,
+      "affix_asym_pref_minus_suf": 0.599
+    },
+    "languages_all_types": {
+      "Lazuri_Master": {
+        "n_types_total": 2609,
+        "n_matched_4_9": 2280,
+        "mean_len_all": 6.332,
+        "std_len_all": 2.117,
+        "js_len_vs_voynich": 0.0063,
+        "char_h1": 4.157,
+        "cond_h2": 3.329,
+        "vowel_final_rate": 0.7624,
+        "prefix2_ent_matched": 6.991,
+        "suffix2_ent_matched": 5.649,
+        "affix_asym_pref_minus_suf": 1.342
+      },
+      "Mingrelian_Wikt": {
+        "n_types_total": 584,
+        "n_matched_4_9": 539,
+        "mean_len_all": 5.435,
+        "std_len_all": 1.592,
+        "js_len_vs_voynich": 0.0586,
+        "char_h1": 4.101,
+        "cond_h2": 2.998,
+        "vowel_final_rate": 0.9949,
+        "prefix2_ent_matched": 6.594,
+        "suffix2_ent_matched": 5.288,
+        "affix_asym_pref_minus_suf": 1.306
+      },
+      "Georgian_Wikt": {
+        "n_types_total": 14090,
+        "n_matched_4_9": 4274,
+        "mean_len_all": 7.969,
+        "std_len_all": 2.523,
+        "js_len_vs_voynich": 0.0924,
+        "char_h1": 4.092,
+        "cond_h2": 3.433,
+        "vowel_final_rate": 0.8405,
+        "prefix2_ent_matched": 7.258,
+        "suffix2_ent_matched": 5.479,
+        "affix_asym_pref_minus_suf": 1.779
+      },
+      "Turkish_Wikt": {
+        "n_types_total": 11904,
+        "n_matched_4_9": 4274,
+        "mean_len_all": 6.639,
+        "std_len_all": 2.35,
+        "js_len_vs_voynich": 0.0107,
+        "char_h1": 4.185,
+        "cond_h2": 3.636,
+        "vowel_final_rate": 0.2811,
+        "prefix2_ent_matched": 6.938,
+        "suffix2_ent_matched": 6.75,
+        "affix_asym_pref_minus_suf": 0.188
+      },
+      "Greek_Wikt": {
+        "n_types_total": 29004,
+        "n_matched_4_9": 4274,
+        "mean_len_all": 9.039,
+        "std_len_all": 2.793,
+        "js_len_vs_voynich": 0.1698,
+        "char_h1": 3.873,
+        "cond_h2": 3.245,
+        "vowel_final_rate": 0.5983,
+        "prefix2_ent_matched": 6.826,
+        "suffix2_ent_matched": 5.502,
+        "affix_asym_pref_minus_suf": 1.324
+      },
+      "Latin_Wikt": {
+        "n_types_total": 36117,
+        "n_matched_4_9": 4274,
+        "mean_len_all": 8.314,
+        "std_len_all": 2.381,
+        "js_len_vs_voynich": 0.127,
+        "char_h1": 4.047,
+        "cond_h2": 3.361,
+        "vowel_final_rate": 0.3911,
+        "prefix2_ent_matched": 6.996,
+        "suffix2_ent_matched": 5.376,
+        "affix_asym_pref_minus_suf": 1.62
+      },
+      "Italian_Wikt": {
+        "n_types_total": 105061,
+        "n_matched_4_9": 4274,
+        "mean_len_all": 10.125,
+        "std_len_all": 2.882,
+        "js_len_vs_voynich": 0.2865,
+        "char_h1": 3.957,
+        "cond_h2": 3.283,
+        "vowel_final_rate": 0.9798,
+        "prefix2_ent_matched": 7.02,
+        "suffix2_ent_matched": 5.719,
+        "affix_asym_pref_minus_suf": 1.302
+      }
+    },
+    "languages_nouns_only": {
+      "Lazuri_Master": {
+        "n_types_total": 1611,
+        "n_matched_4_9": 1465,
+        "mean_len_all": 6.18,
+        "std_len_all": 1.891,
+        "js_len_vs_voynich": 0.0099,
+        "char_h1": 4.144,
+        "cond_h2": 3.233,
+        "vowel_final_rate": 0.9901,
+        "prefix2_ent_matched": 6.825,
+        "suffix2_ent_matched": 5.494,
+        "affix_asym_pref_minus_suf": 1.331
+      },
+      "Mingrelian_Wikt": {
+        "n_types_total": 483,
+        "n_matched_4_9": 451,
+        "mean_len_all": 5.431,
+        "std_len_all": 1.515,
+        "js_len_vs_voynich": 0.0672,
+        "char_h1": 4.101,
+        "cond_h2": 2.95,
+        "vowel_final_rate": 1.0,
+        "prefix2_ent_matched": 6.536,
+        "suffix2_ent_matched": 5.189,
+        "affix_asym_pref_minus_suf": 1.346
+      },
+      "Georgian_Wikt": {
+        "n_types_total": 7844,
+        "n_matched_4_9": 4274,
+        "mean_len_all": 7.485,
+        "std_len_all": 2.273,
+        "js_len_vs_voynich": 0.0623,
+        "char_h1": 4.056,
+        "cond_h2": 3.325,
+        "vowel_final_rate": 0.9976,
+        "prefix2_ent_matched": 7.032,
+        "suffix2_ent_matched": 5.055,
+        "affix_asym_pref_minus_suf": 1.976
+      },
+      "Turkish_Wikt": {
+        "n_types_total": 7529,
+        "n_matched_4_9": 4274,
+        "mean_len_all": 6.462,
+        "std_len_all": 2.347,
+        "js_len_vs_voynich": 0.0126,
+        "char_h1": 4.208,
+        "cond_h2": 3.64,
+        "vowel_final_rate": 0.2891,
+        "prefix2_ent_matched": 6.85,
+        "suffix2_ent_matched": 6.894,
+        "affix_asym_pref_minus_suf": -0.044
+      },
+      "Greek_Wikt": {
+        "n_types_total": 16775,
+        "n_matched_4_9": 4274,
+        "mean_len_all": 8.989,
+        "std_len_all": 2.81,
+        "js_len_vs_voynich": 0.1622,
+        "char_h1": 3.871,
+        "cond_h2": 3.263,
+        "vowel_final_rate": 0.6507,
+        "prefix2_ent_matched": 6.886,
+        "suffix2_ent_matched": 5.363,
+        "affix_asym_pref_minus_suf": 1.523
+      },
+      "Latin_Wikt": {
+        "n_types_total": 12779,
+        "n_matched_4_9": 4192,
+        "mean_len_all": 8.134,
+        "std_len_all": 2.282,
+        "js_len_vs_voynich": 0.1186,
+        "char_h1": 4.038,
+        "cond_h2": 3.308,
+        "vowel_final_rate": 0.4255,
+        "prefix2_ent_matched": 6.963,
+        "suffix2_ent_matched": 4.87,
+        "affix_asym_pref_minus_suf": 2.093
+      },
+      "Italian_Wikt": {
+        "n_types_total": 52708,
+        "n_matched_4_9": 4274,
+        "mean_len_all": 9.909,
+        "std_len_all": 2.934,
+        "js_len_vs_voynich": 0.2546,
+        "char_h1": 3.956,
+        "cond_h2": 3.286,
+        "vowel_final_rate": 0.9762,
+        "prefix2_ent_matched": 6.926,
+        "suffix2_ent_matched": 5.594,
+        "affix_asym_pref_minus_suf": 1.333
+      }
+    },
+    "languages_verbs_only": {
+      "Lazuri_Master": {
+        "n_types_total": 556,
+        "n_matched_4_9": 493,
+        "mean_len_all": 7.255,
+        "std_len_all": 2.031,
+        "js_len_vs_voynich": 0.0457,
+        "char_h1": 4.08,
+        "cond_h2": 2.83,
+        "vowel_final_rate": 0.0126,
+        "prefix2_ent_matched": 6.115,
+        "suffix2_ent_matched": 2.652,
+        "affix_asym_pref_minus_suf": 3.464
+      },
+      "Mingrelian_Wikt": null,
+      "Georgian_Wikt": {
+        "n_types_total": 689,
+        "n_matched_4_9": 546,
+        "mean_len_all": 7.642,
+        "std_len_all": 2.064,
+        "js_len_vs_voynich": 0.0769,
+        "char_h1": 4.01,
+        "cond_h2": 2.986,
+        "vowel_final_rate": 0.1872,
+        "prefix2_ent_matched": 6.54,
+        "suffix2_ent_matched": 3.182,
+        "affix_asym_pref_minus_suf": 3.358
+      },
+      "Turkish_Wikt": {
+        "n_types_total": 1112,
+        "n_matched_4_9": 882,
+        "mean_len_all": 8.131,
+        "std_len_all": 2.133,
+        "js_len_vs_voynich": 0.1485,
+        "char_h1": 3.826,
+        "cond_h2": 2.612,
+        "vowel_final_rate": 0.0045,
+        "prefix2_ent_matched": 6.557,
+        "suffix2_ent_matched": 1.191,
+        "affix_asym_pref_minus_suf": 5.367
+      },
+      "Greek_Wikt": {
+        "n_types_total": 4065,
+        "n_matched_4_9": 1981,
+        "mean_len_all": 9.165,
+        "std_len_all": 2.596,
+        "js_len_vs_voynich": 0.2097,
+        "char_h1": 3.868,
+        "cond_h2": 3.037,
+        "vowel_final_rate": 0.8947,
+        "prefix2_ent_matched": 6.296,
+        "suffix2_ent_matched": 4.215,
+        "affix_asym_pref_minus_suf": 2.081
+      },
+      "Latin_Wikt": {
+        "n_types_total": 5849,
+        "n_matched_4_9": 3638,
+        "mean_len_all": 7.518,
+        "std_len_all": 1.955,
+        "js_len_vs_voynich": 0.0675,
+        "char_h1": 3.985,
+        "cond_h2": 3.13,
+        "vowel_final_rate": 0.8068,
+        "prefix2_ent_matched": 6.225,
+        "suffix2_ent_matched": 4.106,
+        "affix_asym_pref_minus_suf": 2.119
+      },
+      "Italian_Wikt": {
+        "n_types_total": 19856,
+        "n_matched_4_9": 2441,
+        "mean_len_all": 10.494,
+        "std_len_all": 2.245,
+        "js_len_vs_voynich": 0.4439,
+        "char_h1": 3.907,
+        "cond_h2": 2.954,
+        "vowel_final_rate": 0.9842,
+        "prefix2_ent_matched": 6.677,
+        "suffix2_ent_matched": 2.525,
+        "affix_asym_pref_minus_suf": 4.152
+      }
+    },
+    "Voynich_Test_Folio_Bootstrap_CI95": {
+      "cond_h2_ci95": [
+        2.498,
+        2.538
+      ],
+      "affix_asym_ci95": [
+        0.536,
+        0.705
+      ]
+    }
+  },
+  "phase4_f16r_passage_audit": {
+    "zl3b_f16r_lines": [
+      {
+        "line": 1,
+        "ltype": "@P0",
+        "raw": "<%>pocheody.qopchey.sykaiin.opchy,dor.ychy<->daiin.dy<->chor.orom",
+        "tokens": [
+          "pocheody",
+          "qopchey",
+          "sykaiin",
+          "opchy",
+          "dor",
+          "ychydaiin",
+          "dychor",
+          "orom"
+        ]
+      },
+      {
+        "line": 2,
+        "ltype": "+P0",
+        "raw": "ychykchy.otey<!corr?>.kol.shor.ody.otody.qoy<->oeesordy",
+        "tokens": [
+          "ychykchy",
+          "otey",
+          "kol",
+          "shor",
+          "ody",
+          "otody",
+          "qoyoeesordy"
+        ]
+      },
+      {
+        "line": 3,
+        "ltype": "+P0",
+        "raw": "ydor.sheal.okchy.qoy,koiin.choky.ykair",
+        "tokens": [
+          "ydor",
+          "sheal",
+          "okchy",
+          "qoy",
+          "koiin",
+          "choky",
+          "ykair"
+        ]
+      },
+      {
+        "line": 4,
+        "ltype": "+Pc",
+        "raw": "dainod.ychealod<$>",
+        "tokens": [
+          "dainod",
+          "ychealod"
+        ]
+      }
+    ],
+    "total_tokens_f16r_1_to_4": 24,
+    "unique_tokens_f16r_1_to_4": 24,
+    "repeated_tokens_in_passage": [],
+    "token_audit": [
+      {
+        "voynich_token": "pocheody",
+        "zl_corpus_freq": 1,
+        "zl_folio_count": 1,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "qopchey",
+        "zl_corpus_freq": 10,
+        "zl_folio_count": 10,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "sykaiin",
+        "zl_corpus_freq": 1,
+        "zl_folio_count": 1,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "opchy",
+        "zl_corpus_freq": 13,
+        "zl_folio_count": 11,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "dor",
+        "zl_corpus_freq": 64,
+        "zl_folio_count": 45,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "ychydaiin",
+        "zl_corpus_freq": 1,
+        "zl_folio_count": 1,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "dychor",
+        "zl_corpus_freq": 1,
+        "zl_folio_count": 1,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "orom",
+        "zl_corpus_freq": 3,
+        "zl_folio_count": 3,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "ychykchy",
+        "zl_corpus_freq": 1,
+        "zl_folio_count": 1,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "otey",
+        "zl_corpus_freq": 60,
+        "zl_folio_count": 42,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "kol",
+        "zl_corpus_freq": 38,
+        "zl_folio_count": 35,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "shor",
+        "zl_corpus_freq": 90,
+        "zl_folio_count": 66,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "ody",
+        "zl_corpus_freq": 44,
+        "zl_folio_count": 35,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "otody",
+        "zl_corpus_freq": 15,
+        "zl_folio_count": 14,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "qoyoeesordy",
+        "zl_corpus_freq": 1,
+        "zl_folio_count": 1,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "ydor",
+        "zl_corpus_freq": 1,
+        "zl_folio_count": 1,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "sheal",
+        "zl_corpus_freq": 18,
+        "zl_folio_count": 16,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "okchy",
+        "zl_corpus_freq": 25,
+        "zl_folio_count": 22,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "qoy",
+        "zl_corpus_freq": 11,
+        "zl_folio_count": 10,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "koiin",
+        "zl_corpus_freq": 5,
+        "zl_folio_count": 5,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "choky",
+        "zl_corpus_freq": 40,
+        "zl_folio_count": 34,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "ykair",
+        "zl_corpus_freq": 7,
+        "zl_folio_count": 7,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "dainod",
+        "zl_corpus_freq": 1,
+        "zl_folio_count": 1,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      },
+      {
+        "voynich_token": "ychealod",
+        "zl_corpus_freq": 1,
+        "zl_folio_count": 1,
+        "exact_norm_match_in_lazuri_corpus": false,
+        "exact_norm_match_in_turkish_wikt": false
+      }
+    ]
+  }
+}

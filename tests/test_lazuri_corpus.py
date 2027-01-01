@@ -31,17 +31,27 @@ class TestLazuriCorpus(unittest.TestCase):
         jsonl_path = os.path.join(ROOT, "data", "lazuri", "dictionary_master.jsonl")
         with open(jsonl_path, "r", encoding="utf-8") as f:
             rows = [json.loads(line) for line in f]
-        self.assertEqual(len(rows), 3711)
+        self.assertEqual(len(rows), 3256)
         # All 3 open Wiktionary-derived datasets share 'wiktionary_en'
         for r in rows:
             self.assertEqual(r["independent_source_count"], 1)
             self.assertEqual(r["independence_groups"], ["wiktionary_en"])
+            self.assertNotIn("|", r["lemma"])
 
     def test_null_for_absent_turkish_translations(self):
         jsonl_path = os.path.join(ROOT, "data", "lazuri", "dictionary_master.jsonl")
         with open(jsonl_path, "r", encoding="utf-8") as f:
             rows = [json.loads(line) for line in f]
         self.assertTrue(all(r["turkish_translation"] is None for r in rows))
+
+    def test_independent_audit_outputs_exist_and_consistent(self):
+        audit_path = os.path.join(ROOT, "results", "lazuri_independent_audit.json")
+        self.assertTrue(os.path.exists(audit_path))
+        with open(audit_path, "r", encoding="utf-8") as f:
+            aud = json.load(f)
+        self.assertEqual(aud["phase1_lazuri_corpus_audit"]["total_entries"], 3256)
+        self.assertEqual(aud["phase4_f16r_passage_audit"]["total_tokens_f16r_1_to_4"], 24)
+        self.assertTrue(all(not t["exact_norm_match_in_lazuri_corpus"] for t in aud["phase4_f16r_passage_audit"]["token_audit"]))
 
 
 if __name__ == "__main__":
