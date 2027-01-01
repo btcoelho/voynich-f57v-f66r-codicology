@@ -232,3 +232,29 @@ Para enquadrar `f57v` e `f66r` no códice completo (`226` fólios, `18` cadernos
 ## 5. Autoria e Créditos
 - **Autor:** Bruno Telmo Figueiredo Coelho ([@btcoelho](https://github.com/btcoelho))
 - **Assistência Técnica e de Investigação (IA):** Antigravity (Google DeepMind) — desenvolvimento dos scripts estatísticos, controlos de permutação de Monte Carlo, levantamento comparativo e redação técnica.
+
+
+## Auditoria M23B — correção do modelo nulo (v2.11.1 em preparação)
+
+A revisão do código M23 encontrou uma falha no amostrador original: os controlos eram sorteados com reposição e convertidos em conjuntos, podendo ficar com menos tokens distintos do que o inventário observado. A expectativa nula podia, por isso, ficar artificialmente baixa. Além disso, o cálculo de p usava apenas a cauda superior, inadequada para testar evitamento lexical.
+
+Foi acrescentado `scripts/exp_m23b_q10_corrected_matched_null_audit.py`, com:
+- amostragem sem reposição dentro de estratos de frequência (1; 2–5; 6–15) e comprimento (1–4; 5–6; 7+);
+- exclusão dos tokens do inventário observado do respetivo pool de controlo;
+- preservação exata do número de tokens distintos em cada estrato;
+- cálculo separado de p de enriquecimento, p de depleção e p bilateral;
+- correção Benjamini–Hochberg separada para enriquecimento e depleção na matriz de inventários × secções;
+- análise LOFO e LOQO com o mesmo amostrador corrigido;
+- remoção da interpretação histórica automática do resultado estatístico.
+
+**Estado:** implementação preparada, mas ainda não executada sobre `ZL3b-n.txt`, que não está incluído no repositório público. Por isso, os valores M23 anteriores (incluindo z-scores, p-values e a conclusão de robustez de Rings_Z → S) permanecem resultados históricos preliminares e não devem ser citados como confirmados pela auditoria corrigida. O resultado de evitamento de B também fica em aberto até ser avaliado pela cauda inferior e após multiplicidade.
+
+Os contrastes diretos A/C/Z com intervalos a cruzar zero não demonstram equivalência; apenas não estabeleceram diferenças com a amostra e o método anteriores. A comparação com BAV Pal. lat. 1452 e Oxford St John's MS 17 permanece uma analogia documental qualitativa, não um teste de proximidade histórica.
+
+Para executar:
+```bash
+python3 scripts/exp_m23b_q10_corrected_matched_null_audit.py \
+  --input /path/to/ZL3b-n.txt \
+  --permutations 10000
+python3 -m unittest tests/test_m23b_q10_corrected_matched_null_audit.py
+```
