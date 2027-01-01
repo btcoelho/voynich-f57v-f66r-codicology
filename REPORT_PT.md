@@ -223,12 +223,39 @@ Para enquadrar `f57v` e `f66r` no códice completo (`226` fólios, `18` cadernos
    - **Q7.1 (Autonomia):** o último token do fólio concentra `-m` final (`11,71%`, `n=205`) acima dos parágrafos internos (`8,39%`) e do interior da prosa (`2,45%`); a continuidade lexical entre fólios adjacentes é nula em `A` (`0.776×`, `p = 0.765`), `C` (`0.951×`, `p = 0.613`) e `B` (`1.027×`, `p = 0.084`), com excesso temático local em `H` (`1.330×`, `p = 0.001`), `S` (`1.110×`), `P` (`1.061×`) e `T` (`1.174×`).
    - **Q7.2–Q8.2 (Relações entre regimes e secções):** os tokens raros (`freq 2–15`, excl. *top-200*) ligam especificamente o subsistema `A–C–Z` (`O/E = 1.30–1.68`) e `P–A` (`1.21`, `10` bigramas raros). Controlando a frequência global na prosa (`1 000` permutações), os rótulos `P` e os anéis `A` são nulos, enquanto os **anéis `C` e `Z` se concentram em parágrafos específicos de `S` (Estrelas/Receitas)** (`Rings_C → S`: `275` vs. `237.2`, `p = 0.022`; `Rings_Z → S`: `366` vs. `275.8`, `p = 0.001`, até `16` tokens raros de `Z` num único parágrafo de `S`).
    - **Q7.4–Q8.3 (Estrutura interna dos anéis):** nos `66` anéis não-periódicos (`≥6w`, excl. `f57v`), `o-` inicial exibe alternância negativa (`Δ = -0.0410`; `62,1%` dos anéis, `66,7%` dos fólios; `-0.0247` sem os 3 fólios extremos) e abertura marcada (`+15,76 pp` em `77,3%` dos anéis), contrastando com os parágrafos lineares de `S` (`n=234`, alternância `+0.0008`, abertura `o-` `-9,58 pp`); o fecho `-m` (`+4,54 pp`) restringe-se a `12,1%` dos anéis.
-34. **M22–M23 (`Q9` e `Q10`) — Especificidade, Ordem Sequencial e Auditoria de Robustez dos Anéis ([`scripts/exp_m22_q9_ring_to_S_specificity.py`](scripts/exp_m22_q9_ring_to_S_specificity.py), [`scripts/exp_m23_q10_robustness_and_historical_profiles.py`](scripts/exp_m23_q10_robustness_and_historical_profiles.py), [`results/m22_q9_ring_to_S_specificity.json`](results/m22_q9_ring_to_S_specificity.json), [`results/m23_q10_robustness_and_historical_profiles.json`](results/m23_q10_robustness_and_historical_profiles.json)):**
-   - **Q9.1–Q9.2 (Localidade e ordem):** nos `47` anéis `C/Z` individuais (`≥5` raros), apenas `1/47` (`f70r2`) atinge `p_ge2 < 0.05` em `S` (ligação ao nível do repertório, não 1-para-1); nos `17` pares que partilham `≥3` raros, a concordância de ordem é nula (`Kendall τ = -0.0627`, `p = 0.6713`).
-   - **Q10.1–Q10.3 (Auditoria por ablação e matriz `9 × 5`):** emparelhando frequência e comprimento (`300` permutações) e aplicando 4 ablações (sem *top-10* influentes, sem polivalentes em `≥3` secções, `LOFO` nos anéis, `LOQO` na prosa alvo), **apenas `Rings_Z → S` sobrevive a todas as ablações** (`base z = +4.43, p = 0.0033`; sem *top-10* `z = +2.48, p = 0.0133`; sem polivalentes `z = +3.79, p = 0.0033`; `LOFO +4.11..+5.34`; `LOQO +3.47..+5.43`), juntamente com o evitamento de `B` (`Z → B z = -2.54`, `C → B z = -2.26`). As ligações `Z → P`, `C → S` e `A → P` colapsam sem *top-10*/polivalentes (`z = -1.25..+1.07`) e os contrastes diretos entre `A/C/Z` cruzam zero (`IC95%`).
+34. **M22–M23 (`Q9` e `Q10`) — ordem e associação lexical; M23 original em revisão:** 
+   - **Q9.1–Q9.2:** os resultados originais indicam associação ao nível do repertório, sem correspondência 1-para-1 e sem concordância sequencial (`Kendall τ = -0.0627`, `p = 0.6713`). Q9 não é recalculado pelo M23B.
+   - **Q10/M23 original:** os valores publicados são preliminares. O código usava amostragem com reposição seguida de conversão para conjunto, sem preservar necessariamente o tamanho do inventário; o p unilateral superior também não testa sub-representação. Não tratar os z-scores/p-values publicados nem o evitamento de B como confirmados.
+   - **M23B:** a nova implementação usa amostragem sem reposição, caudas de enriquecimento/depleção e BH. A transcrição `ZL3b-n.txt` não está no repositório, pelo que a execução real permanece pendente. Não há ainda resultado corrigido que confirme ou rejeite `Rings_Z → S`.
 
 ---
 
 ## 5. Autoria e Créditos
 - **Autor:** Bruno Telmo Figueiredo Coelho ([@btcoelho](https://github.com/btcoelho))
 - **Assistência Técnica e de Investigação (IA):** Antigravity (Google DeepMind) — desenvolvimento dos scripts estatísticos, controlos de permutação de Monte Carlo, levantamento comparativo e redação técnica.
+
+
+## Auditoria M23B — correção do modelo nulo (v2.11.1 em preparação)
+
+A revisão do código M23 encontrou uma falha no amostrador original: os controlos eram sorteados com reposição e convertidos em conjuntos, podendo ficar com menos tokens distintos do que o inventário observado. A expectativa nula podia, por isso, ficar artificialmente baixa. Além disso, o cálculo de p usava apenas a cauda superior, inadequada para testar evitamento lexical.
+
+Foi acrescentado `scripts/exp_m23b_q10_corrected_matched_null_audit.py`, com:
+- amostragem sem reposição dentro de estratos de frequência (1; 2–5; 6–15) e comprimento (1–4; 5–6; 7+);
+- exclusão dos tokens do inventário observado do respetivo pool de controlo;
+- preservação exata do número de tokens distintos em cada estrato;
+- cálculo separado de p de enriquecimento, p de depleção e p bilateral;
+- correção Benjamini–Hochberg separada para enriquecimento e depleção na matriz de inventários × secções;
+- análise LOFO e LOQO com o mesmo amostrador corrigido;
+- remoção da interpretação histórica automática do resultado estatístico.
+
+**Estado:** implementação preparada, mas ainda não executada sobre `ZL3b-n.txt`, que não está incluído no repositório público. Por isso, os valores M23 anteriores (incluindo z-scores, p-values e a conclusão de robustez de Rings_Z → S) permanecem resultados históricos preliminares e não devem ser citados como confirmados pela auditoria corrigida. O resultado de evitamento de B também fica em aberto até ser avaliado pela cauda inferior e após multiplicidade.
+
+Os contrastes diretos A/C/Z com intervalos a cruzar zero não demonstram equivalência; apenas não estabeleceram diferenças com a amostra e o método anteriores. A comparação com BAV Pal. lat. 1452 e Oxford St John's MS 17 permanece uma analogia documental qualitativa, não um teste de proximidade histórica.
+
+Para executar:
+```bash
+python3 scripts/exp_m23b_q10_corrected_matched_null_audit.py \
+  --input /path/to/ZL3b-n.txt \
+  --permutations 10000
+python3 -m unittest tests.test_m23b_q10_corrected_matched_null_audit
+```
